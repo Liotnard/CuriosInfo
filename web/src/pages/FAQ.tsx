@@ -17,7 +17,8 @@ export default function FAQ() {
     <header className="mb-10"><p className="text-sm text-primary font-medium mb-2">Comprendre CuriosInfo</p><h1 className="text-4xl font-display font-bold mb-4">Questions fréquentes</h1><p className="text-muted-foreground">Ce que montrent les cartes, comment lire les notes et quelles sont les limites de cette lecture de l’actualité.</p></header>
     <div className="space-y-4">
       <Question id="objectif" title="Que montre CuriosInfo ?" open>
-        <p>CuriosInfo rapproche les publications sur un même sujet pour montrer qui en parle et donner un aperçu des convergences ou divergences. Les cartes et les graphiques s’appuient sur les publications liées au dossier. Un acteur absent n’est donc pas nécessairement silencieux : sa publication peut manquer à notre collecte.</p>
+        <p>CuriosInfo rapproche les publications sur un même sujet pour montrer qui en parle et donner un aperçu des convergences ou divergences. Les cartes et les graphiques s’appuient sur les publications liées au dossier. Nous faisons de notre mieux pour garantir une information exhaustive, mais en raison de la nature même des réseaux sociaux et de leur diversité, il peut être complexe de tout couvrir. Il peut donc arriver qu’un acteur ne soit pas référencé alors qu’il le devrait.</p>
+        <p>Dans le cas d’un manquement, vous pouvez nous contacter pour y remédier, en fournissant si possible un lien pertinent.</p>
       </Question>
       <Question id="axes" title="Que signifient Lib-Auth, Col-Ind, Nat-Mond et Prog-Cons ?" open>
         <p>Les notes vont de −10 à +10. Les deux cartes affichent les quatre dimensions ci-dessous. Un score proche de zéro indique une position intermédiaire sur l’axe ; il ne constitue pas un certificat de neutralité.</p>

@@ -42,7 +42,7 @@ Pour surveiller les comptes sociaux et les chaînes YouTube fournis, consulter [
 
 ## Format des textes publics
 
-La synthèse et l’angle de traitement visent chacun 250 à 500 caractères. La synthèse donne les faits ; l’angle attribue les propos et résume la convergence ou divergence, son axe et son intensité. Voir [EDITORIAL.md](EDITORIAL.md). Les graphiques restent calculés à partir des publications liées.
+La synthèse et l’angle de traitement visent chacun 250 à 500 caractères. La synthèse donne les faits ; l’angle résume les grandes tendances par groupes documentés, leur convergence ou divergence, son axe et son intensité. Il évite les listes de noms et ne cite un acteur que pour une position qui se démarque, sans forcer d’exception. Voir [EDITORIAL.md](EDITORIAL.md). Les graphiques restent calculés à partir des publications liées.
 
 
 ## Collecte et tri dans un fichier unique

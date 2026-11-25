@@ -46,6 +46,8 @@ export function buildCollecting(inbox:{entries:Candidate[]},topics:any[],previou
   "Les candidats restent en attente tant qu’aucune décision approuvée ne les traite. Leur title et excerpt peuvent être relus ; préserver les autres métadonnées et source_fingerprints.",
   "Pour réviser un sujet existant lors du rattachement, ajouter topic_update:{title?,summary?,angleNote?} à link_topic. Le tableau topics fournit le contexte, il ne se modifie pas directement.",
   "Synthèse et angle : 250–500 caractères chacun, selon EDITORIAL.md. Ne pas inventer de faits ni de clivage.",
+  "Angle : privilégier les grandes tendances par groupes pertinents et documentés (courants politiques, types de médias, professions ou groupes sociaux), leurs convergences/divergences, l’axe et l’intensité du clivage. Éviter les listes de noms ; citer un acteur seulement pour une prise de position forte ou singulière qui éclaire le sujet, sans obligation d’en trouver. Toute rupture avec sa ligne habituelle doit être documentée.",
+  "Les groupes peuvent se recouper : ne pas attribuer à tout un groupe l’avis de quelques publications, ni inférer une appartenance ou une opinion à partir des axes politiques, du métier ou du lieu de vie. Si aucune tendance collective n’est établie, le dire. Distinguer opposition d’avis et différence de cadrage.",
   "npm run collect:apply -- --dry-run pour simuler ; npm run collect:apply pour importer. Les éléments traités sortent du fichier après succès, avec sauvegarde.",
   "Ne pas vider le fichier à la main : supprimer un candidat n’est pas un rejet. L’historique interne évite sa recollecte après traitement."
  ]});

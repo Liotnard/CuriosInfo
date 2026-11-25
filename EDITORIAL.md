@@ -8,7 +8,13 @@ Répondre à « de quoi parle-t-on ? » : faits essentiels, acteurs, lieu/date s
 
 ## Angle de traitement
 
-Répondre à « qu’est-ce qui se dit, par qui, et où se situe le clivage ? » : nommer les groupes ou les acteurs réellement documentés, préciser les convergences/divergences, l’axe du désaccord et son intensité. Utiliser faible, modéré ou marqué/fort seulement si le corpus le permet ; sinon indiquer que le clivage n’est pas établi. Distinguer un désaccord entre acteurs d’une simple différence de cadrage ou de format entre médias. Ne pas créer une opposition gauche/droite, ni déduire une position du seul classement politique d’un acteur.
+Répondre à « quelles grandes tendances se dégagent, entre quels groupes et sur quel axe ? ». Privilégier les mouvements collectifs observés dans les publications : convergences, divergences, cadrages dominants et intensité du clivage. Éviter l’énumération d’acteurs, qui surreprésente les noms cités et invisibilise les autres. Conserver la cible de 250 à 500 caractères.
+
+Choisir les groupes utiles au sujet, sans liste fermée ni obligation de les faire tous apparaître : droite, gauche, centre, écologistes, communistes, anarchistes ; presse éditoriale, télévision, radio, presse indépendante ; responsables politiques, influenceurs, universitaires ; mouvements féministes, ouvriers, citadins, habitants des campagnes ou des régions, par exemple. Ces catégories peuvent se recouper. Leur pertinence et les positions comparées doivent être documentées par le corpus : ne pas déduire une opinion du seul classement politique, du métier, du genre ou du lieu de vie, ni inférer une appartenance sociale ou géographique. Ne pas assimiler une poignée de publications à l’avis de tout un groupe ; préciser « une partie de… » ou « dans les publications consultées » si nécessaire. Si les éléments ne permettent pas d’identifier une tendance collective, le dire plutôt que forcer un regroupement.
+
+Citer un acteur seulement si sa prise de position apporte une nuance saillante : expression particulièrement forte, position singulière ou divergence documentée avec son groupe. Une rupture avec sa ligne habituelle doit elle aussi être étayée ; les axes de la cartographie ne suffisent pas à l’établir. Aucune citation nominative n’est obligatoire.
+
+Utiliser faible, modéré ou marqué/fort seulement si le corpus le permet ; sinon indiquer que le clivage n’est pas établi. Distinguer un désaccord entre groupes d’une simple différence de cadrage ou de format entre médias. Ne pas créer une opposition gauche/droite ou une unanimité artificielle.
 
 Éviter les inventaires de liens, décomptes de publications, répétitions de la synthèse et longs développements méthodologiques. Conserver les preuves et limites détaillées dans le dossier de revue. Une réserve indispensable peut rester en une formule courte dans le texte public. Ne pas extrapoler aux médias absents du corpus.
 
