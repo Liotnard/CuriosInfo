@@ -97,15 +97,15 @@
     "editorialStatus": "published"
   },
   {
-    "title": "Hommage aux victimes de Trappes : la présence annoncée du RN suscite une contestation",
+    "title": "Hommages aux victimes de Trappes : reconnaissance du racisme et controverse sur le RN",
     "slug": "attentat-trappes-la-verriere-octobre-2026",
-    "summary": "Avant l’hommage national prévu le 4 décembre aux Invalides, des victimes et leurs proches demandent aux élus RN de ne pas y participer. Le parti, invité par Matignon, maintient sa présence et certaines familles annoncent renoncer à venir. La cérémonie reste à venir ; les désaccords portent sur sa représentation et la reconnaissance de l’attentat raciste du 23 octobre.",
-    "angleNote": "Des familles et des voix de gauche jugent la présence du RN incompatible avec le sens de l’hommage aux victimes du racisme. Le parti invoque sa place dans la représentation nationale et l’invitation reçue. Le clivage est marqué sur la légitimité de cette présence, sans supposer que toutes les familles partagent exactement le même choix.",
+    "summary": "Le 4 décembre, un hommage national est rendu aux Invalides à Pengo Bossio Wangi, tué dans l’attentat raciste du 23 octobre à Trappes et La Verrière. Un hommage citoyen suit à Paris. La présence du RN, contestée par des proches des victimes, et l’absence du président nourrissent la polémique. Des suites judiciaires distinctes accompagnent aussi les échanges politiques.",
+    "angleNote": "Les proches et une partie de la gauche antiraciste demandent un hommage respectant leur refus de la présence du RN. Le parti invoque sa place dans la représentation nationale, tandis que le gouvernement appelle à l’unité. Le clivage est vif sur les conditions de l’hommage et la lutte contre le racisme, au-delà d’une convergence publique dans la condamnation de l’attentat.",
     "id": 9,
     "startAt": "2026-10-23T00:00:00.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-11-15-trappes",
     "category": "justice",
     "editorialStatus": "published"
@@ -119,7 +119,7 @@
     "startAt": "2026-11-08T00:00:00.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-11-15-cnews-petition",
     "category": "medias",
     "editorialStatus": "published"
@@ -211,13 +211,13 @@
   {
     "title": "Mobilisations lycéennes : sanctions, blocages et maintien de l’ordre au centre du débat",
     "slug": "mobilisations-vie-chere-14-17-novembre-2026",
-    "summary": "Le mouvement lycéen et universitaire se poursuit après les manifestations de novembre. Le ministre de l’Éducation annonce le 25 novembre plus de 400 exclusions définitives liées à des violences, avec rescolarisation prévue ailleurs. De nouveaux appels à mobilisation visent le 26 novembre. Les débats portent sur les revendications, la reprise des cours, les sanctions et le maintien de l’ordre.",
-    "angleNote": "Dans les publications liées, les voix mobilisées défendent les revendications et les libertés de manifestation ; plusieurs responsables de droite privilégient la reprise des cours et la sanction des blocages. Les analyses juridiques et universitaires examinent les limites de la répression et les risques d’escalade. Le clivage est marqué sur les moyens, sans effacer les désaccords internes.",
+    "summary": "La mobilisation lycéenne et universitaire se poursuit après les manifestations et sanctions de novembre. Début décembre, les débats portent sur les moyens scolaires, la reprise des cours et le maintien de l’ordre. Le Premier ministre annonce de nouvelles réponses pour le lundi 7 décembre ; leur contenu et leur mise en œuvre ne sont pas encore acquis.",
+    "angleNote": "Les syndicats et les soutiens de la mobilisation mettent en avant les conditions d’étude et les moyens des établissements. Le gouvernement articule réponse aux demandes, continuité des cours et lutte contre les violences. La presse alterne entre revendications et perturbations ; le clivage porte sur la priorité donnée à l’investissement ou à l’ordre scolaire.",
     "id": 17,
     "startAt": "2026-11-08T08:37:24.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-11-15-mobilisation-novembre",
     "category": "social",
     "editorialStatus": "published"
@@ -231,7 +231,7 @@
     "startAt": "2026-11-08T11:50:37.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-11-15-primaire-droite-centre",
     "category": "politique",
     "editorialStatus": "published"
@@ -273,7 +273,7 @@
     "startAt": "2026-11-15T17:12:20.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-11-15-estonie-frontiere",
     "category": "international",
     "editorialStatus": "published"
@@ -459,7 +459,7 @@
     "startAt": "2026-11-09T08:12:23.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-11-15-nvidia-huang",
     "category": "economie",
     "editorialStatus": "published"
@@ -853,7 +853,7 @@
     "startAt": "2026-11-17T08:46:21.000Z",
     "endAt": null,
     "created_at": "2026-11-18T21:09:06.095Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-11-18-passoires-thermiques"
   },
   {
@@ -1133,7 +1133,7 @@
     "startAt": "2026-11-17T09:21:18.000Z",
     "endAt": null,
     "created_at": "2026-11-18T21:09:06.095Z",
-    "updatedAt": "2026-12-03T21:01:04.554Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-11-18-proces-zecler"
   },
   {
@@ -1259,7 +1259,7 @@
     "id": 91,
     "endAt": null,
     "created_at": "2026-11-20T01:43:56.246Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-11-20-alliance-gauche"
   },
   {
@@ -1847,7 +1847,7 @@
     "id": 133,
     "endAt": null,
     "created_at": "2026-11-25T02:17:44.297Z",
-    "updatedAt": "2026-11-30T21:01:03.910Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-11-25-arme-nucleaire-espace"
   },
   {
@@ -1981,13 +1981,13 @@
     "editorialStatus": "published",
     "title": "Le calendrier de la présidentielle de 2027 contesté autour du 1er mai",
     "slug": "calendrier-presidentielle-novembre-2026",
-    "summary": "Le calendrier prévoyant le second tour de la présidentielle au 2 mai 2027 suscite des demandes de modification. La CFDT et des responsables politiques redoutent des tensions ou des difficultés d’organisation après le 1er mai, dans un climat social tendu. Les articles rapportent ces démarches ; aucune modification officielle du scrutin n’est annoncée dans ce lot.",
-    "angleNote": "Marylise Léon demande de changer les dates ; Glucksmann et Lisnard expriment aussi des réserves. Franceinfo, La Croix et Libération exposent les motifs sociaux et politiques ; L’Humanité suit la mobilisation syndicale. Convergence partielle sur le besoin de réexamen, sans accord documenté sur un calendrier de remplacement ni preuve que le vote serait déjà déplacé.",
+    "summary": "Bruno Retailleau saisit le Conseil constitutionnel pour contester les dates des 18 avril et 2 mai 2027 retenues pour la présidentielle. Dans un courrier du 4 décembre, il demande d’avancer les deux tours d’une semaine, invoquant les manifestations du 1er mai et le silence électoral. Le recours ne signifie pas que le calendrier a déjà été annulé ou modifié.",
+    "angleNote": "Le candidat de droite présente le calendrier comme un risque pour la sincérité du scrutin. La presse généraliste et les chaînes d’information reprennent son argumentation, avec une place variable donnée au contexte de campagne. Le corpus documente surtout cette contestation ; il ne contient pas assez de réponses pour attribuer une opposition unanime à l’ensemble de ses concurrents.",
     "id": 143,
     "startAt": "2026-11-22T09:31:44.000Z",
     "endAt": null,
     "created_at": "2026-11-25T02:17:44.297Z",
-    "updatedAt": "2026-11-25T02:17:44.297Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-11-25-calendrier-presidentielle"
   },
   {
@@ -2127,7 +2127,7 @@
     "startAt": "2026-11-25T19:19:39.000Z",
     "endAt": null,
     "created_at": "2026-11-27T02:28:50.757Z",
-    "updatedAt": "2026-11-30T21:01:03.910Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-11-27-satellites-spacex"
   },
   {
@@ -2211,7 +2211,7 @@
     "startAt": "2026-11-26T17:02:09.000Z",
     "endAt": null,
     "created_at": "2026-11-27T02:28:50.757Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-11-27-coalition-israel"
   },
   {
@@ -2309,7 +2309,7 @@
     "id": 166,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-11-30-sarkozy-libye"
   },
   {
@@ -2344,14 +2344,14 @@
     "startAt": "2026-11-28T00:00:00.000Z",
     "category": "politique",
     "editorialStatus": "published",
-    "title": "Banquet du Canon français à Biarritz : violences et controverse sur la nature de l’événement",
+    "title": "Banquets du Canon français : de Biarritz à Vannes, tensions et liberté de réunion",
     "slug": "canon-biarritz-novembre-2026",
-    "summary": "Après les violences autour du banquet du Canon français à Biarritz, le débat se poursuit sur une éventuelle interdiction. Raphaël Glucksmann propose des rassemblements républicains concurrents plutôt qu’une interdiction, tandis que des soutiens du Canon défendent la liberté de réunion. Cette divergence de méthode s’ajoute à l’enquête sur les faits du 28 novembre.",
-    "angleNote": "La gauche documentée se divise entre demande d’interdiction et réponse par des fêtes alternatives. Les défenseurs du Canon dénoncent une menace contre les libertés et contestent les accusations politiques. Citer la proposition de Glucksmann éclaire ici une différence interne ; elle ne représente pas une position partagée par toute la gauche.",
+    "summary": "Après les violences de Biarritz, un banquet du Canon français se tient à Vannes le 5 décembre sous forte protection policière. Le repas n’est pas perturbé ; une manifestation d’opposants, des interpellations et des signalements de blessés alimentent les réactions. Les responsabilités et les circonstances des incidents restent à distinguer du déroulement du banquet.",
+    "angleNote": "La droite et l’extrême droite défendent la liberté de réunion et dénoncent les entraves aux banquets. À gauche et dans des collectifs antifascistes, les critiques portent sur la dimension identitaire et les réseaux organisateurs. Une autre divergence traverse les opposants entre interdiction et contre-rassemblement ; le débat sur la réponse policière ajoute un second axe de tension.",
     "id": 169,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-11-30-canon-biarritz"
   },
   {
@@ -2379,7 +2379,7 @@
     "id": 171,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-11-30-legislatives-espagne"
   },
   {
@@ -2393,7 +2393,7 @@
     "id": 172,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-11-30T21:01:03.910Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-11-30-chahinez-appel"
   },
   {
@@ -2407,7 +2407,7 @@
     "id": 173,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-11-30-supporters-marseille"
   },
   {
@@ -2435,7 +2435,7 @@
     "id": 175,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-11-30-budget-etat-2027"
   },
   {
@@ -2547,7 +2547,7 @@
     "id": 183,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-11-30T21:01:03.910Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-11-30-cyber-chu-bordeaux"
   },
   {
@@ -2589,7 +2589,7 @@
     "id": 186,
     "endAt": null,
     "created_at": "2026-12-03T21:01:04.554Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-12-03-menard-mariage"
   },
   {
@@ -2603,7 +2603,7 @@
     "id": 187,
     "endAt": null,
     "created_at": "2026-12-03T21:01:04.554Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-12-03-climat-2026"
   },
   {
@@ -2617,7 +2617,7 @@
     "id": 188,
     "endAt": null,
     "created_at": "2026-12-03T21:01:04.554Z",
-    "updatedAt": "2026-12-03T21:01:04.554Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-12-03-epr2-annonce"
   },
   {
@@ -2631,7 +2631,7 @@
     "id": 189,
     "endAt": null,
     "created_at": "2026-12-03T21:01:04.554Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-12-03-lepen-diplomatie"
   },
   {
@@ -2659,7 +2659,7 @@
     "id": 191,
     "endAt": null,
     "created_at": "2026-12-03T21:01:04.554Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-12-03-arme-spatiale-chine"
   },
   {
@@ -2673,7 +2673,7 @@
     "id": 192,
     "endAt": null,
     "created_at": "2026-12-03T21:01:04.554Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-12-03-eglises-cisjordanie"
   },
   {
@@ -2827,7 +2827,7 @@
     "id": 203,
     "endAt": null,
     "created_at": "2026-12-03T21:01:04.554Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-12-03-naufrage-bargny"
   },
   {
@@ -2855,7 +2855,7 @@
     "id": 205,
     "endAt": null,
     "created_at": "2026-12-03T21:01:04.554Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-12-03-pma-dpia"
   },
   {
@@ -2869,7 +2869,7 @@
     "id": 206,
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-12-04-frappes-ukraine"
   },
   {
@@ -2883,7 +2883,7 @@
     "startAt": "2026-12-01T03:39:09.000Z",
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-12-04-bilan-macron"
   },
   {
@@ -2897,7 +2897,7 @@
     "id": 208,
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-12-04-aeroport-john-wayne"
   },
   {
@@ -2911,7 +2911,7 @@
     "id": 209,
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-12-04-lfi-noel"
   },
   {
@@ -2953,7 +2953,7 @@
     "startAt": "2026-12-02T18:45:21.000Z",
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-12-04-document-moscou"
   },
   {
@@ -2967,7 +2967,7 @@
     "id": 213,
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-12-04-ford-allemagne"
   },
   {
@@ -3149,7 +3149,7 @@
     "id": 226,
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-12-04-pauvrete"
   },
   {
@@ -3191,7 +3191,7 @@
     "id": 229,
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-12-04-soudan-quad"
   },
   {
@@ -3289,7 +3289,7 @@
     "id": 236,
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-12-04-houellebecq-edition"
   },
   {
@@ -3359,7 +3359,7 @@
     "startAt": "2026-12-01T12:01:40.000Z",
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-12-04-vote-16-ans"
   },
   {
@@ -3373,7 +3373,7 @@
     "startAt": "2026-12-01T05:39:31.000Z",
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-12-04-intervention-haiti"
   },
   {
@@ -3415,7 +3415,7 @@
     "startAt": "2026-12-01T14:57:12.000Z",
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-12-04-ecole-demographie"
   },
   {
@@ -3457,7 +3457,7 @@
     "startAt": "2026-12-01T10:35:00.000Z",
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-12-04-scenario-negawatt"
   },
   {
@@ -3485,7 +3485,7 @@
     "id": 250,
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-12-04-remaniement-lecornu"
   },
   {
@@ -3527,7 +3527,7 @@
     "id": 253,
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-12-04-indemnisation-essais-nucleaires"
   },
   {
@@ -3536,12 +3536,12 @@
     "editorialStatus": "published",
     "title": "Des marins se mobilisent contre la remise en cause du pavillon français dans le remorquage",
     "slug": "marins-remorquage-decembre-2026",
-    "summary": "Les remorqueurs de Saint-Nazaire entrent en grève illimitée le 2 décembre contre une demande européenne remettant en cause l’obligation du pavillon français. Ils redoutent une dégradation des droits sociaux. Des soutiens politiques évoquent aussi d’autres ports. Les risques pour les livraisons sont des avertissements, pas des pénuries déjà constatées.",
-    "angleNote": "Les témoignages syndicaux et les soutiens à gauche défendent le pavillon national comme garantie sociale. Le reportage rappelle la demande européenne de mise en conformité. Le clivage porte sur la concurrence et les protections du travail maritime ; le corpus donne surtout accès au point de vue des grévistes, sans une réponse européenne développée.",
+    "summary": "La grève des remorqueurs contre la remise en cause européenne de l’obligation du pavillon français s’étend à plusieurs ports et bloque une partie du trafic commercial. Le 5 décembre, sa reconduction pour soixante-douze heures est annoncée, jusqu’au mardi 8 à 7 heures. Les marins défendent leurs conditions de travail ; les risques d’approvisionnement ne valent pas constat de pénurie.",
+    "angleNote": "Les syndicats et leurs soutiens politiques mettent en avant les droits sociaux et la souveraineté maritime. Les reportages décrivent les blocages et les effets attendus sur les échanges commerciaux. Le clivage documenté concerne l’ouverture du marché et les garanties du pavillon français ; le corpus ne permet pas de confondre les avertissements sur les livraisons avec des pénuries avérées.",
     "id": 254,
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-12-04-marins-remorquage"
   },
   {
@@ -3569,7 +3569,7 @@
     "startAt": "2026-12-02T15:40:00.000Z",
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-12-04-incinerateur-vitry"
   },
   {
@@ -3597,7 +3597,7 @@
     "startAt": "2026-12-01T21:07:50.000Z",
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-12-04-salaires-nao"
   },
   {
@@ -3639,7 +3639,7 @@
     "id": 261,
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-12-04-restitution-amerindiens"
   },
   {
@@ -3681,7 +3681,7 @@
     "startAt": "2026-12-02T18:54:17.000Z",
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-12-04-principe-precaution"
   },
   {
@@ -3695,7 +3695,7 @@
     "startAt": "2026-12-03T07:53:11.000Z",
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-12-04-datacenters"
   },
   {
@@ -3711,5 +3711,551 @@
     "created_at": "2026-12-04T15:48:17.283Z",
     "updatedAt": "2026-12-04T15:48:17.283Z",
     "review_import_id": "review-2026-12-04-reparations-esclavage"
+  },
+  {
+    "startAt": "2026-12-04T00:00:00.000Z",
+    "category": "economie",
+    "editorialStatus": "published",
+    "title": "Prévisions de l’OCDE : croissance mondiale relevée, France à la traîne",
+    "slug": "ocde-previsions-decembre-2026",
+    "summary": "Le 4 décembre, l’OCDE relève à 3,2 % sa prévision de croissance mondiale pour 2026, contre 2,9 % auparavant. La France reste nettement en retrait dans ces projections. Ces chiffres décrivent des perspectives économiques révisables, et non le bilan définitif de l’année. Le contraste entre dynamisme mondial et faiblesse française structure les publications.",
+    "angleNote": "La presse économique et généraliste reprend les prévisions avec des priorités différentes : résistance de l’économie mondiale, ralentissement français ou obstacles politiques à la croissance. Le corpus montre surtout une divergence de cadrage et d’échelle. Il ne permet pas d’attribuer à des camps politiques une opposition collective sur ces projections.",
+    "id": 267,
+    "endAt": null,
+    "created_at": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "review_import_id": "review-2026-12-05-ocde-previsions"
+  },
+  {
+    "startAt": "2026-12-04T00:00:00.000Z",
+    "category": "politique",
+    "editorialStatus": "published",
+    "title": "Présidentielle : les candidats confrontent leurs projets pour l’IA",
+    "slug": "ia-presidentielle-decembre-2026",
+    "summary": "Le 4 décembre, cinq candidats à la présidentielle débattent de l’intelligence artificielle lors d’Adopt AI, sur BFMTV. Souveraineté technologique, investissements, fiscalité et services publics figurent parmi les thèmes abordés. Les échanges exposent des propositions de campagne ; ils ne constituent ni un accord gouvernemental ni des mesures déjà adoptées.",
+    "angleNote": "Les candidats convergent sur l’importance stratégique de l’IA, mais divergent sur son financement et son encadrement. La gauche sociale-démocrate défend notamment une contribution fiscale, tandis que des candidats de droite privilégient l’accélération de l’investissement. Les médias comparent les programmes ; le clivage porte davantage sur les moyens que sur l’objectif de souveraineté.",
+    "id": 268,
+    "endAt": null,
+    "created_at": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "review_import_id": "review-2026-12-05-ia-presidentielle"
+  },
+  {
+    "startAt": "2026-12-04T00:00:00.000Z",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "États-Unis : John Bolton condamné pour détention de documents classifiés",
+    "slug": "bolton-decembre-2026",
+    "summary": "Le 4 décembre, l’ancien conseiller américain John Bolton est condamné à six mois de prison pour conservation de documents classifiés liés à la défense. Il avait plaidé coupable en juin. Donald Trump salue la décision contre cet ancien collaborateur devenu adversaire politique. La condamnation repose sur une procédure judiciaire distincte de leurs échanges publics.",
+    "angleNote": "La presse généraliste et internationale converge sur la condamnation, tout en rappelant la rupture entre les deux hommes. La réaction présidentielle donne au dossier une dimension de règlement de comptes politique. Les publications mêlent ainsi cadre pénal et rivalité personnelle, sans établir que le jugement résulterait à lui seul d’une intervention du président.",
+    "id": 269,
+    "endAt": null,
+    "created_at": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "review_import_id": "review-2026-12-05-bolton"
+  },
+  {
+    "startAt": "2026-12-03T00:00:00.000Z",
+    "category": "politique",
+    "editorialStatus": "published",
+    "title": "Guadeloupe : le déplacement de Jordan Bardella perturbé par des opposants",
+    "slug": "bardella-guadeloupe-decembre-2026",
+    "summary": "Le 3 décembre au soir, le convoi de Jordan Bardella est bloqué par des opposants lors de sa visite en Guadeloupe. Les gendarmes interviennent et emploient du gaz lacrymogène. Le RN dénonce un guet-apens ; des responsables de gauche mettent en cause le comportement de membres du convoi. Les accusations de violences restent à distinguer des faits établis.",
+    "angleNote": "Le RN et ses soutiens insistent sur la sécurité et la liberté de déplacement des candidats. Des voix de gauche contestent cette lecture et dénoncent des violences qu’elles attribuent à l’entourage du parti. Les médias décrivent l’incident avec des termes plus ou moins alarmants. Le clivage est vif et porte sur les responsabilités, sans faire de chaque accusation un fait acquis.",
+    "id": 270,
+    "endAt": null,
+    "created_at": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "review_import_id": "review-2026-12-05-bardella-guadeloupe"
+  },
+  {
+    "startAt": "2026-12-04T00:00:00.000Z",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Christine Lagarde élue à la tête du Forum économique mondial",
+    "slug": "lagarde-wef-decembre-2026",
+    "summary": "Le 4 décembre, le conseil du Forum économique mondial élit Christine Lagarde à sa présidence. Sa prise de fonctions est prévue dans la seconde moitié de mars 2027, sous réserve de l’examen éthique de la BCE. Le calendrier annoncé intervient après son départ de la Banque centrale européenne, prévu le 7 février. L’élection ne signifie donc pas une entrée immédiate en fonction.",
+    "angleNote": "La presse économique et généraliste met surtout en avant le parcours international et la transition institutionnelle. Des soutiens saluent une nomination féminine de premier plan, tandis que des voix souverainistes critiquent l’entre-soi des élites mondiales. L’opposition documentée vise le rôle et la légitimité de ces réseaux, davantage que les modalités pratiques de l’élection.",
+    "id": 271,
+    "endAt": null,
+    "created_at": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "review_import_id": "review-2026-12-05-lagarde-wef"
+  },
+  {
+    "category": "politique",
+    "editorialStatus": "published",
+    "title": "Avant La Villette, la gauche sociale-démocrate cherche sa stratégie présidentielle",
+    "slug": "glucksmann-meeting-decembre-2026",
+    "summary": "Raphaël Glucksmann prépare un meeting à La Villette le 6 décembre, dans une campagne où la stratégie de François Hollande et les alliances à gauche restent débattues. Les publications des 4 et 5 décembre décrivent les préparatifs, les ambitions et les concurrences. Elles ne rendent pas encore compte d’un rassemblement achevé ni d’un accord de candidature.",
+    "angleNote": "Dans la gauche sociale-démocrate, les appels au rassemblement coexistent avec la concurrence entre candidatures et avec les critiques de LFI. La presse explore le programme et la capacité à élargir une base électorale. Les divergences documentées sont surtout stratégiques ; elles ne permettent pas de présenter tout cet espace politique comme réuni derrière un même candidat.",
+    "id": 272,
+    "startAt": "2026-12-04T11:00:00.000Z",
+    "endAt": null,
+    "created_at": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "review_import_id": "review-2026-12-05-glucksmann-meeting"
+  },
+  {
+    "startAt": "2026-12-04T00:00:00.000Z",
+    "category": "politique",
+    "editorialStatus": "published",
+    "title": "Andreas Malm expulsé de France : ordre public et liberté d’expression en débat",
+    "slug": "malm-expulsion-decembre-2026",
+    "summary": "Interpellé le 3 décembre, le chercheur et militant suédois Andreas Malm est expulsé de France le 4. Les autorités invoquent une menace à l’ordre public et ses propos sur le 7 octobre. Ses soutiens contestent la mesure et dénoncent une atteinte aux libertés. Cette décision administrative doit être distinguée d’une condamnation pénale qui établirait sa culpabilité.",
+    "angleNote": "La gauche radicale et des milieux écologistes défendent les libertés de recherche et d’expression et contestent les motifs de l’expulsion. À droite et chez certains essayistes, les propos du militant sont au contraire invoqués pour justifier la mesure. Le clivage est marqué sur la frontière entre protection de l’ordre public et répression d’une parole politique.",
+    "id": 273,
+    "endAt": null,
+    "created_at": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "review_import_id": "review-2026-12-05-malm-expulsion"
+  },
+  {
+    "startAt": "2026-12-04T00:00:00.000Z",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Cuba dénonce un survol diffusant des tracts hostiles au pouvoir",
+    "slug": "cuba-tracts-decembre-2026",
+    "summary": "Le 4 décembre, un petit avion diffuse au-dessus de Cuba des tracts appelant notamment à la liberté et à des élections. Les autorités cubaines dénoncent une provocation. Le département d’État américain nie toute implication du gouvernement des États-Unis. Les accusations politiques sur l’origine de l’opération ne constituent pas une preuve de participation officielle.",
+    "angleNote": "Les médias internationaux présentent les dénonciations de La Havane et le démenti américain. Des responsables communistes lisent l’épisode comme une ingérence des États-Unis, tandis que les revendications des tracts visent le régime cubain. Le désaccord porte sur la souveraineté et la démocratisation ; le corpus ne permet pas de trancher l’identité des organisateurs.",
+    "id": 274,
+    "endAt": null,
+    "created_at": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "review_import_id": "review-2026-12-05-cuba-tracts"
+  },
+  {
+    "category": "economie",
+    "editorialStatus": "published",
+    "title": "Conduite supervisée de Tesla : la France soutient une autorisation européenne",
+    "slug": "tesla-conduite-decembre-2026",
+    "summary": "La France prévoit de soutenir, lors d’un vote européen annoncé le 15 décembre, l’autorisation du système de conduite supervisée de Tesla. La décision dépend encore d’une majorité d’États représentant une part suffisante de la population de l’Union. Il ne s’agit ni d’une autorisation française déjà applicable ni d’un véhicule dispensé de surveillance humaine.",
+    "angleNote": "La presse automobile et généraliste met en avant l’arrivée possible de la technologie et les conditions du vote européen. La distinction entre assistance supervisée et conduite autonome est centrale pour comprendre les enjeux de sécurité. Dans ce corpus, les publications convergent surtout sur le calendrier ; aucune opposition politique collective suffisamment étayée n’apparaît.",
+    "id": 275,
+    "startAt": "2026-12-04T15:29:44.000Z",
+    "endAt": null,
+    "created_at": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "review_import_id": "review-2026-12-05-tesla-conduite"
+  },
+  {
+    "startAt": "2026-12-04T00:00:00.000Z",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "BrixHub : trois mises en examen dans une enquête sur le commerce de données volées",
+    "slug": "data-brixhub-decembre-2026",
+    "summary": "Le 4 décembre, le parquet confirme trois mises en examen dans l’enquête visant BrixHub, une plateforme soupçonnée de commercialiser des données dérobées. Quatre personnes avaient été interpellées fin novembre ; l’une des personnes mises en examen est détenue et deux sont sous contrôle judiciaire. Les soupçons exposés restent soumis à la présomption d’innocence.",
+    "angleNote": "La presse présente le volet judiciaire et les risques liés à la circulation de données personnelles. Le relais repéré reprend une information déjà publiée : il documente sa diffusion, sans apporter une confirmation indépendante. Le corpus est convergent sur l’enquête et ne permet pas de décrire un affrontement entre groupes politiques autour de cette affaire.",
+    "id": 276,
+    "endAt": null,
+    "created_at": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "review_import_id": "review-2026-12-05-data-brixhub"
+  },
+  {
+    "startAt": "2026-12-04T00:00:00.000Z",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Paris pousse de nouvelles sanctions contre la flotte fantôme russe",
+    "slug": "flotte-fantome-decembre-2026",
+    "summary": "Le 4 décembre à Paris, une quarantaine de pays discutent du renforcement des sanctions contre les circuits maritimes servant les revenus pétroliers russes. Navires, capitaines et services associés figurent parmi les pistes évoquées. Plusieurs propositions doivent encore être négociées, notamment dans le cadre européen : elles ne sont pas toutes déjà entrées en vigueur.",
+    "angleNote": "Les médias européens insistent sur le contournement des sanctions et les moyens de réduire les recettes de guerre. Des relais favorables au récit russe dénoncent au contraire des entraves maritimes illégitimes. Le clivage est géopolitique et juridique ; qualifier une saisie de piraterie relève de ces prises de position et non d’une conclusion judiciaire commune.",
+    "id": 277,
+    "endAt": null,
+    "created_at": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "review_import_id": "review-2026-12-05-flotte-fantome"
+  },
+  {
+    "startAt": "2026-12-04T00:00:00.000Z",
+    "category": "environnement",
+    "editorialStatus": "published",
+    "title": "Catastrophes naturelles : le Parlement adopte les réparations résilientes",
+    "slug": "reparations-resilientes-decembre-2026",
+    "summary": "Le 4 décembre, le Parlement adopte définitivement un texte permettant de mieux financer des réparations résistantes à de nouvelles catastrophes naturelles, plutôt qu’une remise à l’identique. Les conditions concrètes doivent encore être précisées par décret. Ce volet assurantiel est distinct des autres propositions sur la reconnaissance des dommages liés aux sols argileux.",
+    "angleNote": "Les publications parlementaires et les relais d’information convergent sur l’intérêt de mieux protéger les sinistrés et de prévenir la répétition des dégâts. Elles présentent surtout les changements attendus de l’indemnisation. Aucun clivage politique net n’est documenté dans ce lot ; l’enjeu porte sur la mise en œuvre effective et les conditions restant à définir.",
+    "id": 278,
+    "endAt": null,
+    "created_at": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "review_import_id": "review-2026-12-05-reparations-resilientes"
+  },
+  {
+    "startAt": "2026-12-04T00:00:00.000Z",
+    "category": "environnement",
+    "editorialStatus": "published",
+    "title": "GIEC : budget adopté, calendrier du prochain rapport toujours discuté",
+    "slug": "giec-budget-decembre-2026",
+    "summary": "Le 4 décembre, le GIEC approuve son budget pour 2027, d’environ dix millions d’euros, mais ne s’accorde pas sur le calendrier de son prochain rapport d’évaluation. Certains pays souhaitent disposer des conclusions avant la COP33 de 2028. L’adoption financière ne vaut ni validation d’un calendrier commun ni publication de nouvelles conclusions scientifiques.",
+    "angleNote": "La presse environnementale et généraliste souligne le décalage entre accord budgétaire et blocage du calendrier. Les divergences entre États portent sur le rythme de production et son articulation aux négociations climatiques. Le corpus décrit une tension institutionnelle ; il ne justifie pas d’opposer artificiellement deux camps sur le contenu d’un rapport encore en préparation.",
+    "id": 279,
+    "endAt": null,
+    "created_at": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "review_import_id": "review-2026-12-05-giec-budget"
+  },
+  {
+    "category": "politique",
+    "editorialStatus": "published",
+    "title": "Mort de Quentin Deranque : controverse sur des messages attribués à Raphaël Arnault",
+    "slug": "deranque-messages-decembre-2026",
+    "summary": "Des articles relaient des messages attribués à Raphaël Arnault après les violences du 12 février ayant entraîné la mort de Quentin Deranque. À droite, des responsables réclament sa démission et mettent en cause sa réaction. Ces révélations alimentent une polémique politique ; elles ne valent pas une décision de justice établissant sa participation aux violences.",
+    "angleNote": "Des responsables de droite et d’extrême droite invoquent ces messages pour dénoncer le rapport de la gauche radicale à la violence et demander des sanctions politiques. Les médias reprennent les révélations et leur chronologie. L’intensité polémique est forte ; les accusations de complicité doivent rester attribuées à leurs auteurs et séparées des faits judiciairement établis.",
+    "id": 280,
+    "startAt": "2026-12-04T08:40:05.000Z",
+    "endAt": null,
+    "created_at": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "review_import_id": "review-2026-12-05-deranque-messages"
+  },
+  {
+    "startAt": "2026-12-04T00:00:00.000Z",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "Interdiction d’une rencontre à Nanterre : Raphaël Arnault porte plainte",
+    "slug": "arnault-prefet-decembre-2026",
+    "summary": "Le 4 décembre, Raphaël Arnault annonce une plainte contre le préfet après l’interdiction d’une rencontre autour d’un livre prévue le 2 décembre à Nanterre. La préfecture invoquait des risques d’affrontements entre groupes d’ultragauche et d’ultradroite. Le dépôt d’une plainte ouvre une contestation de la mesure ; il ne signifie pas que son illégalité a été jugée.",
+    "angleNote": "Les soutiens de la rencontre défendent la liberté d’expression et dénoncent une interdiction politique. Le cadrage préfectoral met en avant la prévention des affrontements et le maintien de l’ordre. Le clivage documenté oppose ces justifications de l’action publique ; il ne se confond pas avec les autres procédures ou controverses concernant le député.",
+    "id": 281,
+    "endAt": null,
+    "created_at": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "review_import_id": "review-2026-12-05-arnault-prefet"
+  },
+  {
+    "startAt": "2026-12-04T00:00:00.000Z",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "Financement des campagnes du RN : deux mises en examen dans le dossier Chatillon",
+    "slug": "chatillon-factures-decembre-2026",
+    "summary": "Le 4 décembre, deux personnes sont mises en examen et placées sous contrôle judiciaire dans une enquête portant sur les facturations de campagnes du RN en 2022 et 2024. La procédure, ouverte en juillet 2024, concerne notamment l’entourage de Frédéric Chatillon. Ces mesures judiciaires ne constituent pas des condamnations et n’établissent pas, à elles seules, les infractions soupçonnées.",
+    "angleNote": "La presse généraliste insiste sur les prestations électorales, les circuits financiers et les liens avec l’entourage du RN. Les publications retenues documentent les mêmes avancées judiciaires, sans débat contradictoire assez fourni pour attribuer une position à chaque famille politique. Le dossier doit rester distinct des controverses sur un mariage ou sur des fuites internes.",
+    "id": 282,
+    "endAt": null,
+    "created_at": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "review_import_id": "review-2026-12-05-chatillon-factures"
+  },
+  {
+    "startAt": "2026-12-03T00:00:00.000Z",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Sarov : cinq morts dans un atelier de munitions d’un site nucléaire russe",
+    "slug": "sarov-incendie-decembre-2026",
+    "summary": "Le 3 décembre au soir, une explosion suivie d’un incendie dans un atelier de munitions conventionnelles à Sarov tue cinq employés. Le site appartient au complexe de recherche nucléaire russe. Rosatom affirme que les matières fissiles ne sont pas touchées et écarte un risque environnemental. La cause de l’événement reste à établir ; il ne s’agit pas d’un accident de réacteur confirmé.",
+    "angleNote": "La presse internationale met en avant la sensibilité du site et le bilan humain. Certaines publications rapprochent l’événement de déclarations ukrainiennes sur des frappes dans la région, sans que la causalité soit établie. La divergence concerne surtout l’hypothèse explicative : distinguer accident industriel, revendication militaire et confirmation indépendante est essentiel.",
+    "id": 283,
+    "endAt": null,
+    "created_at": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "review_import_id": "review-2026-12-05-sarov-incendie"
+  },
+  {
+    "startAt": "2026-12-04T00:00:00.000Z",
+    "category": "economie",
+    "editorialStatus": "published",
+    "title": "La Marne vote la fermeture progressive de l’activité commerciale de Vatry",
+    "slug": "vatry-fermeture-decembre-2026",
+    "summary": "Le 4 décembre, le conseil départemental de la Marne vote la fermeture progressive de l’activité commerciale de l’aéroport de Vatry. Des opérations pourraient se poursuivre pendant environ quinze mois, jusqu’en mars 2028. La fragilisation du modèle de fret et les coûts publics sont au cœur du dossier. Les emplois de la zone d’activité voisine ne se confondent pas avec ceux de l’aéroport.",
+    "angleNote": "La presse régionale et nationale confronte l’espoir de développement économique au coût du soutien public et à la baisse d’activité. Les effets des règles visant les petits colis occupent une place importante dans les explications. Le corpus montre surtout une tension entre équilibre financier et emplois locaux, sans documenter une opposition uniforme de tous les acteurs du territoire.",
+    "id": 284,
+    "endAt": null,
+    "created_at": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "review_import_id": "review-2026-12-05-vatry-fermeture"
+  },
+  {
+    "startAt": "2026-12-04T00:00:00.000Z",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Liban : le Hezbollah accentue la pression dans une affaire d’explosifs",
+    "slug": "heztensions-liban-decembre-2026",
+    "summary": "Les 4 et 5 décembre, le Hezbollah accroît la pression autour des poursuites visant cinq de ses membres dans une affaire d’explosifs examinée par la justice libanaise. Des mobilisations accompagnent ses critiques des autorités. L’épisode intervient dans le débat sur le désarmement du mouvement et l’autorité de l’État, sans résumer à lui seul les positions de la population libanaise.",
+    "angleNote": "La presse internationale présente l’affrontement entre les soutiens du Hezbollah et les institutions étatiques sous les angles judiciaire, sécuritaire et politique. Les revendications du mouvement s’opposent aux exigences d’autorité de l’État et de désarmement. Le clivage est fort, mais les mobilisations observées ne permettent pas d’attribuer une même position à toute une communauté.",
+    "id": 285,
+    "endAt": null,
+    "created_at": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "review_import_id": "review-2026-12-05-heztensions-liban"
+  },
+  {
+    "startAt": "2026-12-01T00:00:00.000Z",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Papouasie indonésienne : violences meurtrières et bilans encore incertains",
+    "slug": "papouasie-violences-decembre-2026",
+    "summary": "En Papouasie indonésienne, des violences survenues autour du 1er décembre font plusieurs dizaines de morts selon les bilans publiés par les autorités et d’autres sources. Une attaque contre un logement étudiant et des rumeurs ont contribué aux tensions. Les chiffres évoluent et les récits doivent être recoupés ; cette région ne doit pas être confondue avec la Papouasie-Nouvelle-Guinée.",
+    "angleNote": "Les médias internationaux mettent en avant le lourd bilan humain et le contexte des tensions politiques en Papouasie. Les différences portent notamment sur le décompte des victimes et la chronologie des violences. Le corpus ne permet pas d’en déduire une opposition nette entre familles politiques françaises ; la prudence face aux rumeurs et aux bilans concurrents domine.",
+    "id": 286,
+    "endAt": null,
+    "created_at": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "review_import_id": "review-2026-12-05-papouasie-violences"
+  },
+  {
+    "startAt": "2026-12-05T00:00:00.000Z",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Présidentielle en Gambie : Adama Barrow brigue un troisième mandat",
+    "slug": "gambie-election-decembre-2026",
+    "summary": "Le 5 décembre, les électeurs gambiens votent pour choisir leur président parmi sept candidats, dont le sortant Adama Barrow. Sa candidature à un troisième mandat est permise par le cadre en vigueur, malgré ses précédents engagements de réforme. Les publications retenues décrivent le scrutin et ses enjeux ; elles ne constituent pas encore l’annonce de résultats définitifs.",
+    "angleNote": "La presse internationale insiste sur le bilan du pouvoir, les attentes économiques et la promesse non tenue de limiter les mandats. Le camp présidentiel défend la continuité, tandis que ses opposants critiquent la prolongation du pouvoir. L’enjeu démocratique structure le cadrage, sans que l’existence d’une troisième candidature suffise à démontrer une illégalité du scrutin.",
+    "id": 287,
+    "endAt": null,
+    "created_at": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "review_import_id": "review-2026-12-05-gambie-election"
+  },
+  {
+    "startAt": "2026-12-04T00:00:00.000Z",
+    "category": "social",
+    "editorialStatus": "published",
+    "title": "Paris : suspensions d’agents périscolaires et enquêtes sur des violences",
+    "slug": "periscolaire-paris-decembre-2026",
+    "summary": "Le 4 décembre, la Ville de Paris fait état de 281 agents périscolaires suspendus administrativement en 2026, dont 108 pour des faits présumés de violences sexuelles. Plusieurs enquêtes se poursuivent. Suspension, signalement, poursuites et condamnation correspondent à des étapes différentes : ces chiffres ne représentent pas autant d’auteurs dont la culpabilité aurait été établie.",
+    "angleNote": "Les médias généralistes et audiovisuels convergent sur la protection des enfants, mais soulignent différemment l’ampleur des signalements et la réponse municipale. Le cadrage oscille entre révélation d’un dysfonctionnement et présentation des mesures engagées. Le corpus appelle une lecture précise des chiffres, sans assimiler toute suspension à une condamnation pénale.",
+    "id": 288,
+    "endAt": null,
+    "created_at": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "review_import_id": "review-2026-12-05-periscolaire-paris"
+  },
+  {
+    "startAt": "2026-12-04T00:00:00.000Z",
+    "category": "social",
+    "editorialStatus": "published",
+    "title": "Les pompiers se mobilisent pour leurs moyens et leurs conditions de travail",
+    "slug": "pompiers-greve-decembre-2026",
+    "summary": "Le 4 décembre, jour de la Sainte-Barbe, des sapeurs-pompiers se mobilisent dans plusieurs villes et déposent leurs casques devant des préfectures. Ils réclament des moyens, des financements et une meilleure prise en compte des risques professionnels. Le mouvement est annoncé dans la durée. Les débats sur certaines interventions facturées ne créent pas un paiement général des appels au 18.",
+    "angleNote": "Les reportages privilégient les difficultés des services de secours et les revendications professionnelles. Le débat sur le financement croise celui du périmètre des missions et de la gratuité du secours. Le corpus montre surtout une convergence autour des besoins des pompiers ; il ne documente pas assez de réponses contradictoires pour décrire un affrontement politique uniforme.",
+    "id": 289,
+    "endAt": null,
+    "created_at": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "review_import_id": "review-2026-12-05-pompiers-greve"
+  },
+  {
+    "startAt": "2026-12-04T00:00:00.000Z",
+    "category": "societe",
+    "editorialStatus": "published",
+    "title": "Téléthon : recherche médicale et critique du regard porté sur le handicap",
+    "slug": "telethon-validisme-decembre-2026",
+    "summary": "Les 4 et 5 décembre, le Téléthon mobilise pour financer la recherche sur les maladies rares. Des collectifs de personnes handicapées contestent toutefois certaines représentations de l’événement, qu’ils jugent misérabilistes. L’AFM défend l’utilité des dons et les progrès thérapeutiques. Ce débat ne signifie pas que toutes les personnes concernées partagent une même appréciation.",
+    "angleNote": "Les organisateurs et leurs soutiens privilégient la solidarité, les dons et les avancées de la recherche. Des collectifs antivalidistes demandent de placer les droits et l’autonomie au centre, plutôt que la compassion. Le clivage porte sur la représentation du handicap et le modèle de mobilisation ; défendre la recherche et critiquer sa mise en scène ne sont pas nécessairement incompatibles.",
+    "id": 290,
+    "endAt": null,
+    "created_at": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "review_import_id": "review-2026-12-05-telethon-validisme"
+  },
+  {
+    "category": "economie",
+    "editorialStatus": "published",
+    "title": "Niches fiscales : la Cour des comptes alerte sur un coût en hausse",
+    "slug": "niches-fiscales-decembre-2026",
+    "summary": "Un rapport de la Cour des comptes recense 474 dépenses fiscales et un coût de 105,6 milliards d’euros en 2025, contre 54,6 milliards en 2005 à périmètre constant. Ces dispositifs réduisent des recettes publiques pour soutenir certaines activités ou catégories. Leur coût, leur efficacité et leur contrôle sont discutés ; ils ne doivent pas être assimilés globalement à de la fraude.",
+    "angleNote": "Les publications retenues, issues de la presse de gauche, insistent sur l’ampleur du manque à gagner et sur l’évaluation insuffisante des dispositifs. Elles convergent sur la question de l’usage de l’argent public. Ce corpus ne contient pas assez de défenses détaillées de ces avantages pour reconstruire une opposition représentative entre tous les courants politiques.",
+    "id": 291,
+    "startAt": "2026-12-04T06:00:00.000Z",
+    "endAt": null,
+    "created_at": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "review_import_id": "review-2026-12-05-niches-fiscales"
+  },
+  {
+    "startAt": "2026-12-04T00:00:00.000Z",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "Statuettes offertes à Dominique de Villepin : enquête classée sans suite",
+    "slug": "villepin-statuettes-decembre-2026",
+    "summary": "Le 4 décembre, le Parquet national financier classe sans suite, faute de preuves suffisantes, une enquête sur deux statuettes de Napoléon offertes à Dominique de Villepin lorsqu’il exerçait des fonctions gouvernementales entre 2002 et 2004. Les objets avaient été restitués le 4 mai. Ce classement met fin à cette enquête ; il ne correspond pas à un acquittement prononcé après un procès.",
+    "angleNote": "La presse généraliste et les chaînes d’information convergent sur l’issue de la procédure et rappellent l’origine des cadeaux. Le cadrage associe intégrité publique et retour sur la carrière d’un responsable politique. Aucun désaccord collectif suffisamment documenté ne ressort de ce lot ; la distinction entre soupçon initial et décision du parquet est centrale.",
+    "id": 292,
+    "endAt": null,
+    "created_at": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "review_import_id": "review-2026-12-05-villepin-statuettes"
+  },
+  {
+    "startAt": "2026-12-04T00:00:00.000Z",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "Sébastien Chenu visé par deux enquêtes à Valenciennes",
+    "slug": "chenu-enquetes-decembre-2026",
+    "summary": "Le 4 décembre, deux enquêtes visant Sébastien Chenu sont rendues publiques à Valenciennes, après un signalement effectué en janvier. Les publications évoquent notamment des prestations de campagne liées à l’activité d’une collaboratrice en 2021. Le responsable du RN dénonce une opération politique. L’ouverture d’enquêtes ne constitue pas une preuve de culpabilité ni une condamnation.",
+    "angleNote": "Les médias exposent les soupçons et les démarches judiciaires, tandis que le responsable mis en cause conteste leur portée et invoque une instrumentalisation politique. Le contraste oppose donc le cadrage d’enquête à la défense de l’intéressé. Le corpus limité ne permet pas de généraliser cette défense à tous les électeurs du RN ni de conclure à l’issue des procédures.",
+    "id": 293,
+    "endAt": null,
+    "created_at": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "review_import_id": "review-2026-12-05-chenu-enquetes"
+  },
+  {
+    "category": "societe",
+    "editorialStatus": "published",
+    "title": "Jouets connectés à l’IA : appels à la prudence et à la suspension des ventes",
+    "slug": "jouets-ia-decembre-2026",
+    "summary": "Des alertes visent les jouets conversationnels équipés d’intelligence artificielle, à l’approche des achats de Noël. Des associations et responsables publics pointent des réponses inadaptées aux enfants ainsi que des risques pour leurs données. Des appels au report ou à la suspension des ventes sont relayés. Ils ne constituent pas une interdiction générale déjà entrée en vigueur.",
+    "angleNote": "Les associations de protection de l’enfance, des responsables publics et les reportages télévisés convergent sur la nécessité de garanties avant de confier ces outils aux enfants. Le cadrage privilégie sécurité, intimité et responsabilité des fabricants. Les publications documentent surtout cette alerte commune, sans débat contradictoire assez nourri pour opposer des camps politiques.",
+    "id": 294,
+    "startAt": "2026-12-04T06:00:00.000Z",
+    "endAt": null,
+    "created_at": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "review_import_id": "review-2026-12-05-jouets-ia"
+  },
+  {
+    "startAt": "2026-12-05T00:00:00.000Z",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "États-Unis : exécution de l’auteur de la fusillade de Fort Hood",
+    "slug": "fort-hood-execution-decembre-2026",
+    "summary": "Le 5 décembre, Nidal Hasan, condamné pour la fusillade de Fort Hood qui avait fait treize morts en 2009, est exécuté après le rejet de ses derniers recours. Il s’agit de la première exécution militaire américaine depuis 1961 et de la première par peloton militaire depuis 1945. Les publications ont suivi les recours puis leur issue ; ces étapes ne doivent pas être confondues.",
+    "angleNote": "Les médias internationaux relient l’exécution au souvenir des victimes et au retour de la peine capitale dans la justice militaire américaine. Les reportages privilégient la procédure et son caractère historique, avec des cadrages plus ou moins appuyés sur la fermeté pénale. Le corpus ne fournit pas assez de prises de position opposées pour résumer un débat politique représentatif.",
+    "id": 295,
+    "endAt": null,
+    "created_at": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "review_import_id": "review-2026-12-05-fort-hood-execution"
+  },
+  {
+    "startAt": "2026-12-05T00:00:00.000Z",
+    "category": "politique",
+    "editorialStatus": "published",
+    "title": "Yaël Braun-Pivet propose une refonte des institutions et la suppression du 49.3",
+    "slug": "braunpivet-institutions-decembre-2026",
+    "summary": "Le 5 décembre, Yaël Braun-Pivet présente vingt-cinq propositions de réforme des institutions, dont la suppression du 49.3, davantage de proportionnelle et un vote de confiance obligatoire. Elles visent à modifier les relations entre gouvernement et Parlement. Il s’agit de propositions de débat et de campagne, qui n’ont pas encore changé la Constitution ni les règles applicables.",
+    "angleNote": "La présidence de l’Assemblée met en avant le rééquilibrage des pouvoirs et la recherche de compromis. La presse politique et les chaînes d’information soulignent la portée des changements proposés dans un Parlement fragmenté. Les publications retenues documentent surtout ce plaidoyer institutionnel ; elles ne permettent pas encore de décrire un affrontement constitué sur chaque mesure.",
+    "id": 296,
+    "endAt": null,
+    "created_at": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "review_import_id": "review-2026-12-05-braunpivet-institutions"
+  },
+  {
+    "startAt": "2026-12-05T00:00:00.000Z",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "La France veut réduire de moitié les visas délivrés aux ressortissants russes",
+    "slug": "visas-russes-decembre-2026",
+    "summary": "Le 5 décembre à Narva, Jean-Noël Barrot annonce vouloir diviser par deux, en 2027 par rapport à 2025, le nombre de visas accordés aux ressortissants russes. Des contrôles visant les déplacements diplomatiques sont aussi évoqués. Cette orientation s’inscrit dans les tensions sécuritaires avec Moscou ; elle ne correspond pas à une interdiction générale d’entrée de tous les Russes.",
+    "angleNote": "La presse française et internationale privilégie la sécurité européenne, les risques d’ingérence et le signal diplomatique adressé à Moscou. Les différences de cadrage concernent l’ampleur des restrictions et leurs publics. Le corpus ne suffit pas à attribuer un avis unique aux ressortissants russes ; la portée exacte de l’annonce compte davantage qu’une présentation en fermeture totale.",
+    "id": 297,
+    "endAt": null,
+    "created_at": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "review_import_id": "review-2026-12-05-visas-russes"
+  },
+  {
+    "category": "societe",
+    "editorialStatus": "published",
+    "title": "Meta annonce le retrait de comptes soupçonnés de sextorsion",
+    "slug": "meta-sextorsion-decembre-2026",
+    "summary": "Meta annonce avoir supprimé environ 1,8 million de comptes soupçonnés de participer à des réseaux de sextorsion, principalement liés au Nigeria et à la Côte d’Ivoire, sur une période de trois mois. L’entreprise présente ces suppressions comme une action de protection de ses utilisateurs. Le nombre de comptes visés ne représente pas autant de personnes identifiées ou condamnées.",
+    "angleNote": "Les publications reprennent surtout la communication de la plateforme et les risques encourus par les victimes de chantage. Le relais repéré élargit la diffusion de cette annonce sans constituer une vérification indépendante des chiffres. Le corpus converge sur la lutte contre ces pratiques ; il ne permet pas d’évaluer à lui seul l’efficacité réelle de la modération.",
+    "id": 298,
+    "startAt": "2026-12-05T19:16:16.000Z",
+    "endAt": null,
+    "created_at": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "review_import_id": "review-2026-12-05-meta-sextorsion"
+  },
+  {
+    "startAt": "2026-12-05T00:00:00.000Z",
+    "category": "politique",
+    "editorialStatus": "published",
+    "title": "Éric Zemmour pris à partie à Amiens lors d’un déplacement de campagne",
+    "slug": "zemmour-amiens-decembre-2026",
+    "summary": "Le 5 décembre, Éric Zemmour est pris à partie lors d’une visite de marché à Amiens, au milieu de slogans hostiles et de jets d’œufs. Il se réfugie dans la cathédrale avant une sortie encadrée par la police ; trois personnes sont interpellées. Le candidat met en cause la gauche. Les responsabilités individuelles et les suites judiciaires restent à distinguer de ces accusations politiques.",
+    "angleNote": "Le candidat et ses soutiens dénoncent les entraves à sa campagne et accusent leurs adversaires de gauche. Les médias relatent l’hostilité du rassemblement et l’intervention policière. Le clivage porte sur la liberté de déplacement et les formes de contestation ; slogans, dégradations et violences doivent être distingués, sans attribuer chaque geste à tout un courant politique.",
+    "id": 299,
+    "endAt": null,
+    "created_at": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "review_import_id": "review-2026-12-05-zemmour-amiens"
+  },
+  {
+    "startAt": "2026-12-05T00:00:00.000Z",
+    "category": "politique",
+    "editorialStatus": "published",
+    "title": "Au Havre, Jean-Luc Mélenchon mobilise ses soutiens pour la présidentielle",
+    "slug": "melenchon-havre-decembre-2026",
+    "summary": "Le 5 décembre, Jean-Luc Mélenchon tient un meeting au Havre et cherche à élargir son soutien en vue de la présidentielle. Il attaque notamment des candidats de droite et le RN, alors que les discussions avec les écologistes restent un enjeu de rassemblement. Les chiffres de participation varient selon que l’on compte la salle seule ou les personnes présentes à l’extérieur.",
+    "angleNote": "LFI met en avant la mobilisation populaire et la confrontation des programmes. La presse politique examine la stratégie d’élargissement et les alliances à gauche, tandis que des adversaires contestent le discours du candidat. Le clivage avec la droite et le RN est explicite ; les débats entre partenaires potentiels relèvent aussi d’enjeux de stratégie, sans accord final à présumer.",
+    "id": 300,
+    "endAt": null,
+    "created_at": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "review_import_id": "review-2026-12-05-melenchon-havre"
+  },
+  {
+    "startAt": "2026-12-02T00:00:00.000Z",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "Agression de Julie Martinez à Clichy : enquête et réactions politiques",
+    "slug": "martinez-agression-decembre-2026",
+    "summary": "Julie Martinez, élue socialiste d’opposition à Clichy-la-Garenne et enceinte, est agressée et menacée le 2 décembre devant son domicile, puis hospitalisée. Un suspect est interpellé et doit être jugé en mars pour menaces. L’affaire survient dans un contexte de tensions municipales et de soupçons de fraude électorale, sans qu’un lien de commandite soit judiciairement établi.",
+    "angleNote": "Le PS et ses soutiens dénoncent une violence politique et demandent que les circonstances soient éclaircies. La presse généraliste rappelle les tensions municipales et les enquêtes sur des soupçons de fraude, tandis que les chaînes détaillent l’agression et les suites pénales. La convergence sur la gravité des faits ne permet pas d’en déduire l’identité d’un éventuel commanditaire.",
+    "id": 301,
+    "endAt": null,
+    "created_at": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "review_import_id": "review-2026-12-05-martinez-agression"
+  },
+  {
+    "startAt": "2026-12-04T00:00:00.000Z",
+    "category": "societe",
+    "editorialStatus": "published",
+    "title": "Cyberattaque contre Gironde Numérique : données et services publics exposés",
+    "slug": "gironde-numerique-decembre-2026",
+    "summary": "Une intrusion détectée le 4 décembre conduit Gironde Numérique à suspendre plusieurs services utilisés par des collectivités. Des pirates revendiquent le vol de plus de 200 000 fichiers ; une analyse évoque environ 55 000 personnes potentiellement concernées. L’organisme poursuit ses investigations : la nature et l’étendue exactes de la fuite restent à confirmer.",
+    "angleNote": "La presse locale met en avant les personnes potentiellement exposées et la sensibilité des documents, tandis que l’information nationale reprend aussi la réponse de l’organisme public. Les publications convergent sur la protection des données et la continuité des services. Il s’agit surtout d’une différence de focale, sans clivage politique collectif établi dans ce corpus.",
+    "id": 302,
+    "endAt": null,
+    "created_at": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "review_import_id": "review-2026-12-05-gironde-numerique"
+  },
+  {
+    "startAt": "2026-12-04T00:00:00.000Z",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Un F-16 américain tombe près d’Ormuz, son pilote est secouru",
+    "slug": "f16-iran-decembre-2026",
+    "summary": "Un pilote américain est secouru le 4 décembre après une éjection au large des côtes d’Oman, près du détroit d’Ormuz. Une enquête doit établir pourquoi son F-16 est tombé. Le commandement iranien évoque un tir ami, tandis que des publications relayent d’autres hypothèses. Le sauvetage est confirmé ; l’origine exacte de l’incident ne l’est pas dans les sources consultées.",
+    "angleNote": "Les médias internationaux convergent sur le sauvetage, mais accordent une place variable aux hypothèses de tir iranien, de tir ami ou de défaillance. Certaines analyses alertent sur une escalade entre Washington et Téhéran. Le désaccord porte surtout sur la cause et ses implications ; aucune hypothèse militaire ne doit être transformée en conclusion d’enquête.",
+    "id": 303,
+    "endAt": null,
+    "created_at": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "review_import_id": "review-2026-12-05-f16-iran"
+  },
+  {
+    "startAt": "2026-12-04T00:00:00.000Z",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Pakistan : attaque et prise d’otages sur un site minier du Baloutchistan",
+    "slug": "baloutchistan-otages-decembre-2026",
+    "summary": "Une attaque revendiquée par des séparatistes vise, les 4 et 5 décembre, un site minier de Barrick au Baloutchistan pakistanais. Plusieurs personnes sont tuées et des travailleurs, dont des étrangers, pris en otage. Les autorités interviennent. Les bilans successifs diffèrent ; ils ne doivent pas être additionnés comme s’ils décrivaient des victimes distinctes.",
+    "angleNote": "La presse internationale relie le drame humain aux tensions séparatistes et au contrôle des richesses minières. Les autorités mettent en avant la sécurité et la protection du projet, tandis que les motivations revendiquées dénoncent l’accaparement des ressources. Le corpus expose ces récits opposés sans légitimer les attaques ni assimiler la population locale aux groupes armés.",
+    "id": 304,
+    "endAt": null,
+    "created_at": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "review_import_id": "review-2026-12-05-baloutchistan-otages"
+  },
+  {
+    "startAt": "2026-12-04T00:00:00.000Z",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Donald Trump nomme Mike Waltz porte-parole de la Maison-Blanche",
+    "slug": "waltz-nomination-decembre-2026",
+    "summary": "Le 4 décembre, Donald Trump annonce la nomination de Mike Waltz, ambassadeur américain à l’ONU, comme porte-parole de la Maison-Blanche à compter du 1er janvier 2027. Ancien conseiller à la sécurité nationale, il avait quitté ce poste après l’ajout d’un journaliste à une discussion Signal sur des frappes. Son remplacement à l’ONU doit encore être annoncé.",
+    "angleNote": "La présidence vante le parcours et la fidélité du futur porte-parole. La presse internationale insiste sur son retour au premier plan après l’affaire Signal, les médias de gauche appuyant davantage le contraste avec cet échec. La différence porte surtout sur le bilan et la confiance présidentielle ; la nomination ne constitue pas encore un bilan de ses nouvelles fonctions.",
+    "id": 305,
+    "endAt": null,
+    "created_at": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "review_import_id": "review-2026-12-05-waltz-nomination"
   }
 ]
