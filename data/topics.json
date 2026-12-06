@@ -119,7 +119,7 @@
     "startAt": "2026-11-08T00:00:00.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
     "review_import_id": "review-2026-11-15-cnews-petition",
     "category": "medias",
     "editorialStatus": "published"
@@ -225,13 +225,13 @@
   {
     "title": "Présidentielle à droite et au centre : primaire ou débat, les stratégies divergent",
     "slug": "presidentielle-2027-primaire-droite-centre-larcher",
-    "summary": "Le dîner organisé par Gérard Larcher ne règle pas la méthode de désignation à droite et au centre. Édouard Philippe refuse toujours une primaire, tandis qu’un sondage place David Lisnard dans certaines configurations au second tour. Ces intentions de vote décrivent un échantillon à un moment donné, pas une qualification acquise ni un accord entre candidats.",
+    "summary": "Le 6 décembre, 187 parlementaires de droite et du centre réclament un débat entre quatre candidats à la présidentielle. Édouard Philippe se dit prêt à participer au rendez-vous du 12 janvier, tout en refusant une primaire. Les échanges sur la méthode continuent : accepter un débat ne vaut ni accord sur un candidat unique ni ralliement à une procédure de départage.",
     "angleNote": "Les partisans d’une primaire défendent la légitimité du vote, tandis que d’autres candidats veulent conserver leur autonomie. Les sondages renforcent la compétition et les débats sur le candidat le mieux placé. Le clivage porte sur le départage et le leadership, sans permettre de déduire le futur choix de tous les électeurs de droite et du centre.",
     "id": 18,
     "startAt": "2026-11-08T11:50:37.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
     "review_import_id": "review-2026-11-15-primaire-droite-centre",
     "category": "politique",
     "editorialStatus": "published"
@@ -459,7 +459,7 @@
     "startAt": "2026-11-09T08:12:23.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
     "review_import_id": "review-2026-11-15-nvidia-huang",
     "category": "economie",
     "editorialStatus": "published"
@@ -847,13 +847,13 @@
     "editorialStatus": "published",
     "title": "Logement : échec du compromis parlementaire, le gouvernement annonce une nouvelle lecture",
     "slug": "passoires-thermiques-novembre-2026",
-    "summary": "Députés et sénateurs échouent le 2 décembre à trouver un compromis sur le projet de loi logement en commission mixte paritaire. Le gouvernement annonce une nouvelle lecture après les débats budgétaires. Les mesures sur les locations, l’investissement et les passoires thermiques restent donc à distinguer du droit applicable : le texte n’est pas définitivement adopté.",
-    "angleNote": "Les promoteurs du texte invoquent l’urgence du logement et de l’investissement ; les désaccords parlementaires portent sur les arbitrages et les protections. Les récits soulignent l’échec du compromis sans établir un refus de toute réforme. La tension entre relance de l’offre et garanties pour les habitants demeure dans les choix à venir.",
+    "summary": "Après l’échec du compromis parlementaire du 2 décembre, le gouvernement propose de retirer du projet de loi logement le droit de veto des maires sur les attributions de logements sociaux. Il annonce une nouvelle lecture à l’Assemblée et vise une adoption avant fin janvier. Ce retrait envisagé et ce calendrier ne signifient pas que le texte a déjà été définitivement adopté.",
+    "angleNote": "L’exécutif présente ce retrait comme une concession pour débloquer la réforme. Des oppositions venues de droite, du centre et de gauche contestent le veto municipal, tandis que le débat général reste celui de l’offre et des garanties pour les habitants. Le clivage ne suit donc pas une seule frontière partisane ; l’accord sur une suppression ne vaut pas accord sur tout le projet.",
     "id": 62,
     "startAt": "2026-11-17T08:46:21.000Z",
     "endAt": null,
     "created_at": "2026-11-18T21:09:06.095Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
     "review_import_id": "review-2026-11-18-passoires-thermiques"
   },
   {
@@ -2203,15 +2203,15 @@
   {
     "category": "international",
     "editorialStatus": "published",
-    "title": "Israël : Eisenkot annonce de nouveaux accords, avant l’approbation d’un gouvernement",
+    "title": "Israël : Eisenkot annonce pouvoir former un gouvernement, avant le vote de confiance",
     "slug": "coalition-israel-novembre-2026",
-    "summary": "Gadi Eisenkot cherche à réunir une majorité après plusieurs accords entre partis de son bloc. Le 3 décembre, le refus de Naftali Bennett de dépendre d’un soutien des partis arabes complique les négociations. La formation d’un cabinet et son approbation par la Knesset restent à obtenir : les accords annoncés ne valent pas investiture.",
+    "summary": "Le 6 décembre, Gadi Eisenkot annonce au président israélien être en mesure de former un gouvernement d’urgence, d’abord minoritaire, pour remplacer Benyamin Netanyahou. Les discussions se poursuivent pour élargir ses soutiens. Il doit encore obtenir la confiance de la Knesset dans les sept jours : cette annonce n’équivaut pas à une investiture déjà acquise.",
     "angleNote": "Les médias opposent l’objectif commun de remplacer Netanyahu aux désaccords de ses adversaires sur les soutiens acceptables. Les questions du vote arabe et du service militaire des ultraorthodoxes structurent les négociations. Le clivage traverse le camp du changement ; la presse souligne la fragilité de l’accord plutôt qu’une alternance déjà acquise.",
     "id": 159,
     "startAt": "2026-11-26T17:02:09.000Z",
     "endAt": null,
     "created_at": "2026-11-27T02:28:50.757Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
     "review_import_id": "review-2026-11-27-coalition-israel"
   },
   {
@@ -2351,7 +2351,7 @@
     "id": 169,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
     "review_import_id": "review-2026-11-30-canon-biarritz"
   },
   {
@@ -2379,7 +2379,7 @@
     "id": 171,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
     "review_import_id": "review-2026-11-30-legislatives-espagne"
   },
   {
@@ -2435,7 +2435,7 @@
     "id": 175,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
     "review_import_id": "review-2026-11-30-budget-etat-2027"
   },
   {
@@ -2463,7 +2463,7 @@
     "id": 177,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
     "review_import_id": "review-2026-11-30-duterte-cpi"
   },
   {
@@ -2519,7 +2519,7 @@
     "id": 181,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
     "review_import_id": "review-2026-11-30-blogueuse-iran"
   },
   {
@@ -2603,7 +2603,7 @@
     "id": 187,
     "endAt": null,
     "created_at": "2026-12-03T21:01:04.554Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
     "review_import_id": "review-2026-12-03-climat-2026"
   },
   {
@@ -2624,14 +2624,14 @@
     "startAt": "2026-12-01T00:00:00.000Z",
     "category": "international",
     "editorialStatus": "published",
-    "title": "Marine Le Pen prépare une rencontre avec Meloni et conteste la reconnaissance de la Palestine",
+    "title": "À Rome, Marine Le Pen et Giorgia Meloni affichent leur rapprochement européen",
     "slug": "lepen-diplomatie-decembre-2026",
-    "summary": "Marine Le Pen doit participer le 6 décembre à Rome à un événement du parti de Giorgia Meloni. Elle affirme aussi vouloir revenir, si elle est élue, sur la reconnaissance française de l’État de Palestine. Ces prises de position de campagne et cette visite annoncée ne sont pas des décisions diplomatiques de la France ni une rencontre déjà tenue.",
-    "angleNote": "Les soutiens du rapprochement des droites européennes y voient une alliance stratégique. Les analyses critiques soulignent le choix des interlocuteurs, notamment après le refus d’un déplacement en Ukraine. Le clivage porte sur les alliances et la reconnaissance palestinienne, sans attribuer une ligne internationale identique à tous les partis concernés.",
+    "summary": "Le 6 décembre à Rome, Marine Le Pen rencontre Giorgia Meloni et appelle à une alliance de la France, de l’Italie et de l’Espagne pour réorienter l’Union européenne. Elle confirme aussi vouloir maintenir la France dans l’Otan. Ces positions de campagne et ce rapprochement ne constituent pas une alliance gouvernementale déjà conclue ni une décision diplomatique française.",
+    "angleNote": "Les soutiens du rapprochement des droites européennes valorisent la souveraineté et la coopération entre nations. Des médias critiques y voient un axe réactionnaire, tandis que d’autres analyses soulignent les désaccords persistants sur l’Europe et la sécurité. Le clivage est fort sur l’orientation proposée, sans faire de tous les partis concernés un bloc international homogène.",
     "id": 189,
     "endAt": null,
     "created_at": "2026-12-03T21:01:04.554Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
     "review_import_id": "review-2026-12-03-lepen-diplomatie"
   },
   {
@@ -2911,7 +2911,7 @@
     "id": 209,
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
     "review_import_id": "review-2026-12-04-lfi-noel"
   },
   {
@@ -2953,7 +2953,7 @@
     "startAt": "2026-12-02T18:45:21.000Z",
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
     "review_import_id": "review-2026-12-04-document-moscou"
   },
   {
@@ -3311,13 +3311,13 @@
     "editorialStatus": "published",
     "title": "Fabien Roussel veut reconquérir les électeurs populaires tentés par le RN",
     "slug": "roussel-campagne-decembre-2026",
-    "summary": "Dans une lettre ouverte et plusieurs interventions début décembre, Fabien Roussel s’adresse aux électeurs déçus par la gauche, abstentionnistes ou tentés par le RN. Le candidat communiste maintient sa campagne et défend salaires, services publics et industrie. Cette démarche ne constitue ni une alliance de toute la gauche ni une mesure de transfert réel des voix.",
+    "summary": "Le 6 décembre à Avion, Fabien Roussel confirme qu’il maintient sa candidature présidentielle et défend salaires, protection sociale et services publics. Il veut reconquérir les électeurs populaires et appelle à une gauche capable de dialoguer. Sa démarche se poursuit malgré les soutiens communistes à d’autres candidats ; elle ne constitue pas un rassemblement déjà acquis de toute la gauche.",
     "angleNote": "La communication communiste privilégie le travail, le pouvoir d’achat et la reconquête populaire. La presse généraliste replace cette stratégie dans la dispersion de la gauche et le rapport de force avec le RN. Le corpus montre surtout une différence de focale entre projet social et viabilité électorale, sans établir que tous les électeurs visés y adhèrent.",
     "id": 238,
     "startAt": "2026-12-01T07:48:00.000Z",
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
     "review_import_id": "review-2026-12-04-roussel-campagne"
   },
   {
@@ -3563,13 +3563,13 @@
     "editorialStatus": "published",
     "title": "Vitry-sur-Seine : le projet d’incinérateur contesté jusque chez les écologistes",
     "slug": "incinerateur-vitry-decembre-2026",
-    "summary": "Le projet d’incinérateur Thermo-sur-Seine à Vitry, lié au chauffage urbain parisien, suscite une opposition locale et des dissensions écologistes. La ville de Paris annonce une réévaluation et une étude indépendante. Cette étape ne vaut ni abandon du projet ni validation de son innocuité environnementale.",
+    "summary": "Le 6 décembre, les habitants de Vitry-sur-Seine sont consultés sur le projet d’incinérateur Thermo-sur-Seine, contesté pour ses effets sanitaires et environnementaux. Les reportages décrivent une forte affluence aux urnes. Le résultat n’est pas confirmé dans les publications retenues ; cette consultation et la réévaluation annoncée à Paris ne valent pas encore abandon du projet.",
     "angleNote": "La presse d’enquête met en avant les risques de pollution, le coût et les hésitations des décideurs. La couverture locale et politique souligne les divisions entre sections écologistes. Le clivage traverse donc un même courant et oppose différents arbitrages sur l’énergie et les déchets, plutôt qu’un affrontement simple entre écologistes et non-écologistes.",
     "id": 256,
     "startAt": "2026-12-02T15:40:00.000Z",
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
     "review_import_id": "review-2026-12-04-incinerateur-vitry"
   },
   {
@@ -3639,7 +3639,7 @@
     "id": 261,
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
     "review_import_id": "review-2026-12-04-restitution-amerindiens"
   },
   {
@@ -3779,21 +3779,21 @@
     "id": 271,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
     "review_import_id": "review-2026-12-05-lagarde-wef"
   },
   {
     "category": "politique",
     "editorialStatus": "published",
-    "title": "Avant La Villette, la gauche sociale-démocrate cherche sa stratégie présidentielle",
+    "title": "À La Villette, Raphaël Glucksmann mobilise sa gauche et critique le duel RN-LFI",
     "slug": "glucksmann-meeting-decembre-2026",
-    "summary": "Raphaël Glucksmann prépare un meeting à La Villette le 6 décembre, dans une campagne où la stratégie de François Hollande et les alliances à gauche restent débattues. Les publications des 4 et 5 décembre décrivent les préparatifs, les ambitions et les concurrences. Elles ne rendent pas encore compte d’un rassemblement achevé ni d’un accord de candidature.",
-    "angleNote": "Dans la gauche sociale-démocrate, les appels au rassemblement coexistent avec la concurrence entre candidatures et avec les critiques de LFI. La presse explore le programme et la capacité à élargir une base électorale. Les divergences documentées sont surtout stratégiques ; elles ne permettent pas de présenter tout cet espace politique comme réuni derrière un même candidat.",
+    "summary": "Le 6 décembre à La Villette, Raphaël Glucksmann tient son premier grand meeting parisien de campagne et cherche à remobiliser la gauche sociale-démocrate. Il promet des réformes institutionnelles et industrielles et présente le duel RN-LFI comme une impasse. La mobilisation de ses soutiens ne constitue ni un accord de toute la gauche ni une progression électorale déjà démontrée.",
+    "angleNote": "Le camp social-démocrate du candidat défend une alternative européenne et réformatrice au RN et à LFI. À gauche, une critique porte sur la dureté de ses attaques contre Mélenchon, accusée de banaliser l’extrême droite. La presse examine aussi la place de François Hollande et les capacités de rassemblement. Le clivage est à la fois programmatique et stratégique dans cet espace politique.",
     "id": 272,
     "startAt": "2026-12-04T11:00:00.000Z",
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
     "review_import_id": "review-2026-12-05-glucksmann-meeting"
   },
   {
@@ -3807,7 +3807,7 @@
     "id": 273,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
     "review_import_id": "review-2026-12-05-malm-expulsion"
   },
   {
@@ -3899,13 +3899,13 @@
     "editorialStatus": "published",
     "title": "Mort de Quentin Deranque : controverse sur des messages attribués à Raphaël Arnault",
     "slug": "deranque-messages-decembre-2026",
-    "summary": "Des articles relaient des messages attribués à Raphaël Arnault après les violences du 12 février ayant entraîné la mort de Quentin Deranque. À droite, des responsables réclament sa démission et mettent en cause sa réaction. Ces révélations alimentent une polémique politique ; elles ne valent pas une décision de justice établissant sa participation aux violences.",
-    "angleNote": "Des responsables de droite et d’extrême droite invoquent ces messages pour dénoncer le rapport de la gauche radicale à la violence et demander des sanctions politiques. Les médias reprennent les révélations et leur chronologie. L’intensité polémique est forte ; les accusations de complicité doivent rester attribuées à leurs auteurs et séparées des faits judiciairement établis.",
+    "summary": "Après la révélation de messages attribués à Raphaël Arnault le soir des violences contre Quentin Deranque, le porte-parole du gouvernement réclame sa démission le 6 décembre. L’avocate du député conteste les conclusions tirées de ces échanges et affirme qu’il ignorait alors la gravité des blessures. Les accusations politiques ne valent pas une culpabilité judiciairement établie.",
+    "angleNote": "La droite, l’extrême droite et le porte-parole gouvernemental invoquent les messages pour demander des sanctions politiques et critiquer LFI. La défense dénonce une cabale et conteste ce qu’ils permettraient de savoir sur la connaissance des faits. Le clivage est vif sur la responsabilité politique ; les interprétations concurrentes doivent rester distinctes de l’état de l’enquête.",
     "id": 280,
     "startAt": "2026-12-04T08:40:05.000Z",
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
     "review_import_id": "review-2026-12-05-deranque-messages"
   },
   {
@@ -3961,7 +3961,7 @@
     "id": 284,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
     "review_import_id": "review-2026-12-05-vatry-fermeture"
   },
   {
@@ -3970,12 +3970,12 @@
     "editorialStatus": "published",
     "title": "Liban : le Hezbollah accentue la pression dans une affaire d’explosifs",
     "slug": "heztensions-liban-decembre-2026",
-    "summary": "Les 4 et 5 décembre, le Hezbollah accroît la pression autour des poursuites visant cinq de ses membres dans une affaire d’explosifs examinée par la justice libanaise. Des mobilisations accompagnent ses critiques des autorités. L’épisode intervient dans le débat sur le désarmement du mouvement et l’autorité de l’État, sans résumer à lui seul les positions de la population libanaise.",
+    "summary": "Le 6 décembre, de nouveaux affrontements opposent au Liban des partisans du Hezbollah aux forces de l’ordre autour d’une affaire d’explosifs renvoyée devant la justice. Le président dénonce une atteinte à la sécurité de l’État. Le mouvement conteste la procédure dans un contexte de débat sur son désarmement ; ces mobilisations ne résument pas l’avis de toute la population.",
     "angleNote": "La presse internationale présente l’affrontement entre les soutiens du Hezbollah et les institutions étatiques sous les angles judiciaire, sécuritaire et politique. Les revendications du mouvement s’opposent aux exigences d’autorité de l’État et de désarmement. Le clivage est fort, mais les mobilisations observées ne permettent pas d’attribuer une même position à toute une communauté.",
     "id": 285,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
     "review_import_id": "review-2026-12-05-heztensions-liban"
   },
   {
@@ -3996,14 +3996,14 @@
     "startAt": "2026-12-05T00:00:00.000Z",
     "category": "international",
     "editorialStatus": "published",
-    "title": "Présidentielle en Gambie : Adama Barrow brigue un troisième mandat",
+    "title": "Présidentielle en Gambie : Adama Barrow déclaré réélu pour un troisième mandat",
     "slug": "gambie-election-decembre-2026",
-    "summary": "Le 5 décembre, les électeurs gambiens votent pour choisir leur président parmi sept candidats, dont le sortant Adama Barrow. Sa candidature à un troisième mandat est permise par le cadre en vigueur, malgré ses précédents engagements de réforme. Les publications retenues décrivent le scrutin et ses enjeux ; elles ne constituent pas encore l’annonce de résultats définitifs.",
+    "summary": "Le 6 décembre, la commission électorale gambienne déclare Adama Barrow réélu pour un troisième mandat avec environ 39 % des voix. Le scrutin à un tour récompense le candidat arrivé en tête sans exiger la majorité absolue. La limitation des mandats reste au cœur des critiques, mais cette troisième candidature était permise par la Constitution en vigueur.",
     "angleNote": "La presse internationale insiste sur le bilan du pouvoir, les attentes économiques et la promesse non tenue de limiter les mandats. Le camp présidentiel défend la continuité, tandis que ses opposants critiquent la prolongation du pouvoir. L’enjeu démocratique structure le cadrage, sans que l’existence d’une troisième candidature suffise à démontrer une illégalité du scrutin.",
     "id": 287,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
     "review_import_id": "review-2026-12-05-gambie-election"
   },
   {
@@ -4017,7 +4017,7 @@
     "id": 288,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
     "review_import_id": "review-2026-12-05-periscolaire-paris"
   },
   {
@@ -4040,12 +4040,12 @@
     "editorialStatus": "published",
     "title": "Téléthon : recherche médicale et critique du regard porté sur le handicap",
     "slug": "telethon-validisme-decembre-2026",
-    "summary": "Les 4 et 5 décembre, le Téléthon mobilise pour financer la recherche sur les maladies rares. Des collectifs de personnes handicapées contestent toutefois certaines représentations de l’événement, qu’ils jugent misérabilistes. L’AFM défend l’utilité des dons et les progrès thérapeutiques. Ce débat ne signifie pas que toutes les personnes concernées partagent une même appréciation.",
+    "summary": "La 40e édition du Téléthon s’achève dans la nuit du 5 au 6 décembre avec 83,8 millions d’euros de promesses de dons, selon l’AFM. Ce montant provisoire ne correspond pas encore aux sommes définitivement encaissées. La collecte pour la recherche s’accompagne d’un débat avec des collectifs qui contestent certaines représentations du handicap, sans unanimité parmi les personnes concernées.",
     "angleNote": "Les organisateurs et leurs soutiens privilégient la solidarité, les dons et les avancées de la recherche. Des collectifs antivalidistes demandent de placer les droits et l’autonomie au centre, plutôt que la compassion. Le clivage porte sur la représentation du handicap et le modèle de mobilisation ; défendre la recherche et critiquer sa mise en scène ne sont pas nécessairement incompatibles.",
     "id": 290,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
     "review_import_id": "review-2026-12-05-telethon-validisme"
   },
   {
@@ -4101,7 +4101,7 @@
     "startAt": "2026-12-04T06:00:00.000Z",
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
     "review_import_id": "review-2026-12-05-jouets-ia"
   },
   {
@@ -4115,7 +4115,7 @@
     "id": 295,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
     "review_import_id": "review-2026-12-05-fort-hood-execution"
   },
   {
@@ -4129,7 +4129,7 @@
     "id": 296,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
     "review_import_id": "review-2026-12-05-braunpivet-institutions"
   },
   {
@@ -4138,12 +4138,12 @@
     "editorialStatus": "published",
     "title": "La France veut réduire de moitié les visas délivrés aux ressortissants russes",
     "slug": "visas-russes-decembre-2026",
-    "summary": "Le 5 décembre à Narva, Jean-Noël Barrot annonce vouloir diviser par deux, en 2027 par rapport à 2025, le nombre de visas accordés aux ressortissants russes. Des contrôles visant les déplacements diplomatiques sont aussi évoqués. Cette orientation s’inscrit dans les tensions sécuritaires avec Moscou ; elle ne correspond pas à une interdiction générale d’entrée de tous les Russes.",
+    "summary": "Le 5 décembre en Estonie, Jean-Noël Barrot annonce vouloir diviser par deux, en 2027 par rapport à 2025, les visas touristiques délivrés aux ressortissants russes. Le contrôle des déplacements de diplomates doit aussi être renforcé. La mesure annoncée s’inscrit dans les tensions sécuritaires avec Moscou ; elle ne constitue pas une interdiction générale d’entrée de tous les Russes.",
     "angleNote": "La presse française et internationale privilégie la sécurité européenne, les risques d’ingérence et le signal diplomatique adressé à Moscou. Les différences de cadrage concernent l’ampleur des restrictions et leurs publics. Le corpus ne suffit pas à attribuer un avis unique aux ressortissants russes ; la portée exacte de l’annonce compte davantage qu’une présentation en fermeture totale.",
     "id": 297,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
     "review_import_id": "review-2026-12-05-visas-russes"
   },
   {
@@ -4171,7 +4171,7 @@
     "id": 299,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
     "review_import_id": "review-2026-12-05-zemmour-amiens"
   },
   {
@@ -4180,12 +4180,12 @@
     "editorialStatus": "published",
     "title": "Au Havre, Jean-Luc Mélenchon mobilise ses soutiens pour la présidentielle",
     "slug": "melenchon-havre-decembre-2026",
-    "summary": "Le 5 décembre, Jean-Luc Mélenchon tient un meeting au Havre et cherche à élargir son soutien en vue de la présidentielle. Il attaque notamment des candidats de droite et le RN, alors que les discussions avec les écologistes restent un enjeu de rassemblement. Les chiffres de participation varient selon que l’on compte la salle seule ou les personnes présentes à l’extérieur.",
-    "angleNote": "LFI met en avant la mobilisation populaire et la confrontation des programmes. La presse politique examine la stratégie d’élargissement et les alliances à gauche, tandis que des adversaires contestent le discours du candidat. Le clivage avec la droite et le RN est explicite ; les débats entre partenaires potentiels relèvent aussi d’enjeux de stratégie, sans accord final à présumer.",
+    "summary": "Le meeting de Jean-Luc Mélenchon au Havre, le 5 décembre, mêle appel à élargir la base insoumise et attaques contre la droite et le RN. BFMTV interrompt sa retransmission après des critiques visant la chaîne et son propriétaire ; sa direction défend son indépendance. Les organisateurs revendiquent près de 10 000 personnes, en incluant les participants à l’extérieur de la salle.",
+    "angleNote": "LFI défend la mobilisation populaire et critique la concentration des médias ainsi qu’un traitement qu’elle juge hostile. BFMTV conteste ces accusations et dénonce les attaques contre sa rédaction. La presse examine aussi le programme et la stratégie face à la droite. Au clivage électoral s’ajoute un conflit explicite sur la liberté éditoriale et l’indépendance journalistique.",
     "id": 300,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
     "review_import_id": "review-2026-12-05-melenchon-havre"
   },
   {
@@ -4199,7 +4199,7 @@
     "id": 301,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
     "review_import_id": "review-2026-12-05-martinez-agression"
   },
   {
@@ -4257,5 +4257,173 @@
     "created_at": "2026-12-05T21:57:45.545Z",
     "updatedAt": "2026-12-05T21:57:45.545Z",
     "review_import_id": "review-2026-12-05-waltz-nomination"
+  },
+  {
+    "startAt": "2026-12-05T00:00:00.000Z",
+    "category": "politique",
+    "editorialStatus": "published",
+    "title": "Marine Le Pen évoque ses options judiciaires et sa dernière campagne présidentielle",
+    "slug": "lepen-candidature-decembre-2026",
+    "summary": "Dans un entretien à LCI, Marine Le Pen affirme qu’elle ne se représentera plus à la présidentielle en cas de défaite en 2027. Elle évoque aussi la possibilité de retirer son pourvoi en cassation dans l’affaire des assistants parlementaires européens si celui-ci menaçait sa candidature. Ces déclarations conditionnelles ne signifient ni retrait actuel ni éligibilité définitivement acquise.",
+    "angleNote": "La candidate met en avant sa détermination pour 2027 tout en envisageant l’après-défaite. La presse généraliste insiste davantage sur les contraintes judiciaires ou sur la fin possible d’un cycle politique. Le corpus révèle surtout des différences de focale entre stratégie de campagne et calendrier pénal ; il ne suffit pas à décrire une position commune de tous les électeurs du RN.",
+    "id": 306,
+    "endAt": null,
+    "created_at": "2026-12-06T21:29:42.183Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
+    "review_import_id": "review-2026-12-06-lepen-candidature"
+  },
+  {
+    "startAt": "2026-12-06T00:00:00.000Z",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Présidence de la FIFA : Philippe Diallo défend une rupture de gouvernance",
+    "slug": "fifa-campagne-decembre-2026",
+    "summary": "Le 6 décembre à Belfast, Philippe Diallo présente sa candidature à la présidence de la FIFA devant les fédérations membres de l’UEFA. Il promet davantage de transparence et critique l’exercice du pouvoir de Gianni Infantino, candidat à sa succession. Le débat porte sur la gouvernance et les intérêts de l’institution ; aucun résultat électoral n’est encore acquis.",
+    "angleNote": "Le candidat réformateur et ses soutiens dénoncent la personnalisation du pouvoir et demandent des règles plus prévisibles. Les médias privilégient la transparence, la responsabilité des dirigeants et la crédibilité de l’institution. Le désaccord est institutionnel, au-delà des résultats sportifs ; le corpus reste surtout centré sur le challenger et ne résume pas toute la défense du sortant.",
+    "id": 307,
+    "endAt": null,
+    "created_at": "2026-12-06T21:29:42.183Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
+    "review_import_id": "review-2026-12-06-fifa-campagne"
+  },
+  {
+    "startAt": "2026-12-06T00:00:00.000Z",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "Concessions portuaires africaines : Vincent Bolloré attendu en procès",
+    "slug": "bollore-proces-decembre-2026",
+    "summary": "Le procès de Vincent Bolloré dans l’affaire des concessions portuaires africaines doit s’ouvrir le 7 décembre à Paris. Les poursuites concernent notamment des prestations de communication liées à des campagnes présidentielles au Togo et en Guinée et les avantages industriels soupçonnés en retour. Le procès annoncé n’a pas encore livré de jugement ; la présomption d’innocence demeure.",
+    "angleNote": "La presse d’enquête et une partie de la presse de gauche relient l’affaire aux rapports de pouvoir économiques en Afrique et à la construction d’un empire médiatique. D’autres récits privilégient la chronologie judiciaire. Les publications convergent sur l’importance du procès, avec des cadrages plus ou moins accusateurs ; les accusations doivent rester distinguées du jugement à venir.",
+    "id": 308,
+    "endAt": null,
+    "created_at": "2026-12-06T21:29:42.183Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
+    "review_import_id": "review-2026-12-06-bollore-proces"
+  },
+  {
+    "startAt": "2026-12-06T00:00:00.000Z",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Les Houthis revendiquent une frappe contre la tour Al-Faisaliah à Riyad",
+    "slug": "riyad-houthis-decembre-2026",
+    "summary": "Le 6 décembre, la tour Al-Faisaliah, à Riyad, est endommagée par une frappe revendiquée par les Houthis du Yémen. Les autorités saoudiennes ne signalent pas de victime dans leur premier bilan. L’attaque intervient après des menaces et des bombardements au Yémen. Les explications données par les belligérants doivent être distinguées des constats sur les lieux.",
+    "angleNote": "Les médias internationaux insistent sur la vulnérabilité d’un symbole de la capitale et sur le risque d’escalade régionale. Les Houthis présentent la frappe comme une riposte, tandis que le camp saoudien la condamne comme une attaque terroriste. Le clivage est géopolitique : les récits de justification s’opposent, sans que leur reprise médiatique vaille adhésion à l’un des camps.",
+    "id": 309,
+    "endAt": null,
+    "created_at": "2026-12-06T21:29:42.183Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
+    "review_import_id": "review-2026-12-06-riyad-houthis"
+  },
+  {
+    "startAt": "2026-12-06T00:00:00.000Z",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Gaza : Israël annonce la mort du chef militaire du Hamas dans une frappe",
+    "slug": "hamas-chef-decembre-2026",
+    "summary": "Le 6 décembre, Israël annonce avoir tué le chef de la branche militaire du Hamas à Gaza dans une frappe nocturne. Des sources proches du mouvement confirment sa mort à l’AFP. L’hôpital Al-Chifa fait aussi état de victimes civiles, dont des enfants. Les bilans et les motifs militaires avancés doivent être attribués à leurs sources, sans effacer les conséquences pour les habitants.",
+    "angleNote": "Les publications convergent sur la mort annoncée du responsable, mais varient entre lecture militaire, fragilité de la trêve et victimes civiles. Le gouvernement israélien invoque la lutte contre le réarmement du Hamas ; d’autres cadrages soulignent la poursuite des frappes et leur coût humain. Cette différence de focale ne permet pas de déduire une opinion uniforme de chaque type de média.",
+    "id": 310,
+    "endAt": null,
+    "created_at": "2026-12-06T21:29:42.183Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
+    "review_import_id": "review-2026-12-06-hamas-chef"
+  },
+  {
+    "startAt": "2026-12-06T00:00:00.000Z",
+    "category": "politique",
+    "editorialStatus": "published",
+    "title": "David Lisnard : percée dans les sondages, ralliements et critiques du programme",
+    "slug": "lisnard-campagne-decembre-2026",
+    "summary": "Le 6 décembre, des enquêtes d’opinion et de nouveaux soutiens parlementaires renforcent la visibilité de David Lisnard dans la campagne présidentielle. Guillaume Kasbarian annonce notamment son ralliement, tandis que François Bayrou critique vivement son programme. Les sondages décrivent des intentions de vote à une date donnée, et non une qualification ou une victoire déjà acquise.",
+    "angleNote": "Une partie de la droite libérale et des élus venus du centre défend une rupture réformatrice. D’autres centristes, dont François Bayrou, dénoncent un projet menaçant les protections sociales et les services publics. Le clivage traverse donc l’ancien espace majoritaire et porte sur l’ampleur de la libéralisation ; les commentaires sur les sondages ajoutent un débat de stratégie électorale.",
+    "id": 311,
+    "endAt": null,
+    "created_at": "2026-12-06T21:29:42.183Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
+    "review_import_id": "review-2026-12-06-lisnard-campagne"
+  },
+  {
+    "startAt": "2026-12-06T00:00:00.000Z",
+    "category": "environnement",
+    "editorialStatus": "published",
+    "title": "Le gouvernement annonce un plan d’adaptation climatique de 50 milliards d’euros",
+    "slug": "adaptation-climat-decembre-2026",
+    "summary": "Le 6 décembre, le gouvernement annonce vouloir mobiliser 50 milliards d’euros sur cinq ans pour adapter la France à un scénario de réchauffement de +4 °C. L’enveloppe mêle 25 milliards de crédits et 25 milliards de prêts ; le plan doit être présenté le lendemain. Les annonces et leur financement restent à distinguer de dépenses déjà votées ou engagées.",
+    "angleNote": "L’exécutif met en avant la protection des écoles, hôpitaux et logements face aux canicules. Des publications de gauche contestent le niveau d’effort et interrogent la part de prêts ou de moyens réellement nouveaux. Le clivage porte sur l’ambition et la crédibilité financière, davantage que sur le besoin d’adaptation ; il ne faut pas présenter l’ensemble de l’enveloppe comme des subventions.",
+    "id": 312,
+    "endAt": null,
+    "created_at": "2026-12-06T21:29:42.183Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
+    "review_import_id": "review-2026-12-06-adaptation-climat"
+  },
+  {
+    "startAt": "2026-12-06T00:00:00.000Z",
+    "category": "societe",
+    "editorialStatus": "published",
+    "title": "Quarante ans après la mort de Malik Oussekine, Paris prépare un nouvel hommage",
+    "slug": "oussekine-memoire-decembre-2026",
+    "summary": "Le 6 décembre, Paris rend hommage à Malik Oussekine, tué par des policiers en 1986 en marge de mobilisations étudiantes. La municipalité annonce qu’elle proposera au Conseil de Paris de donner son nom à l’avenue Lamoricière, qui honore une figure de la colonisation de l’Algérie. Cette annonce ne signifie pas que le changement de dénomination est déjà définitivement voté.",
+    "angleNote": "Les proches, associations antiracistes et voix de gauche relient la mémoire du drame aux violences policières et à la responsabilité de l’État. La presse généraliste présente aussi le choix d’un nom remplaçant une figure coloniale. Les cadrages convergent sur l’hommage, avec une place variable donnée au débat actuel ; le corpus ne documente pas d’opposition collective à inventer.",
+    "id": 313,
+    "endAt": null,
+    "created_at": "2026-12-06T21:29:42.183Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
+    "review_import_id": "review-2026-12-06-oussekine-memoire"
+  },
+  {
+    "startAt": "2026-12-05T00:00:00.000Z",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Venezuela : le convoi de Maria Corina Machado pris pour cible",
+    "slug": "venezuela-machado-decembre-2026",
+    "summary": "Le 5 décembre, le convoi de l’opposante vénézuélienne Maria Corina Machado reçoit des jets de projectiles pendant un déplacement dans l’ouest du pays. Elle réclame des élections libres en 2027. La présidente par intérim Delcy Rodriguez condamne la violence et appelle au calme. L’identité et les responsabilités précises des auteurs ne sont pas établies dans les sources consultées.",
+    "angleNote": "Les médias internationaux présentent l’attaque comme un signe des tensions autour de la transition politique. L’opposition met en avant la liberté de campagne et les élections ; le pouvoir appelle à la fin de la violence. Cette convergence déclarée sur le calme ne résout pas leurs désaccords sur le calendrier et les garanties démocratiques, ni la question des auteurs de l’attaque.",
+    "id": 314,
+    "endAt": null,
+    "created_at": "2026-12-06T21:29:42.183Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
+    "review_import_id": "review-2026-12-06-venezuela-machado"
+  },
+  {
+    "startAt": "2026-12-06T00:00:00.000Z",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Sydney : commémoration de l’attentat antisémite de Bondi sous surveillance",
+    "slug": "sydney-hommage-decembre-2026",
+    "summary": "Le 6 décembre, un événement commémoratif est prévu sur la plage de Bondi, à Sydney, en mémoire de l’attentat antisémite du 14 décembre 2025. Un homme est arrêté et un périmètre de sécurité installé avant le concert. Les motifs et les suites de cette interpellation restent à préciser ; elle ne permet pas d’affirmer qu’un nouvel attentat a été préparé ou déjoué.",
+    "angleNote": "Les reportages privilégient la mémoire des victimes et la solidarité avec la communauté juive, tandis que les dépêches sur l’arrestation mettent l’accent sur la sécurité. Il s’agit surtout de deux focales sur un même rendez-vous public. Le corpus ne permet ni d’attribuer une position politique commune à tous les participants ni de conclure à une nouvelle menace terroriste établie.",
+    "id": 315,
+    "endAt": null,
+    "created_at": "2026-12-06T21:29:42.183Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
+    "review_import_id": "review-2026-12-06-sydney-hommage"
+  },
+  {
+    "startAt": "2026-12-06T00:00:00.000Z",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "En RDC, les violences entravent la lutte contre l’épidémie d’Ebola",
+    "slug": "rdc-ebola-decembre-2026",
+    "summary": "Le 6 décembre, l’OMS alerte sur les effets de l’escalade des violences dans l’est de la République démocratique du Congo sur la lutte contre Ebola. Les attaques contre les civils et les soignants perturbent la prise en charge et favorisent la transmission, selon l’organisation. Le bilan reste évolutif et potentiellement incomplet dans les zones où l’accès humanitaire est entravé.",
+    "angleNote": "Les publications reprennent surtout l’alerte sanitaire de l’OMS et soulignent les liens entre conflit armé, sécurité des soignants et protection des populations. Elles convergent sur la nécessité de préserver l’accès aux soins. Le corpus relève davantage d’une alerte humanitaire commune que d’une opposition d’avis documentée ; ces reprises ne constituent pas autant de bilans indépendants.",
+    "id": 316,
+    "endAt": null,
+    "created_at": "2026-12-06T21:29:42.183Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
+    "review_import_id": "review-2026-12-06-rdc-ebola"
+  },
+  {
+    "startAt": "2026-12-05T00:00:00.000Z",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "À Lyon, une banderole de Némésis fait l’objet d’un signalement annoncé à la justice",
+    "slug": "nemesis-lyon-decembre-2026",
+    "summary": "Le 5 décembre, le collectif d’extrême droite Némésis déploie à Lyon, pendant la Fête des Lumières, une banderole visant les étrangers et prônant la « remigration ». Le lendemain, la préfecture annonce transmettre un signalement au procureur pour des propos qualifiés de xénophobes. Cette démarche ne constitue ni une condamnation ni une décision de justice déjà rendue.",
+    "angleNote": "Le collectif présente son action sous l’angle de la protection des femmes et de l’immigration. Les critiques relayées dans la presse et la réponse préfectorale mettent en avant la xénophobie du message ; des spectateurs le huent. Le clivage porte sur cette association entre violences sexuelles et origine étrangère, sans que les réactions observées résument l’avis de toute la population.",
+    "id": 317,
+    "endAt": null,
+    "created_at": "2026-12-06T21:29:42.183Z",
+    "updatedAt": "2026-12-06T21:29:42.183Z",
+    "review_import_id": "review-2026-12-06-nemesis-lyon"
   }
 ]
