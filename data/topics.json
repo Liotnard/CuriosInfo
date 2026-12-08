@@ -189,7 +189,7 @@
     "startAt": "2026-11-08T08:49:59.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
     "review_import_id": "review-2026-11-15-smic-fonction-publique",
     "category": "social",
     "editorialStatus": "published"
@@ -217,7 +217,7 @@
     "startAt": "2026-11-08T08:37:24.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-07T21:19:11.991Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
     "review_import_id": "review-2026-11-15-mobilisation-novembre",
     "category": "social",
     "editorialStatus": "published"
@@ -225,13 +225,13 @@
   {
     "title": "Présidentielle à droite et au centre : primaire ou débat, les stratégies divergent",
     "slug": "presidentielle-2027-primaire-droite-centre-larcher",
-    "summary": "Le 6 décembre, 187 parlementaires de droite et du centre réclament un débat entre quatre candidats à la présidentielle. Édouard Philippe se dit prêt à participer au rendez-vous du 12 janvier, tout en refusant une primaire. Les échanges sur la méthode continuent : accepter un débat ne vaut ni accord sur un candidat unique ni ralliement à une procédure de départage.",
+    "summary": "Le 8 décembre, Édouard Philippe évoque la fin février pour décider qui doit rester dans la course présidentielle à droite et au centre. Bruno Retailleau demande des débats, tandis que Gabriel Attal juge l’organisation d’une primaire difficile. Les stratégies restent divergentes : un calendrier de discussion ne vaut ni retrait d’un candidat ni accord sur une candidature unique.",
     "angleNote": "Les partisans d’une primaire défendent la légitimité du vote, tandis que d’autres candidats veulent conserver leur autonomie. Les sondages renforcent la compétition et les débats sur le candidat le mieux placé. Le clivage porte sur le départage et le leadership, sans permettre de déduire le futur choix de tous les électeurs de droite et du centre.",
     "id": 18,
     "startAt": "2026-11-08T11:50:37.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-07T21:19:11.991Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
     "review_import_id": "review-2026-11-15-primaire-droite-centre",
     "category": "politique",
     "editorialStatus": "published"
@@ -1826,14 +1826,14 @@
     "startAt": "2026-11-20T00:00:00.000Z",
     "category": "economie",
     "editorialStatus": "published",
-    "title": "L’abattement fiscal de 10 % sur les pensions remis en discussion",
+    "title": "Pensions : indexation annoncée et plafonnement de l’abattement fiscal dans le débat budgétaire",
     "slug": "abattement-retraites-novembre-2026",
-    "summary": "Jean-Pierre Farandou se dit favorable à la suppression de l’abattement de 10 % appliqué aux pensions pour l’impôt sur le revenu. La piste, discutée avec les arbitrages budgétaires et l’indexation des retraites, diffère d’un simple plafonnement. Il s’agit d’une proposition : les articles ne décrivent pas une suppression déjà applicable à tous les retraités.",
-    "angleNote": "Franceinfo et Europe 1 exposent l’argument du ministre, qui conteste la justification d’un abattement professionnel pour les retraités ; Libération et L’Opinion détaillent le contexte budgétaire. Le débat porte sur la répartition de l’effort et les revenus concernés. Le corpus ne permet pas de chiffrer l’effet individuel sans tenir compte du revenu et de la fiscalité de chaque ménage.",
+    "summary": "Dans les arbitrages budgétaires annoncés le 8 décembre, le gouvernement renonce au gel de certaines pensions et prévoit leur indexation sur l’inflation. Il veut parallèlement plafonner l’abattement fiscal sur les pensions à 1 000 euros. Ces choix et leurs effets sur les foyers dépendent encore de la procédure législative : ils ne constituent pas tous des règles déjà applicables.",
+    "angleNote": "Les récits opposent le bénéfice de l’indexation au surcroît d’impôt attendu pour certains retraités. Le RN et d’autres opposants demandent des concessions, tandis que l’exécutif défend un compromis financier. Le désaccord porte sur la contribution des retraités et les protections du pouvoir d’achat ; l’effet varie selon les revenus et ne peut pas être résumé par un gain ou une perte identique pour tous.",
     "id": 132,
     "endAt": null,
     "created_at": "2026-11-25T02:17:44.297Z",
-    "updatedAt": "2026-11-25T02:17:44.297Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
     "review_import_id": "review-2026-11-25-abattement-retraites"
   },
   {
@@ -2205,13 +2205,13 @@
     "editorialStatus": "published",
     "title": "Israël : Eisenkot annonce pouvoir former un gouvernement, avant le vote de confiance",
     "slug": "coalition-israel-novembre-2026",
-    "summary": "Le 6 décembre, Gadi Eisenkot annonce au président israélien être en mesure de former un gouvernement d’urgence, d’abord minoritaire, pour remplacer Benyamin Netanyahou. Les discussions se poursuivent pour élargir ses soutiens. Il doit encore obtenir la confiance de la Knesset dans les sept jours : cette annonce n’équivaut pas à une investiture déjà acquise.",
+    "summary": "Avant le vote de confiance, Gadi Eisenkot poursuit ses discussions avec les partis ultraorthodoxes et fait face à des divisions dans son camp. Le 8 décembre, il promet une commission d’enquête sur le 7-Octobre dès l’entrée en fonction de son gouvernement. Cette promesse et les accords négociés restent conditionnés à l’investiture, qui n’est pas acquise dans les sources consultées.",
     "angleNote": "Les médias opposent l’objectif commun de remplacer Netanyahu aux désaccords de ses adversaires sur les soutiens acceptables. Les questions du vote arabe et du service militaire des ultraorthodoxes structurent les négociations. Le clivage traverse le camp du changement ; la presse souligne la fragilité de l’accord plutôt qu’une alternance déjà acquise.",
     "id": 159,
     "startAt": "2026-11-26T17:02:09.000Z",
     "endAt": null,
     "created_at": "2026-11-27T02:28:50.757Z",
-    "updatedAt": "2026-12-07T21:19:11.991Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
     "review_import_id": "review-2026-11-27-coalition-israel"
   },
   {
@@ -2428,14 +2428,14 @@
     "startAt": "2026-11-29T00:00:00.000Z",
     "category": "politique",
     "editorialStatus": "published",
-    "title": "Budget 2027 : le Sénat adopte les recettes, les négociations sur l’ensemble du texte continuent",
+    "title": "Budget de la Sécurité sociale : premier 49.3 de Lecornu et motions de censure",
     "slug": "budget-etat-2027-novembre-2026",
-    "summary": "Le 7 décembre, les discussions sur les budgets de 2027 se poursuivent, avec des concessions annoncées pour les retraites et la jeunesse. Sébastien Lecornu envisage d’engager la responsabilité du gouvernement, possiblement dès le lendemain sur le budget de la Sécurité sociale. Le recours au 49.3 et les réactions à une censure restent des scénarios à cette date, pas des procédures déjà achevées.",
-    "angleNote": "L’exécutif invoque l’urgence financière et la stabilité ; les débats parlementaires portent sur les concessions et la méthode d’adoption. Les comptes rendus examinent aussi le risque de censure. Le clivage concerne la répartition des efforts et le recours aux outils institutionnels, sans confondre avertissement politique et crise déjà réalisée.",
+    "summary": "Le 8 décembre, Sébastien Lecornu engage la responsabilité du gouvernement sur la première partie du budget de la Sécurité sociale pour 2027. Les socialistes déposent une motion de censure et LFI en prépare une autre avec ses alliés. Le RN laisse entendre qu’il pourrait ne pas censurer. Le texte et le sort du gouvernement restent liés à la suite de la procédure parlementaire.",
+    "angleNote": "L’exécutif invoque l’urgence budgétaire et les concessions accordées. Les gauches dénoncent la rigueur et le recours au 49.3, mais déposent des motions distinctes. Le RN cherche à peser sur le texte sans provoquer nécessairement la chute du gouvernement. Le clivage porte à la fois sur les économies, la répartition des efforts et la stratégie de censure.",
     "id": 175,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-12-07T21:19:11.991Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
     "review_import_id": "review-2026-11-30-budget-etat-2027"
   },
   {
@@ -2589,7 +2589,7 @@
     "id": 186,
     "endAt": null,
     "created_at": "2026-12-03T21:01:04.554Z",
-    "updatedAt": "2026-12-07T21:19:11.991Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
     "review_import_id": "review-2026-12-03-menard-mariage"
   },
   {
@@ -2610,14 +2610,14 @@
     "startAt": "2026-12-03T00:00:00.000Z",
     "category": "environnement",
     "editorialStatus": "published",
-    "title": "Relance nucléaire : huit grands réacteurs annoncés comme prochaine étape et trois projets modulaires",
+    "title": "Relance nucléaire : quatre sites pour huit EPR2 et la perspective de vingt réacteurs",
     "slug": "epr2-annonce-decembre-2026",
-    "summary": "Emmanuel Macron annonce le 3 décembre le passage de trois projets de petits réacteurs modulaires à une nouvelle phase du programme France 2030. Il promet aussi une annonce prochaine sur huit grands réacteurs supplémentaires. Ces deux volets sont distincts : ni la sélection de projets ni l’annonce présidentielle ne signifient que des réacteurs sont déjà construits ou mis en service.",
-    "angleNote": "Le discours présidentiel présente le nucléaire comme un atout industriel, énergétique et pour l’IA. Les publications environnementales et économiques interrogent les coûts, les délais et la place de ces projets dans la transition. Le débat porte sur les priorités d’investissement et leur crédibilité, sans confondre petits réacteurs et grands EPR.",
+    "summary": "Le 8 décembre, Emmanuel Macron confirme huit EPR2 supplémentaires sur quatre sites : Chinon, Blayais, Nogent-sur-Seine et Creys-Mépieu. Il ouvre aussi la perspective d’une étape ultérieure portant l’ensemble à vingt réacteurs. Les implantations, études et annonces ne signifient pas que tous ces projets sont déjà financés, autorisés dans le détail ou mis en service.",
+    "angleNote": "Les soutiens du nucléaire invoquent souveraineté, électricité décarbonée et emplois locaux, tout en critiquant parfois les retards passés. La gauche antinucléaire et des médias écologistes contestent coûts, délais, déchets et vulnérabilité climatique des sites. Le clivage est marqué sur la trajectoire énergétique ; il traverse la campagne et ne se réduit pas à une opposition entre régions bénéficiaires et reste du pays.",
     "id": 188,
     "endAt": null,
     "created_at": "2026-12-03T21:01:04.554Z",
-    "updatedAt": "2026-12-07T21:19:11.991Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
     "review_import_id": "review-2026-12-03-epr2-annonce"
   },
   {
@@ -2631,7 +2631,7 @@
     "id": 189,
     "endAt": null,
     "created_at": "2026-12-03T21:01:04.554Z",
-    "updatedAt": "2026-12-07T21:19:11.991Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
     "review_import_id": "review-2026-12-03-lepen-diplomatie"
   },
   {
@@ -2883,7 +2883,7 @@
     "startAt": "2026-12-01T03:39:09.000Z",
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
     "review_import_id": "review-2026-12-04-bilan-macron"
   },
   {
@@ -2995,7 +2995,7 @@
     "id": 215,
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
     "review_import_id": "review-2026-12-04-schumer-senat"
   },
   {
@@ -3541,7 +3541,7 @@
     "id": 254,
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
     "review_import_id": "review-2026-12-04-marins-remorquage"
   },
   {
@@ -3569,7 +3569,7 @@
     "startAt": "2026-12-02T15:40:00.000Z",
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-07T21:19:11.991Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
     "review_import_id": "review-2026-12-04-incinerateur-vitry"
   },
   {
@@ -3793,7 +3793,7 @@
     "startAt": "2026-12-04T11:00:00.000Z",
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-07T21:19:11.991Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
     "review_import_id": "review-2026-12-05-glucksmann-meeting"
   },
   {
@@ -3899,13 +3899,13 @@
     "editorialStatus": "published",
     "title": "Mort de Quentin Deranque : controverse sur des messages attribués à Raphaël Arnault",
     "slug": "deranque-messages-decembre-2026",
-    "summary": "Le 7 décembre, les appels à la démission de Raphaël Arnault se poursuivent après des révélations sur ses messages et ses liens avec la Jeune Garde. LFI et ses soutiens refusent ce départ, rappelant l’absence de mise en examen du député dans l’affaire Deranque. Le débat est politique : une demande de démission ne constitue pas une décision permettant de mettre fin à son mandat.",
-    "angleNote": "La droite, l’extrême droite et des centristes invoquent la responsabilité politique et demandent un retrait ou une exclusion. LFI conteste les accusations et dénonce un traitement médiatique à charge. Une autre divergence porte sur les moyens institutionnels : demander politiquement une démission ne signifie pas que le bureau de l’Assemblée peut démettre un élu hors des règles prévues.",
+    "summary": "Le 8 décembre, Raphaël Arnault conteste toute responsabilité dans la mort de Quentin Deranque, tandis que les appels à sa démission persistent après les révélations sur ses messages et ses liens militants. Le RN critique aussi les publications issues du dossier d’enquête. Les accusations, les réponses du député et l’état de la procédure doivent rester distingués.",
+    "angleNote": "Du centre à l’extrême droite, des responsables invoquent la responsabilité politique et demandent un retrait ; LFI conteste les accusations et maintient son soutien. Une autre tension concerne les révélations de presse, leur contenu et le respect de la vie privée. Le clivage est vif, mais les accusations de complicité ou d’illégalité des publications ne constituent pas des décisions judiciaires.",
     "id": 280,
     "startAt": "2026-12-04T08:40:05.000Z",
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-07T21:19:11.991Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
     "review_import_id": "review-2026-12-05-deranque-messages"
   },
   {
@@ -3975,7 +3975,7 @@
     "id": 285,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-07T21:19:11.991Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
     "review_import_id": "review-2026-12-05-heztensions-liban"
   },
   {
@@ -3989,7 +3989,7 @@
     "id": 286,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
     "review_import_id": "review-2026-12-05-papouasie-violences"
   },
   {
@@ -4010,14 +4010,14 @@
     "startAt": "2026-12-04T00:00:00.000Z",
     "category": "social",
     "editorialStatus": "published",
-    "title": "Paris : suspensions d’agents périscolaires et enquêtes sur des violences",
+    "title": "Violences dans le périscolaire parisien : nouvelles plaintes et enquêtes en cours",
     "slug": "periscolaire-paris-decembre-2026",
-    "summary": "Le 4 décembre, la Ville de Paris fait état de 281 agents périscolaires suspendus administrativement en 2026, dont 108 pour des faits présumés de violences sexuelles. Plusieurs enquêtes se poursuivent. Suspension, signalement, poursuites et condamnation correspondent à des étapes différentes : ces chiffres ne représentent pas autant d’auteurs dont la culpabilité aurait été établie.",
+    "summary": "Le 8 décembre, une quinzaine de plaintes visant des violences sexuelles et physiques dans une école maternelle du 13e arrondissement de Paris sont rendues publiques. Elles s’ajoutent aux enquêtes et suspensions déjà annoncées dans le périscolaire. Signalements, suspensions, mises en cause et culpabilité sont des étapes différentes ; les enquêtes doivent établir les responsabilités.",
     "angleNote": "Les médias généralistes et audiovisuels convergent sur la protection des enfants, mais soulignent différemment l’ampleur des signalements et la réponse municipale. Le cadrage oscille entre révélation d’un dysfonctionnement et présentation des mesures engagées. Le corpus appelle une lecture précise des chiffres, sans assimiler toute suspension à une condamnation pénale.",
     "id": 288,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-06T21:29:42.183Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
     "review_import_id": "review-2026-12-05-periscolaire-paris"
   },
   {
@@ -4180,12 +4180,12 @@
     "editorialStatus": "published",
     "title": "Du meeting du Havre au boycott de LFI par BFMTV : conflit sur le pluralisme et l’indépendance",
     "slug": "melenchon-havre-decembre-2026",
-    "summary": "Après l’interruption du meeting de Jean-Luc Mélenchon au Havre le 5 décembre, BFMTV décide le 7 de ne plus inviter de représentants de LFI pendant quelques jours, selon sa direction. Le mouvement dénonce une censure et invoque le pluralisme. La chaîne conteste les accusations visant son indépendance. La portée et la durée de cette exclusion font désormais partie du différend.",
-    "angleNote": "LFI et ses soutiens dénoncent le pouvoir d’un propriétaire de médias et réclament le respect du pluralisme. La direction de BFMTV et des commentateurs défendent l’indépendance de la rédaction et contestent les attaques du candidat. Le clivage est vif sur les obligations d’une chaîne et la critique politique ; qualifier la décision d’illégale demeure une accusation, pas un jugement rendu.",
+    "summary": "Après l’exclusion temporaire de LFI de BFMTV annoncée le 7 décembre, la Société des journalistes et des syndicats de la chaîne critiquent la décision. Ils condamnent aussi les attaques visant leur rédaction. La direction défend son indépendance ; les Insoumis dénoncent une censure. Aucun jugement ne tranche dans les sources consultées la légalité de cette consigne.",
+    "angleNote": "Le désaccord traverse la chaîne : des journalistes contestent l’exclusion d’un parti tout en rejetant les pressions politiques, alors que la direction invoque les attaques subies. LFI réclame le pluralisme et critique l’actionnaire. Le clivage oppose plusieurs conceptions de la protection du travail journalistique ; il ne se résume pas à un front unique des journalistes contre les Insoumis.",
     "id": 300,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-07T21:19:11.991Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
     "review_import_id": "review-2026-12-05-melenchon-havre"
   },
   {
@@ -4199,7 +4199,7 @@
     "id": 301,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-07T21:19:11.991Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
     "review_import_id": "review-2026-12-05-martinez-agression"
   },
   {
@@ -4297,7 +4297,7 @@
     "id": 308,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-07T21:19:11.991Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
     "review_import_id": "review-2026-12-06-bollore-proces"
   },
   {
@@ -4339,7 +4339,7 @@
     "id": 311,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-07T21:19:11.991Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
     "review_import_id": "review-2026-12-06-lisnard-campagne"
   },
   {
@@ -4353,7 +4353,7 @@
     "id": 312,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-07T21:19:11.991Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
     "review_import_id": "review-2026-12-06-adaptation-climat"
   },
   {
@@ -4409,7 +4409,7 @@
     "id": 316,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-06T21:29:42.183Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
     "review_import_id": "review-2026-12-06-rdc-ebola"
   },
   {
@@ -4437,7 +4437,7 @@
     "id": 318,
     "endAt": null,
     "created_at": "2026-12-07T21:19:11.991Z",
-    "updatedAt": "2026-12-07T21:19:11.991Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
     "review_import_id": "review-2026-12-07-notredame-vitraux"
   },
   {
@@ -4460,12 +4460,12 @@
     "editorialStatus": "published",
     "title": "Mort de Morgane après un appel au Samu : sa famille porte plainte",
     "slug": "morgane-samu-decembre-2026",
-    "summary": "Le 7 décembre, les parents de Morgane annoncent une plainte contre X pour homicide involontaire. Leur fille de 28 ans est morte le 2 avril à Grenoble après plus d’une heure d’attente au téléphone avec le Samu. La ministre de la Santé promet de suivre les circonstances. L’enquête doit éclaircir la prise en charge ; les responsabilités ne sont pas encore jugées.",
+    "summary": "Après la plainte des parents de Morgane, morte le 2 avril à Grenoble après son appel au Samu, le parquet annonce le 8 décembre une expertise médicale. Elle doit analyser l’enregistrement, rechercher d’éventuels manquements et évaluer l’effet d’une prise en charge plus rapide. Cette démarche d’enquête ne signifie pas qu’une responsabilité pénale a déjà été établie.",
     "angleNote": "La famille demande des explications sur l’écoute et la réponse apportée à sa fille. Les reportages élargissent le sujet à la régulation des urgences et à la formation, tandis que les responsables sanitaires disent comprendre la démarche et promettent un examen. Le corpus converge sur le besoin d’éclaircissement, sans établir une cause unique ni la faute individuelle d’un agent.",
     "id": 320,
     "endAt": null,
     "created_at": "2026-12-07T21:19:11.991Z",
-    "updatedAt": "2026-12-07T21:19:11.991Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
     "review_import_id": "review-2026-12-07-morgane-samu"
   },
   {
@@ -4493,7 +4493,7 @@
     "id": 322,
     "endAt": null,
     "created_at": "2026-12-07T21:19:11.991Z",
-    "updatedAt": "2026-12-07T21:19:11.991Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
     "review_import_id": "review-2026-12-07-ccne-gpa"
   },
   {
@@ -4535,21 +4535,21 @@
     "id": 325,
     "endAt": null,
     "created_at": "2026-12-07T21:19:11.991Z",
-    "updatedAt": "2026-12-07T21:19:11.991Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
     "review_import_id": "review-2026-12-07-tesla-spacex-fusion"
   },
   {
     "startAt": "2026-12-07T00:00:00.000Z",
     "category": "international",
     "editorialStatus": "published",
-    "title": "Saxe-Anhalt : l’AfD se prépare à un possible accès au gouvernement régional",
+    "title": "Saxe-Anhalt : Ulrich Siegmund élu, l’AfD prend la tête du gouvernement régional",
     "slug": "saxe-anhalt-decembre-2026",
-    "summary": "À la veille du vote parlementaire prévu le 8 décembre, l’AfD pourrait accéder à la tête du gouvernement de Saxe-Anhalt, après son arrivée en tête des élections régionales de septembre. Des associations, des acteurs éducatifs et culturels se mobilisent face à cette perspective. Le vote d’investiture reste à venir : la prise de pouvoir n’est pas encore acquise.",
-    "angleNote": "La presse et les associations citées mettent en avant la rupture historique que constituerait un exécutif dirigé par l’extrême droite et les craintes pour l’éducation, la culture et les droits des migrants. Le camp nationaliste revendique son résultat électoral. Le clivage est fort sur l’exercice du pouvoir et ses conséquences, sans assimiler toutes les voix régionales à un même choix.",
+    "summary": "Le 8 décembre, Ulrich Siegmund, dirigeant de l’AfD, est élu ministre-président de Saxe-Anhalt. L’extrême droite accède ainsi à la tête d’un Land dans l’Allemagne d’après-guerre. Des opposants manifestent et les réactions nationales se multiplient. Ses projets pour l’éducation, la culture et l’immigration restent à distinguer de mesures déjà mises en œuvre.",
+    "angleNote": "Les partisans de l’AfD présentent le vote comme une victoire démocratique et espèrent son extension à d’autres régions. Des associations, des opposants et des responsables politiques européens dénoncent une rupture historique et des menaces pour les droits. Le clivage est fort sur l’usage du pouvoir et les conséquences de la normalisation de l’extrême droite.",
     "id": 326,
     "endAt": null,
     "created_at": "2026-12-07T21:19:11.991Z",
-    "updatedAt": "2026-12-07T21:19:11.991Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
     "review_import_id": "review-2026-12-07-saxe-anhalt"
   },
   {
@@ -4584,14 +4584,14 @@
     "startAt": "2026-12-06T00:00:00.000Z",
     "category": "justice",
     "editorialStatus": "published",
-    "title": "Propos racistes en marge d’OM-Nice : enquête et réactions publiques",
+    "title": "Propos racistes en marge d’OM-Nice : condamnations et exclusion des deux hommes",
     "slug": "racisme-om-nice-decembre-2026",
-    "summary": "Après la diffusion d’une vidéo tournée en marge d’OM-Nice le 6 décembre, deux hommes sont mis en cause pour des propos racistes et présentés comme placés en garde à vue. Les clubs condamnent les déclarations, tandis que des responsables politiques demandent des suites judiciaires et disciplinaires. Les annonces de sanctions restent à distinguer d’une condamnation pénale déjà prononcée.",
+    "summary": "Le 8 décembre, les deux hommes mis en cause pour les propos racistes filmés en marge d’OM-Nice acceptent une peine de quatre mois de prison avec sursis, une interdiction de stade et un stage de citoyenneté. L’OGC Nice annonce leur exclusion de son organisation. Les sanctions judiciaires et la décision du club constituent deux réponses distinctes à l’épisode du 6 décembre.",
     "angleNote": "Les clubs et les responsables politiques documentés convergent pour condamner les propos et réclamer des suites. La presse alterne entre l’identification des personnes mises en cause et la lutte contre le racisme dans les stades. Le corpus ne révèle pas de désaccord politique net sur la condamnation ; les débats concernent surtout la réponse judiciaire et les sanctions effectives.",
     "id": 329,
     "endAt": null,
     "created_at": "2026-12-07T21:19:11.991Z",
-    "updatedAt": "2026-12-07T21:19:11.991Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
     "review_import_id": "review-2026-12-07-racisme-om-nice"
   },
   {
@@ -4605,7 +4605,7 @@
     "id": 330,
     "endAt": null,
     "created_at": "2026-12-07T21:19:11.991Z",
-    "updatedAt": "2026-12-07T21:19:11.991Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
     "review_import_id": "review-2026-12-07-ue-fusions"
   },
   {
@@ -4614,12 +4614,12 @@
     "editorialStatus": "published",
     "title": "Mort de Valentin à Nîmes : enquête judiciaire et réactions politiques",
     "slug": "valentin-nimes-decembre-2026",
-    "summary": "Valentin, employé municipal de 22 ans, est tué à l’arme blanche dans la nuit du 6 décembre à Nîmes. Deux suspects sont présentés à la justice le lendemain après une altercation dont les circonstances restent examinées. Des responsables politiques et une influenceuse réagissent au drame et à la question de l’hommage. Le communiqué judiciaire consulté n’établit pas de mobile racial.",
-    "angleNote": "Les réactions de droite et d’extrême droite documentées insistent sur la sécurité, la justice pour la victime et la reconnaissance publique de sa mort. Une influenceuse avance une lecture raciale des hommages, absente des faits établis par le parquet. Le corpus juxtapose ainsi enquête et dénonciation politique ; ces interprétations ne constituent pas une conclusion sur le mobile du crime.",
+    "summary": "Deux suspects sont mis en examen pour meurtre et complicité après la mort de Valentin, 22 ans, à Nîmes dans la nuit du 6 décembre. Le 8, un hommage municipal rassemble ses proches. Des responsables politiques et une influenceuse commentent le drame et ses causes ; le mobile racial qu’elle affirme n’est pas établi dans les éléments judiciaires consultés.",
+    "angleNote": "Les responsables de droite documentés privilégient sécurité, fermeté et hommage à la victime. Une influenceuse avance explicitement une lecture de racisme anti-blanc, alors que le récit du parquet décrit une altercation et une rixe sans établir ce mobile. Le contraste oppose interprétation politique et état de l’enquête ; ni l’origine prêtée aux suspects ni la colère ne remplacent une qualification judiciaire.",
     "id": 331,
     "endAt": null,
     "created_at": "2026-12-07T21:19:11.991Z",
-    "updatedAt": "2026-12-07T21:19:11.991Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
     "review_import_id": "review-2026-12-07-valentin-nimes"
   },
   {
@@ -4647,7 +4647,7 @@
     "id": 333,
     "endAt": null,
     "created_at": "2026-12-07T21:19:11.991Z",
-    "updatedAt": "2026-12-07T21:19:11.991Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
     "review_import_id": "review-2026-12-07-sru-logements"
   },
   {
@@ -4733,5 +4733,215 @@
     "created_at": "2026-12-07T21:19:11.991Z",
     "updatedAt": "2026-12-07T21:19:11.991Z",
     "review_import_id": "review-2026-12-07-nice-proces-appel"
+  },
+  {
+    "startAt": "2026-12-08T00:00:00.000Z",
+    "category": "medias",
+    "editorialStatus": "published",
+    "title": "Droits télévisés de la Ligue 1 : beIN Sports retenu pour 2027-2032",
+    "slug": "droits-ligue1-decembre-2026",
+    "summary": "Le 8 décembre, la Ligue de football professionnel attribue à beIN Sports les droits de diffusion de la Ligue 1 pour 2027-2032, après des négociations avec plusieurs candidats. Les publications évoquent une offre moyenne de 300 millions d’euros par saison. Le contrat porte sur les saisons futures ; ses effets sur les revenus des clubs et les offres aux abonnés restent à suivre.",
+    "angleNote": "Les médias convergent sur l’issue de l’appel d’offres, mais privilégient tantôt le retour d’un diffuseur, tantôt la fragilité économique des clubs et le coût d’accès au championnat. Les analyses de marché soulignent le recul des ambitions financières initiales. Le corpus décrit surtout des intérêts économiques et des différences de cadrage, sans opposition politique collective établie.",
+    "id": 340,
+    "endAt": null,
+    "created_at": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "review_import_id": "review-2026-12-08-droits-ligue1"
+  },
+  {
+    "startAt": "2026-12-08T00:00:00.000Z",
+    "category": "economie",
+    "editorialStatus": "published",
+    "title": "Cloud : AWS et Azure désignés contrôleurs d’accès par la Commission européenne",
+    "slug": "cloud-dma-decembre-2026",
+    "summary": "Le 8 décembre, la Commission européenne désigne Amazon Web Services et Microsoft Azure comme contrôleurs d’accès au titre du règlement sur les marchés numériques. Ces services cloud entrent ainsi dans un cadre de concurrence renforcé après des enquêtes de marché. Amazon annonce vouloir contester la décision ; les modalités concrètes et les suites contentieuses restent à suivre.",
+    "angleNote": "Bruxelles met en avant la dépendance des clients et les obstacles au changement de fournisseur. Les entreprises visées contestent le périmètre de la décision, notamment l’absence de Google Cloud. La presse économique et technologique examine concurrence, souveraineté et verrouillage technique. Le clivage oppose le contrôle des plateformes à la défense de leur modèle commercial.",
+    "id": 341,
+    "endAt": null,
+    "created_at": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "review_import_id": "review-2026-12-08-cloud-dma"
+  },
+  {
+    "startAt": "2026-12-07T00:00:00.000Z",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "Dons humanitaires : Dylan Thiry jugé pour abus de confiance",
+    "slug": "dylan-thiry-decembre-2026",
+    "summary": "Dylan Thiry comparaît le 7 décembre à Paris pour des soupçons de détournement de dons collectés auprès de ses abonnés pour des missions humanitaires. Les poursuites portent sur environ 255 000 euros. L’influenceur conteste avoir voulu voler les donateurs. Les accusations, les réquisitions du parquet et le jugement doivent être distingués ; aucune condamnation définitive n’est établie ici.",
+    "angleNote": "Le reportage satirique met en scène le décalage entre discours humanitaire, gestion des cagnottes et dépenses personnelles soupçonnées. Le relais repéré insiste davantage sur les réquisitions et leur sévérité jugée insuffisante. Le corpus interroge la confiance accordée aux influenceurs et le contrôle des dons, sans représenter à lui seul l’ensemble des réactions des donateurs.",
+    "id": 342,
+    "endAt": null,
+    "created_at": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "review_import_id": "review-2026-12-08-dylan-thiry"
+  },
+  {
+    "startAt": "2026-12-07T00:00:00.000Z",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Budget américain : Trump lie l’aide à l’Ukraine au risque de shutdown",
+    "slug": "shutdown-ukraine-decembre-2026",
+    "summary": "Avant l’échéance budgétaire du 11 décembre, Donald Trump menace de réduire l’aide à l’Ukraine et de retirer des troupes déployées à l’étranger en cas de paralysie de l’État fédéral. Des publications évoquent une directive préparée au Pentagone. Ces annonces conditionnelles ne signifient ni shutdown déjà commencé ni retrait militaire effectivement réalisé.",
+    "angleNote": "La Maison-Blanche utilise la menace militaire et diplomatique pour peser sur les négociations au Congrès. Les démocrates contestent notamment la politique menée en Iran, tandis que des divisions existent aussi chez les républicains. Les médias examinent la pression exercée et sa portée réelle, en distinguant déclarations, financements déjà votés et décisions opérationnelles.",
+    "id": 343,
+    "endAt": null,
+    "created_at": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "review_import_id": "review-2026-12-08-shutdown-ukraine"
+  },
+  {
+    "category": "societe",
+    "editorialStatus": "published",
+    "title": "Mort de Firehiwot Gesese : de nouvelles alertes sur les violences visant les athlètes",
+    "slug": "femicide-athlete-decembre-2026",
+    "summary": "La mort de l’athlète éthiopienne Firehiwot Gesese, 20 ans, est annoncée début décembre. Des responsables sportifs évoquent un homicide commis par son mari, lui-même retrouvé mort, selon les informations relayées. Les circonstances restent attribuées à ces sources. Le drame est rapproché d’autres violences mortelles visant des sportives est-africaines ces dernières années.",
+    "angleNote": "Les médias convergent sur la gravité des violences et replacent le drame dans une série de féminicides touchant des athlètes. Le cadrage dépasse le seul sport pour interroger la protection des femmes et les rapports de dépendance économique. Le corpus ne fournit pas de réponse contradictoire assez développée pour décrire un affrontement politique constitué autour de cette affaire.",
+    "id": 344,
+    "startAt": "2026-12-08T13:41:31.000Z",
+    "endAt": null,
+    "created_at": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "review_import_id": "review-2026-12-08-femicide-athlete"
+  },
+  {
+    "startAt": "2026-12-07T00:00:00.000Z",
+    "category": "environnement",
+    "editorialStatus": "published",
+    "title": "Au Grand-Bornand, l’enneigement du biathlon relance le débat écologique",
+    "slug": "bia-neige-camions-decembre-2026",
+    "summary": "Pour l’étape de Coupe du monde de biathlon du 7 au 13 décembre au Grand-Bornand, de la neige produite et conservée est acheminée par camions afin de préparer les pistes. Les reportages interrogent l’eau, l’énergie et les moyens publics mobilisés. Ce dossier concerne les conditions environnementales et économiques de l’événement, au-delà de ses résultats sportifs.",
+    "angleNote": "La presse écologiste souligne la dépendance à l’enneigement artificiel, les financements publics et la vulnérabilité climatique du modèle. La couverture généraliste met en avant le contraste visible avec le paysage et les explications des organisateurs. Le clivage porte sur la poursuite de l’événement et son coût collectif, sans attribuer une opinion uniforme à tous les habitants.",
+    "id": 345,
+    "endAt": null,
+    "created_at": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "review_import_id": "review-2026-12-08-bia-neige-camions"
+  },
+  {
+    "startAt": "2026-12-08T00:00:00.000Z",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "Violences sexuelles commanditées à distance : une opération judiciaire annoncée en France",
+    "slug": "abus-enfants-philippines-decembre-2026",
+    "summary": "Le 8 décembre, le parquet de Paris annonce quatorze interpellations dans des enquêtes sur des violences sexuelles commises aux Philippines et commanditées à distance depuis la France. Huit personnes sont mises en examen, dont sept placées en détention. Les investigations se poursuivent ; ces mesures ne constituent pas des condamnations et les responsabilités individuelles restent à juger.",
+    "angleNote": "Les publications convergent sur la protection des enfants et sur la coopération judiciaire nécessaire face aux violences commanditées en ligne. Elles privilégient le bilan de l’opération et les moyens d’enquête. Le corpus ne documente pas de désaccord politique net ; les chiffres de personnes interpellées, mises en examen et détenues doivent rester distingués les uns des autres.",
+    "id": 346,
+    "endAt": null,
+    "created_at": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "review_import_id": "review-2026-12-08-abus-enfants-philippines"
+  },
+  {
+    "startAt": "2026-12-08T00:00:00.000Z",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Deux ans après la chute d’Assad, la Syrie entre reconstruction et demandes de justice",
+    "slug": "syrie-deux-ans-decembre-2026",
+    "summary": "Le 8 décembre marque le deuxième anniversaire de la chute du régime de Bachar al-Assad. Des Syriens célèbrent la fin de la dictature, tandis que les familles de disparus attendent des réponses et que de nombreux logements restent détruits. Les publications décrivent les avancées et les limites de la transition, avec de fortes différences selon les territoires et les situations.",
+    "angleNote": "Les récits officiels et les célébrations mettent en avant la liberté retrouvée et la reconstruction. Les reportages et les proches des disparus insistent aussi sur la pauvreté, les destructions et la lenteur de la justice. Le contraste oppose espoir politique et attentes concrètes, sans réduire tous les Syriens à un même bilan ni assimiler la fin de la dictature à la résolution de ses conséquences.",
+    "id": 347,
+    "endAt": null,
+    "created_at": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "review_import_id": "review-2026-12-08-syrie-deux-ans"
+  },
+  {
+    "startAt": "2026-12-06T00:00:00.000Z",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "Dégradations dans une église de Marck : procédures judiciaire et administrative annoncées",
+    "slug": "marck-eglise-decembre-2026",
+    "summary": "Le 6 décembre, un homme est interpellé après des dégradations d’objets religieux dans l’église de Marck, dans le Pas-de-Calais. Les publications rapportent des propos religieux et évoquent sa situation administrative. La préfecture annonce des suites migratoires après la procédure judiciaire. Le mobile et la responsabilité pénale doivent rester distingués des interprétations politiques.",
+    "angleNote": "Les trois publications documentées, issues de médias conservateurs, rapprochent atteinte au lieu de culte, religion et immigration. La réponse préfectorale ajoute un volet administratif au récit judiciaire. Le corpus converge sur cette lecture sécuritaire et identitaire, mais ne permet pas de généraliser la responsabilité d’un individu à une population ni de conclure à une qualification terroriste.",
+    "id": 348,
+    "endAt": null,
+    "created_at": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "review_import_id": "review-2026-12-08-marck-eglise"
+  },
+  {
+    "category": "societe",
+    "editorialStatus": "published",
+    "title": "Le Royaume-Uni prépare l’interdiction des réseaux sociaux aux moins de 16 ans",
+    "slug": "mineurs-reseaux-ru-decembre-2026",
+    "summary": "Le gouvernement britannique annonce l’interdiction d’accès à certains réseaux sociaux pour les moins de 16 ans à compter du 26 mai 2027. Les critères visent notamment les fils infinis et les fonctions incitant à rester connecté. La liste définitive des plateformes doit encore être publiée ; l’annonce ne signifie pas que l’interdiction s’applique déjà aux utilisateurs.",
+    "angleNote": "Les publications mettent en avant la protection des mineurs et les obligations de contrôle de l’âge. La presse technologique insiste aussi sur la définition des services visés et les difficultés de mise en œuvre. Le corpus expose surtout le dispositif annoncé ; il ne suffit pas à attribuer un avis unique aux jeunes, aux parents ou aux associations de défense des libertés numériques.",
+    "id": 349,
+    "startAt": "2026-12-08T08:51:09.000Z",
+    "endAt": null,
+    "created_at": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "review_import_id": "review-2026-12-08-mineurs-reseaux-ru"
+  },
+  {
+    "startAt": "2026-12-08T00:00:00.000Z",
+    "category": "societe",
+    "editorialStatus": "published",
+    "title": "La Fondation pour l’enfance alerte sur les contenus d’abus sexuels générés par IA",
+    "slug": "images-ia-enfance-decembre-2026",
+    "summary": "Un rapport présenté le 8 décembre par la Fondation pour l’enfance alerte sur la progression des contenus d’abus sexuels de mineurs générés ou manipulés par l’IA. L’organisation demande davantage de prévention, de régulation et de responsabilité des plateformes. Les chiffres cités concernent des signalements et ne constituent pas un décompte exhaustif de victimes ou d’infractions jugées.",
+    "angleNote": "Les deux publications convergent sur l’urgence de protéger les enfants et reprennent les alertes de la fondation sur l’évolution des outils et des usages. Le cadrage privilégie prévention et encadrement des plateformes. Cette même source initiale relayée par plusieurs médias ne suffit pas à décrire toutes les réponses du secteur ni un clivage politique représentatif.",
+    "id": 350,
+    "endAt": null,
+    "created_at": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "review_import_id": "review-2026-12-08-images-ia-enfance"
+  },
+  {
+    "startAt": "2026-12-08T00:00:00.000Z",
+    "category": "economie",
+    "editorialStatus": "published",
+    "title": "Les exportations chinoises bondissent et ravivent les tensions commerciales",
+    "slug": "china-export-decembre-2026",
+    "summary": "Les données publiées en décembre font état d’une hausse de plus de 30 % des exportations chinoises sur un an en novembre, portée notamment par les composants liés à l’IA. L’excédent commercial nourrit les tensions avec Washington et Bruxelles. Ces résultats mensuels et les projets de riposte ne doivent pas être confondus avec une nouvelle série de sanctions déjà appliquée.",
+    "angleNote": "La presse économique souligne la puissance exportatrice chinoise et sa dépendance à une demande technologique soutenue. Les responsables occidentaux évoqués défendent la protection des filières et dénoncent les déséquilibres. Le clivage porte sur l’accès aux marchés et la réponse aux surcapacités ; les prévisions de ralentissement restent des hypothèses, distinctes des chiffres constatés.",
+    "id": 351,
+    "endAt": null,
+    "created_at": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "review_import_id": "review-2026-12-08-china-export"
+  },
+  {
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Mort de Liang Jiecai à New York : mobilisation et réactions de Trump et des médias chinois",
+    "slug": "liang-newyork-decembre-2026",
+    "summary": "Après la mort du cuisinier Liang Jiecai, agressé dans le métro de New York fin novembre, des manifestations réclament justice. Donald Trump demande une peine plus lourde pour un jeune suspect, tandis que des médias chinois dénoncent des violences discriminatoires. Les responsabilités et qualifications relèvent de la procédure ; les interprétations publiques ne fixent pas à elles seules le mobile.",
+    "angleNote": "Le discours présidentiel américain privilégie la fermeté pénale et critique les limites de la justice des mineurs. Les récits chinois et les mobilisations citées insistent sur la protection des personnes asiatiques et les discriminations. Les cadrages se croisent autour de la sécurité, avec une tension sur les causes et les sanctions ; il ne faut pas attribuer une même position à toute une communauté.",
+    "id": 352,
+    "startAt": "2026-12-08T09:55:32.000Z",
+    "endAt": null,
+    "created_at": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "review_import_id": "review-2026-12-08-liang-newyork"
+  },
+  {
+    "startAt": "2026-12-08T00:00:00.000Z",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Alexandria Ocasio-Cortez vise le Sénat en 2028",
+    "slug": "aoc-senat-decembre-2026",
+    "summary": "Le 8 décembre, Alexandria Ocasio-Cortez annonce sa candidature au Sénat pour l’État de New York en 2028, après l’annonce du départ futur de Chuck Schumer. Elle écarte ainsi la perspective d’une campagne présidentielle cette année-là. La primaire démocrate puis l’élection générale restent à venir : l’annonce ne lui attribue ni investiture ni siège acquis.",
+    "angleNote": "Les médias internationaux présentent ce choix comme une étape de renouvellement démocrate et une stratégie de progression pour l’aile gauche du parti. Ils privilégient le parcours de la candidate et ses perspectives, sans documenter encore toute la concurrence. La notoriété et les commentaires favorables ne permettent pas de conclure au choix futur des électeurs de New York.",
+    "id": 353,
+    "endAt": null,
+    "created_at": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "review_import_id": "review-2026-12-08-aoc-senat"
+  },
+  {
+    "startAt": "2026-11-30T00:00:00.000Z",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Au Kazakhstan, une influenceuse française conteste son arrestation et dénonce le racisme",
+    "slug": "influenceuse-kazakhstan-decembre-2026",
+    "summary": "Anaïs Enyime, connue comme « La Douce », est assignée à résidence au Kazakhstan après une altercation à l’aéroport d’Astana fin novembre. Elle et son avocat dénoncent des insultes racistes et des violences ; les autorités lui reprochent des violences lors de l’incident. L’affaire est suivie par la diplomatie française et les faits contestés doivent encore être examinés.",
+    "angleNote": "Les publications confrontent le récit de la voyageuse et de sa défense à celui relayé par les autorités kazakhes. Le cadrage articule accusations de racisme, traitement des voyageurs et garanties judiciaires. Le corpus ne permet pas de trancher ces versions ni d’attribuer un comportement uniforme aux habitants ou agents du pays ; les accusations doivent rester clairement attribuées.",
+    "id": 354,
+    "endAt": null,
+    "created_at": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "review_import_id": "review-2026-12-08-influenceuse-kazakhstan"
   }
 ]
