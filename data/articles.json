@@ -72105,5 +72105,31 @@
     "source_profile": "https://x.com/ZemmourEric",
     "content_kind": "post",
     "evidence_checked_at": "2026-12-09T20:00:40.526Z"
+  },
+  {
+    "id": 5409,
+    "topicId": 34,
+    "actorId": 11,
+    "url": "https://www.lecanardenchaine.fr/economie/55614-le-troublant-marche-aux-puces-de-jensen-huang",
+    "urlHash": "70a0a87b859d537616f33ed576c11f6b57f46bf6a133da86845eef61cb201bb4",
+    "title": "Nvidia Le troublant marché aux puces de Jensen Huang",
+    "excerpt": "Le Canard enchaîné revient sur l’audition de Jensen Huang au Sénat américain concernant les circuits de contrebande de puces vers la Chine. L’article critique ses explications, tout en rapportant qu’il nie avoir eu connaissance d’un trafic.",
+    "published_at": "2026-12-08T20:00:00.000Z",
+    "created_at": "2026-12-09T21:26:40.475Z",
+    "review_import_id": "review-2026-12-09-scope-858",
+    "discovery_origin": "rss"
+  },
+  {
+    "id": 5410,
+    "topicId": 311,
+    "actorId": 11,
+    "url": "https://www.lecanardenchaine.fr/politique/55590-les-droles-de-manieres-de-david-lisnard-pour-percer-en-ligne",
+    "urlHash": "bd86cbc422d3dfb87a09092aab8bcddbd83fa1fbb16887e66813fb2834db9a34",
+    "title": "Présidentielle 2027 Les drôles de manières de David Lisnard pour percer en ligne",
+    "excerpt": "Le Canard enchaîné examine l’organisation de la campagne numérique de David Lisnard et ses réseaux de soutien. La qualification de sa stratégie et du rôle de l’intelligence artificielle relève de cette enquête ; une visibilité élevée ne démontre pas à elle seule une ingérence étrangère.",
+    "published_at": "2026-12-08T20:00:00.000Z",
+    "created_at": "2026-12-09T21:26:40.475Z",
+    "review_import_id": "review-2026-12-09-scope-867",
+    "discovery_origin": "rss"
   }
 ]
