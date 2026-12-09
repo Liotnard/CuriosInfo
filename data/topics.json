@@ -211,13 +211,13 @@
   {
     "title": "Mobilisation de la jeunesse : annonces gouvernementales et désaccords sur la poursuite du mouvement",
     "slug": "mobilisations-vie-chere-14-17-novembre-2026",
-    "summary": "Le 7 décembre, le gouvernement annonce 60 000 places supplémentaires dans le supérieur d’ici 2028, dont 30 000 dès 2027, ainsi que 100 000 nouveaux boursiers et des aménagements au lycée. La Fage appelle à arrêter la mobilisation, contrairement à l’Unef et à l’Union étudiante. Les mesures restent à financer et à appliquer ; les annonces ne valent pas réalisations immédiates.",
-    "angleNote": "Les organisations étudiantes divergent sur la suite du mouvement : la Fage salue les avancées, tandis que d’autres syndicats les jugent insuffisantes. À droite, des critiques réclament davantage de mérite et de sanctions contre les blocages. Le clivage porte sur les moyens, les conditions d’étude et l’ordre scolaire, et traverse aussi le camp mobilisé.",
+    "summary": "Le 9 décembre, le ministre de l’Éducation fait état de plus de mille exclusions définitives depuis le début du mouvement lycéen, pour des actes de violence selon ses déclarations. Les annonces gouvernementales n’éteignent pas tous les blocages. Les publications donnent aussi la parole aux jeunes mobilisés ; exclusions, plaintes et condamnations pénales restent des catégories distinctes.",
+    "angleNote": "Le gouvernement et les cadrages sécuritaires défendent les sanctions contre les violences. La presse sociale et indépendante souligne la répression et l’apprentissage politique des jeunes ; des récits généralistes interrogent l’accalmie après les annonces. Le clivage est marqué sur l’ordre scolaire et la légitimité de la mobilisation, sans attribuer à tous les élèves les actes d’une partie d’entre eux.",
     "id": 17,
     "startAt": "2026-11-08T08:37:24.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-11-15-mobilisation-novembre",
     "category": "social",
     "editorialStatus": "published"
@@ -231,7 +231,7 @@
     "startAt": "2026-11-08T11:50:37.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-11-15-primaire-droite-centre",
     "category": "politique",
     "editorialStatus": "published"
@@ -459,7 +459,7 @@
     "startAt": "2026-11-09T08:12:23.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-07T21:19:11.991Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-11-15-nvidia-huang",
     "category": "economie",
     "editorialStatus": "published"
@@ -1259,7 +1259,7 @@
     "id": 91,
     "endAt": null,
     "created_at": "2026-11-20T01:43:56.246Z",
-    "updatedAt": "2026-12-07T21:19:11.991Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-11-20-alliance-gauche"
   },
   {
@@ -1273,7 +1273,7 @@
     "startAt": "2026-11-19T11:37:43.000Z",
     "endAt": null,
     "created_at": "2026-11-20T01:43:56.246Z",
-    "updatedAt": "2026-11-25T02:17:44.297Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-11-20-rohingyas-cij"
   },
   {
@@ -1371,7 +1371,7 @@
     "id": 99,
     "endAt": null,
     "created_at": "2026-11-20T01:43:56.246Z",
-    "updatedAt": "2026-11-30T21:01:03.910Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-11-20-fuites-rn"
   },
   {
@@ -1595,7 +1595,7 @@
     "id": 115,
     "endAt": null,
     "created_at": "2026-11-25T02:17:44.297Z",
-    "updatedAt": "2026-11-27T02:28:50.757Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-11-25-regle-or"
   },
   {
@@ -1828,12 +1828,12 @@
     "editorialStatus": "published",
     "title": "Pensions : indexation annoncée et plafonnement de l’abattement fiscal dans le débat budgétaire",
     "slug": "abattement-retraites-novembre-2026",
-    "summary": "Dans les arbitrages budgétaires annoncés le 8 décembre, le gouvernement renonce au gel de certaines pensions et prévoit leur indexation sur l’inflation. Il veut parallèlement plafonner l’abattement fiscal sur les pensions à 1 000 euros. Ces choix et leurs effets sur les foyers dépendent encore de la procédure législative : ils ne constituent pas tous des règles déjà applicables.",
-    "angleNote": "Les récits opposent le bénéfice de l’indexation au surcroît d’impôt attendu pour certains retraités. Le RN et d’autres opposants demandent des concessions, tandis que l’exécutif défend un compromis financier. Le désaccord porte sur la contribution des retraités et les protections du pouvoir d’achat ; l’effet varie selon les revenus et ne peut pas être résumé par un gain ou une perte identique pour tous.",
+    "summary": "Le gouvernement maintient le projet de plafonner à 1 000 euros l’abattement fiscal sur les pensions, tout en promettant qu’aucun retraité ne deviendra imposable du seul fait de cette mesure. Le RN demande son rétablissement intégral et continue de peser sur le débat budgétaire le 9 décembre. Amendements annoncés, arbitrages et règles déjà applicables doivent rester distingués.",
+    "angleNote": "Le RN et des voix de gauche défendent les retraités, mais divergent sur les financements et les stratégies de censure. Des centristes et une partie des commentateurs critiquent le déséquilibre entre dépenses pour les pensions et soutien à la jeunesse. Le clivage porte sur la redistribution entre revenus et générations, sans effet fiscal identique pour tous les foyers.",
     "id": 132,
     "endAt": null,
     "created_at": "2026-11-25T02:17:44.297Z",
-    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-11-25-abattement-retraites"
   },
   {
@@ -1861,7 +1861,7 @@
     "id": 134,
     "endAt": null,
     "created_at": "2026-11-25T02:17:44.297Z",
-    "updatedAt": "2026-11-25T02:17:44.297Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-11-25-herrou-garde-vue"
   },
   {
@@ -1979,15 +1979,15 @@
   {
     "category": "politique",
     "editorialStatus": "published",
-    "title": "Le calendrier de la présidentielle de 2027 contesté autour du 1er mai",
+    "title": "Présidentielle 2027 : nouvelles consultations sur un calendrier toujours contesté",
     "slug": "calendrier-presidentielle-novembre-2026",
-    "summary": "Bruno Retailleau saisit le Conseil constitutionnel pour contester les dates des 18 avril et 2 mai 2027 retenues pour la présidentielle. Dans un courrier du 4 décembre, il demande d’avancer les deux tours d’une semaine, invoquant les manifestations du 1er mai et le silence électoral. Le recours ne signifie pas que le calendrier a déjà été annulé ou modifié.",
+    "summary": "Le 9 décembre, Emmanuel Macron demande de nouvelles consultations sur les dates de la présidentielle de 2027. Le calendrier des 18 avril et 2 mai est contesté en raison du 1er-Mai ; une option aux 11 et 25 avril est discutée. Laurent Nuñez prévoit une décision au plus tard fin janvier ou début février. La réouverture des échanges ne vaut pas adoption d’un nouveau calendrier.",
     "angleNote": "Le candidat de droite présente le calendrier comme un risque pour la sincérité du scrutin. La presse généraliste et les chaînes d’information reprennent son argumentation, avec une place variable donnée au contexte de campagne. Le corpus documente surtout cette contestation ; il ne contient pas assez de réponses pour attribuer une opposition unanime à l’ensemble de ses concurrents.",
     "id": 143,
     "startAt": "2026-11-22T09:31:44.000Z",
     "endAt": null,
     "created_at": "2026-11-25T02:17:44.297Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-11-25-calendrier-presidentielle"
   },
   {
@@ -2191,13 +2191,13 @@
     "editorialStatus": "published",
     "title": "En Irak, de nouvelles condamnations de Français pour appartenance à l’État islamique",
     "slug": "francais-juges-irak-novembre-2026",
-    "summary": "Après les condamnations du 26 novembre, la justice irakienne prononce le 29 de nouvelles peines contre des Français accusés d’appartenance à l’État islamique : sept perpétuités et deux peines de quinze ans sont rapportées. Les audiences concernent des personnes transférées de Syrie. Les chiffres de ces séances ne doivent pas être confondus avec le total de tous les procès.",
+    "summary": "Les derniers verdicts du procès de 47 Français accusés d’appartenance à l’État islamique sont rendus le 9 décembre à Bagdad, selon RFI. La majorité reçoit une peine dite de perpétuité, correspondant à vingt ans dans les comptes rendus, et sept personnes quinze ans. Les familles s’interrogent sur un transfert en France ; une demande ou une possibilité de rapatriement n’est pas un accord déjà conclu.",
     "angleNote": "Les récits d’audience soulignent les rôles dans la propagande, les regrets exprimés et les peines. Les questions sur le jugement à l’étranger et le rapatriement restent présentes. Le corpus converge sur les verdicts, mais ne documente pas une réponse politique commune sur le lieu où ces ressortissants devraient être jugés.",
     "id": 158,
     "startAt": "2026-11-26T07:07:00.000Z",
     "endAt": null,
     "created_at": "2026-11-27T02:28:50.757Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-11-27-francais-juges-irak"
   },
   {
@@ -2205,13 +2205,13 @@
     "editorialStatus": "published",
     "title": "Israël : Eisenkot annonce pouvoir former un gouvernement, avant le vote de confiance",
     "slug": "coalition-israel-novembre-2026",
-    "summary": "Avant le vote de confiance, Gadi Eisenkot poursuit ses discussions avec les partis ultraorthodoxes et fait face à des divisions dans son camp. Le 8 décembre, il promet une commission d’enquête sur le 7-Octobre dès l’entrée en fonction de son gouvernement. Cette promesse et les accords négociés restent conditionnés à l’investiture, qui n’est pas acquise dans les sources consultées.",
+    "summary": "Le 9 décembre, Gadi Eisenkot signe un accord de coalition avec Judaïsme unifié de la Torah, avant le vote de confiance prévu le lendemain à la Knesset. L’accord lui donne une majorité théorique, sous réserve de défections. Benyamin Netanyahou conteste l’alternance et appelle ses soutiens à se mobiliser. La signature des accords ne vaut pas encore investiture.",
     "angleNote": "Les médias opposent l’objectif commun de remplacer Netanyahu aux désaccords de ses adversaires sur les soutiens acceptables. Les questions du vote arabe et du service militaire des ultraorthodoxes structurent les négociations. Le clivage traverse le camp du changement ; la presse souligne la fragilité de l’accord plutôt qu’une alternance déjà acquise.",
     "id": 159,
     "startAt": "2026-11-26T17:02:09.000Z",
     "endAt": null,
     "created_at": "2026-11-27T02:28:50.757Z",
-    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-11-27-coalition-israel"
   },
   {
@@ -2309,7 +2309,7 @@
     "id": 166,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-11-30-sarkozy-libye"
   },
   {
@@ -2379,7 +2379,7 @@
     "id": 171,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-12-07T21:19:11.991Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-11-30-legislatives-espagne"
   },
   {
@@ -2428,14 +2428,14 @@
     "startAt": "2026-11-29T00:00:00.000Z",
     "category": "politique",
     "editorialStatus": "published",
-    "title": "Budget de la Sécurité sociale : premier 49.3 de Lecornu et motions de censure",
+    "title": "Budgets 2027 : vote au Sénat, nouvelles concessions et stratégie de censure",
     "slug": "budget-etat-2027-novembre-2026",
-    "summary": "Le 8 décembre, Sébastien Lecornu engage la responsabilité du gouvernement sur la première partie du budget de la Sécurité sociale pour 2027. Les socialistes déposent une motion de censure et LFI en prépare une autre avec ses alliés. Le RN laisse entendre qu’il pourrait ne pas censurer. Le texte et le sort du gouvernement restent liés à la suite de la procédure parlementaire.",
-    "angleNote": "L’exécutif invoque l’urgence budgétaire et les concessions accordées. Les gauches dénoncent la rigueur et le recours au 49.3, mais déposent des motions distinctes. Le RN cherche à peser sur le texte sans provoquer nécessairement la chute du gouvernement. Le clivage porte à la fois sur les économies, la répartition des efforts et la stratégie de censure.",
+    "summary": "Le 9 décembre, le Sénat adopte un budget de l’État remanié, dont le retour à l’Assemblée pourrait entraîner un nouveau 49.3. Les premières motions de censure sur le budget de la Sécurité sociale doivent être examinées le 11 décembre. Le RN annonce qu’il ne les votera pas. Ces annonces et votes intermédiaires ne signifient pas que les deux budgets soient définitivement adoptés.",
+    "angleNote": "L’exécutif défend ses concessions et invoque le risque d’incertitude. Les gauches veulent censurer un budget jugé trop austère ; le RN refuse les premières motions tout en maintenant ses exigences sur les retraites. Le clivage porte sur la répartition des efforts et sur les stratégies parlementaires, avec des positions qui peuvent varier selon le texte ou l’étape de procédure.",
     "id": 175,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-11-30-budget-etat-2027"
   },
   {
@@ -2505,7 +2505,7 @@
     "id": 180,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-12-07T21:19:11.991Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-11-30-saint-genes"
   },
   {
@@ -2617,7 +2617,7 @@
     "id": 188,
     "endAt": null,
     "created_at": "2026-12-03T21:01:04.554Z",
-    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-12-03-epr2-annonce"
   },
   {
@@ -2631,7 +2631,7 @@
     "id": 189,
     "endAt": null,
     "created_at": "2026-12-03T21:01:04.554Z",
-    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-12-03-lepen-diplomatie"
   },
   {
@@ -2757,7 +2757,7 @@
     "id": 198,
     "endAt": null,
     "created_at": "2026-12-03T21:01:04.554Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-12-03-epstein-transparence"
   },
   {
@@ -2841,7 +2841,7 @@
     "id": 204,
     "endAt": null,
     "created_at": "2026-12-03T21:01:04.554Z",
-    "updatedAt": "2026-12-07T21:19:11.991Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-12-03-retraite-capitalisation"
   },
   {
@@ -2953,7 +2953,7 @@
     "startAt": "2026-12-02T18:45:21.000Z",
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-07T21:19:11.991Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-12-04-document-moscou"
   },
   {
@@ -3149,7 +3149,7 @@
     "id": 226,
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-12-04-pauvrete"
   },
   {
@@ -3289,7 +3289,7 @@
     "id": 236,
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-12-04-houellebecq-edition"
   },
   {
@@ -3597,7 +3597,7 @@
     "startAt": "2026-12-01T21:07:50.000Z",
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-12-04-salaires-nao"
   },
   {
@@ -3689,13 +3689,13 @@
     "editorialStatus": "published",
     "title": "Centres de données : souveraineté numérique, eau et énergie au cœur des contestations",
     "slug": "datacenters-decembre-2026",
-    "summary": "Des enquêtes et une cartographie examinent l’expansion des centres de données en France et en Europe, ainsi que leurs besoins en eau et en électricité. Plusieurs projets suscitent une opposition locale. Les évaluations de consommation future sont des projections conditionnelles : elles ne décrivent pas toutes des prélèvements déjà réalisés.",
+    "summary": "Les projets de centres de données continuent de susciter des débats sur la souveraineté numérique, l’énergie et l’eau. Le 9 décembre, une analyse écologiste interroge la place limitée de leurs coûts environnementaux dans les programmes présidentiels favorables au développement de l’IA. Les consommations futures évoquées restent des projections, distinctes de mesures déjà constatées.",
     "angleNote": "Les partisans du développement numérique invoquent souveraineté et compétitivité. La presse environnementale et les collectifs locaux soulignent ressources mobilisées, nuisances et climat ; les reportages confrontent ces promesses aux territoires concernés. Le clivage est marqué sur les priorités et les conditions d’implantation, sans réduire tous les projets à un bilan identique.",
     "id": 265,
     "startAt": "2026-12-03T07:53:11.000Z",
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-07T21:19:11.991Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-12-04-datacenters"
   },
   {
@@ -3709,7 +3709,7 @@
     "id": 266,
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-12-04-reparations-esclavage"
   },
   {
@@ -3807,7 +3807,7 @@
     "id": 273,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-07T21:19:11.991Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-12-05-malm-expulsion"
   },
   {
@@ -3821,7 +3821,7 @@
     "id": 274,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-12-05-cuba-tracts"
   },
   {
@@ -3905,7 +3905,7 @@
     "startAt": "2026-12-04T08:40:05.000Z",
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-12-05-deranque-messages"
   },
   {
@@ -3975,7 +3975,7 @@
     "id": 285,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-12-05-heztensions-liban"
   },
   {
@@ -3984,12 +3984,12 @@
     "editorialStatus": "published",
     "title": "Papouasie indonésienne : violences meurtrières et bilans encore incertains",
     "slug": "papouasie-violences-decembre-2026",
-    "summary": "En Papouasie indonésienne, des violences survenues autour du 1er décembre font plusieurs dizaines de morts selon les bilans publiés par les autorités et d’autres sources. Une attaque contre un logement étudiant et des rumeurs ont contribué aux tensions. Les chiffres évoluent et les récits doivent être recoupés ; cette région ne doit pas être confondue avec la Papouasie-Nouvelle-Guinée.",
+    "summary": "Un nouveau bilan publié le 9 décembre fait état de 64 morts et d’environ 11 000 déplacés après une semaine de violences en Papouasie indonésienne. L’armée annonce des évacuations depuis Wamena. Les récits relient la crise à la mort d’un étudiant papou et à des tensions entre communautés. Les bilans restent attribués aux sources citées et ne doivent pas être additionnés comme des événements distincts.",
     "angleNote": "Les médias internationaux mettent en avant le lourd bilan humain et le contexte des tensions politiques en Papouasie. Les différences portent notamment sur le décompte des victimes et la chronologie des violences. Le corpus ne permet pas d’en déduire une opposition nette entre familles politiques françaises ; la prudence face aux rumeurs et aux bilans concurrents domine.",
     "id": 286,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-12-05-papouasie-violences"
   },
   {
@@ -4017,7 +4017,7 @@
     "id": 288,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-12-05-periscolaire-paris"
   },
   {
@@ -4185,7 +4185,7 @@
     "id": 300,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-12-05-melenchon-havre"
   },
   {
@@ -4297,7 +4297,7 @@
     "id": 308,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-12-06-bollore-proces"
   },
   {
@@ -4334,12 +4334,12 @@
     "editorialStatus": "published",
     "title": "David Lisnard : percée dans les sondages, ralliements et critiques du programme",
     "slug": "lisnard-campagne-decembre-2026",
-    "summary": "De nouveaux ralliements et les enquêtes d’opinion renforcent la visibilité de David Lisnard début décembre. Son programme suscite des critiques de gauche et du centre sur les services publics, les protections sociales et les finances locales. Les publications examinent aussi ses propositions fiscales. Les intentions de vote ne constituent ni une qualification ni une majorité parlementaire acquise.",
-    "angleNote": "La droite libérale et des soutiens venus du centre défendent une rupture réformatrice. Une partie de la gauche et du centre dénonce des risques pour les protections collectives ; d’autres voix de droite interrogent la faisabilité et les alliances. Le clivage porte sur l’ampleur de la libéralisation et les moyens de gouverner, au-delà d’un simple affrontement gauche-droite.",
+    "summary": "Le 9 décembre, de nouvelles analyses examinent la percée de David Lisnard et ses réseaux numériques. Une étude décrit un noyau de soutiens très actif, sans pouvoir identifier le statut de chaque compte. Son programme libéral continue de diviser ; sondages, paris en ligne et activité numérique restent des indicateurs distincts, sans qualification électorale acquise.",
+    "angleNote": "Les soutiens libéraux valorisent la réduction de la dépense et la liberté de choix ; les gauches dénoncent les effets sur les protections sociales et l’immigration. Le RN conteste sa capacité à rompre avec le macronisme. La presse examine aussi la fabrication de sa visibilité, sans que l’activité coordonnée de soutiens suffise à démontrer une ingérence étrangère.",
     "id": 311,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-12-06-lisnard-campagne"
   },
   {
@@ -4348,12 +4348,12 @@
     "editorialStatus": "published",
     "title": "Le gouvernement annonce un plan d’adaptation climatique de 50 milliards d’euros",
     "slug": "adaptation-climat-decembre-2026",
-    "summary": "Le 7 décembre, le gouvernement présente son plan d’adaptation climatique : 50 milliards d’euros annoncés sur cinq ans, dont la moitié en prêts. Les premières mesures concernent notamment les écoles, les logements et les hôpitaux dès 2027. Une partie des crédits dépend du vote du budget et de décisions ultérieures ; l’enveloppe annoncée ne correspond pas à une dépense nouvelle immédiatement disponible.",
-    "angleNote": "L’exécutif met en avant des protections concrètes contre la chaleur et l’accès à de nouveaux financements. Des médias critiques interrogent les crédits réellement nouveaux, la part des prêts et les engagements d’une future majorité. Le clivage porte sur la crédibilité et l’ampleur des moyens ; le besoin d’adaptation fait davantage consensus que le chiffrage affiché.",
+    "summary": "Annoncé le 7 décembre, le plan d’adaptation climatique de 50 milliards d’euros sur cinq ans doit préparer écoles, logements, hôpitaux et transports aux fortes chaleurs. Une enquête du 9 décembre souligne que l’enveloppe additionne prêts, dispositifs existants et réorientations de crédits. Le montant annoncé ne représente donc pas autant de dépenses nouvelles déjà engagées.",
+    "angleNote": "L’exécutif met en avant l’anticipation d’une France plus chaude et la mobilisation de financements. La presse écologiste examine leur composition et critique l’écart entre annonce et argent nouveau. Le clivage porte sur la crédibilité des moyens : prêts, priorités et crédits réaffectés ne se confondent pas avec des subventions supplémentaires disponibles pour tous.",
     "id": 312,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-12-06-adaptation-climat"
   },
   {
@@ -4367,7 +4367,7 @@
     "id": 313,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-07T21:19:11.991Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-12-06-oussekine-memoire"
   },
   {
@@ -4437,7 +4437,7 @@
     "id": 318,
     "endAt": null,
     "created_at": "2026-12-07T21:19:11.991Z",
-    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-12-07-notredame-vitraux"
   },
   {
@@ -4465,7 +4465,7 @@
     "id": 320,
     "endAt": null,
     "created_at": "2026-12-07T21:19:11.991Z",
-    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-12-07-morgane-samu"
   },
   {
@@ -4493,7 +4493,7 @@
     "id": 322,
     "endAt": null,
     "created_at": "2026-12-07T21:19:11.991Z",
-    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-12-07-ccne-gpa"
   },
   {
@@ -4549,7 +4549,7 @@
     "id": 326,
     "endAt": null,
     "created_at": "2026-12-07T21:19:11.991Z",
-    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-12-07-saxe-anhalt"
   },
   {
@@ -4619,7 +4619,7 @@
     "id": 331,
     "endAt": null,
     "created_at": "2026-12-07T21:19:11.991Z",
-    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-12-07-valentin-nimes"
   },
   {
@@ -4633,7 +4633,7 @@
     "id": 332,
     "endAt": null,
     "created_at": "2026-12-07T21:19:11.991Z",
-    "updatedAt": "2026-12-07T21:19:11.991Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-12-07-cia-front-ukraine"
   },
   {
@@ -4745,7 +4745,7 @@
     "id": 340,
     "endAt": null,
     "created_at": "2026-12-08T23:27:36.749Z",
-    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-12-08-droits-ligue1"
   },
   {
@@ -4801,7 +4801,7 @@
     "startAt": "2026-12-08T13:41:31.000Z",
     "endAt": null,
     "created_at": "2026-12-08T23:27:36.749Z",
-    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-12-08-femicide-athlete"
   },
   {
@@ -4843,7 +4843,7 @@
     "id": 347,
     "endAt": null,
     "created_at": "2026-12-08T23:27:36.749Z",
-    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-12-08-syrie-deux-ans"
   },
   {
@@ -4913,7 +4913,7 @@
     "startAt": "2026-12-08T09:55:32.000Z",
     "endAt": null,
     "created_at": "2026-12-08T23:27:36.749Z",
-    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-12-08-liang-newyork"
   },
   {
@@ -4927,21 +4927,385 @@
     "id": 353,
     "endAt": null,
     "created_at": "2026-12-08T23:27:36.749Z",
-    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-12-08-aoc-senat"
   },
   {
     "startAt": "2026-11-30T00:00:00.000Z",
     "category": "international",
     "editorialStatus": "published",
-    "title": "Au Kazakhstan, une influenceuse française conteste son arrestation et dénonce le racisme",
+    "title": "Au Kazakhstan, l’influenceuse française condamnée à une amende, sa défense maintient ses accusations",
     "slug": "influenceuse-kazakhstan-decembre-2026",
-    "summary": "Anaïs Enyime, connue comme « La Douce », est assignée à résidence au Kazakhstan après une altercation à l’aéroport d’Astana fin novembre. Elle et son avocat dénoncent des insultes racistes et des violences ; les autorités lui reprochent des violences lors de l’incident. L’affaire est suivie par la diplomatie française et les faits contestés doivent encore être examinés.",
+    "summary": "Le 9 décembre, un tribunal d’Astana condamne Anaïs Enyime, dite « La Douce », à une amende d’environ 350 euros après l’altercation du 30 novembre dans un aéroport. Le tribunal affirme qu’elle a reconnu les coups et que les injures racistes dénoncées n’ont pas été confirmées. Ses avocats maintiennent leur dénonciation du racisme. La décision de première instance et les versions contestées doivent être distinguées.",
     "angleNote": "Les publications confrontent le récit de la voyageuse et de sa défense à celui relayé par les autorités kazakhes. Le cadrage articule accusations de racisme, traitement des voyageurs et garanties judiciaires. Le corpus ne permet pas de trancher ces versions ni d’attribuer un comportement uniforme aux habitants ou agents du pays ; les accusations doivent rester clairement attribuées.",
     "id": 354,
     "endAt": null,
     "created_at": "2026-12-08T23:27:36.749Z",
-    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-12-08-influenceuse-kazakhstan"
+  },
+  {
+    "category": "societe",
+    "editorialStatus": "published",
+    "title": "IA et chiffrement : restrictions chez Anthropic et appels à une régulation",
+    "slug": "cyber-ia-chiffrement-decembre-2026",
+    "summary": "Début décembre, des alertes sur les capacités de l’IA en cryptographie conduisent Anthropic à restreindre certains usages de Claude. Microsoft demande un encadrement légal des modèles avancés. Les entreprises évoquent des faiblesses découvertes tout en écartant une menace immédiate généralisée : ces annonces ne prouvent pas que toutes les communications chiffrées soient devenues accessibles.",
+    "angleNote": "Les acteurs technologiques et financiers invoquent la sécurité des données, mais divergent sur les garde-fous : limitations d’usage, intervention publique ou autorégulation. La presse spécialisée examine aussi les effets sur la recherche légitime. Le clivage concerne la répartition des pouvoirs et des risques, sans transformer une alerte industrielle en preuve d’un effondrement général du chiffrement.",
+    "id": 355,
+    "startAt": "2026-12-08T08:16:00.000Z",
+    "endAt": null,
+    "created_at": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "review_import_id": "review-2026-12-09-cyber-ia-chiffrement"
+  },
+  {
+    "startAt": "2026-12-09T00:00:00.000Z",
+    "category": "societe",
+    "editorialStatus": "published",
+    "title": "Mort de Ginette Kolinka : hommages à une passeuse de mémoire de la Shoah",
+    "slug": "ginette-kolinka-decembre-2026",
+    "summary": "Ginette Kolinka, rescapée d’Auschwitz-Birkenau et figure de la transmission de la mémoire de la Shoah, meurt le 9 décembre à 101 ans. Sa famille et le président de la République annoncent sa disparition. Les hommages rappellent ses témoignages dans les établissements scolaires et son engagement pour faire connaître les persécutions nazies aux générations suivantes.",
+    "angleNote": "Les médias et les responsables politiques documentés convergent sur la transmission et la lutte contre l’oubli. Les récits journalistiques retracent son parcours ; les hommages institutionnels et de gauche insistent sur la responsabilité collective face à l’antisémitisme et au racisme. Le corpus exprime surtout une convergence mémorielle, sans affrontement politique constitué.",
+    "id": 356,
+    "endAt": null,
+    "created_at": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "review_import_id": "review-2026-12-09-ginette-kolinka"
+  },
+  {
+    "startAt": "2026-12-09T00:00:00.000Z",
+    "category": "environnement",
+    "editorialStatus": "published",
+    "title": "Catastrophes naturelles : une facture de 7,3 milliards d’euros annoncée pour 2026",
+    "slug": "catastrophes-cout-2026-decembre-2026",
+    "summary": "Le 9 décembre, Roland Lescure estime à 7,3 milliards d’euros le coût des catastrophes naturelles en France en 2026, sur la base de données de la Caisse centrale de réassurance. La sécheresse et les maisons fragilisées par les mouvements des sols dominent ce bilan. Il s’agit d’une estimation présentée par le ministre, et non du montant déjà versé à chaque sinistré.",
+    "angleNote": "Les médias convergent sur l’ampleur de la facture, avec des cadrages sur les logements fissurés, les assurances et l’adaptation climatique. La presse sociale souligne les conséquences collectives, tandis que les récits audiovisuels expliquent les mécanismes des dégâts. Le corpus documente surtout un problème de protection et de financement, sans opposition politique nette.",
+    "id": 357,
+    "endAt": null,
+    "created_at": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "review_import_id": "review-2026-12-09-catastrophes-cout-2026"
+  },
+  {
+    "startAt": "2026-12-09T00:00:00.000Z",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "La France prépare avec ArianeGroup un missile conventionnel de longue portée",
+    "slug": "missile-france-decembre-2026",
+    "summary": "Le 9 décembre, la Direction générale de l’armement annonce une étude confiée à ArianeGroup pour préparer un missile balistique conventionnel terrestre de plus de 2 500 kilomètres de portée. Les publications évoquent une étude de deux ans et une mise en service visée vers 2035-2036. Cette commande préparatoire ne signifie pas que l’arme soit déjà opérationnelle.",
+    "angleNote": "La presse économique et de défense met en avant les capacités industrielles et le comblement d’une lacune stratégique européenne. Le relais critique documenté oppose le projet aux déclarations françaises contre la course aux armements. Le désaccord porte sur la sécurité et le risque d’escalade ; missile conventionnel et dissuasion nucléaire doivent rester distingués.",
+    "id": 358,
+    "endAt": null,
+    "created_at": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "review_import_id": "review-2026-12-09-missile-france"
+  },
+  {
+    "startAt": "2026-12-09T00:00:00.000Z",
+    "category": "economie",
+    "editorialStatus": "published",
+    "title": "La Fed relève ses taux malgré les pressions de Donald Trump",
+    "slug": "fed-taux-decembre-2026",
+    "summary": "Le 9 décembre, la Réserve fédérale américaine relève ses taux directeurs d’un quart de point, dans une fourchette de 4 % à 4,25 %, selon les comptes rendus économiques. Cette décision intervient alors que Donald Trump demande des baisses. Les articles publiés avant l’annonce décrivent des anticipations et des pressions, à distinguer du résultat finalement annoncé.",
+    "angleNote": "La presse économique met en avant la persistance de l’inflation et les choix de politique monétaire. Les récits politiques insistent sur les tentatives de pression du président et sur leur révélation par les médias. Le clivage oppose l’objectif présidentiel de taux bas à l’autonomie de la banque centrale, avec des effets différents selon emprunteurs, épargnants et entreprises.",
+    "id": 359,
+    "endAt": null,
+    "created_at": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "review_import_id": "review-2026-12-09-fed-taux"
+  },
+  {
+    "startAt": "2026-12-09T00:00:00.000Z",
+    "category": "politique",
+    "editorialStatus": "published",
+    "title": "Une enquête sur les comptes Facebook de Mélenchon suscite une contestation du candidat",
+    "slug": "melenchon-facebook-decembre-2026",
+    "summary": "Le 9 décembre, Mediapart publie une enquête sur des messages partagés entre juin et septembre par des comptes Facebook associés à Jean-Luc Mélenchon, qu’il qualifie d’antisémites et complotistes. Son équipe évoque des erreurs et des suppressions. Le candidat conteste la présentation du journal et publie sa réponse. Ces accusations restent attribuées à l’enquête et ne constituent pas un jugement.",
+    "angleNote": "Le journal d’enquête interroge la responsabilité de la communication du candidat ; un relais reprend ses accusations, tandis que le dirigeant insoumis dénonce une campagne contre lui. Le conflit porte sur le contenu des partages et leur qualification. Le relais ne constitue pas une enquête indépendante supplémentaire, et ce corpus ne permet pas de généraliser aux électeurs de gauche.",
+    "id": 360,
+    "endAt": null,
+    "created_at": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "review_import_id": "review-2026-12-09-melenchon-facebook"
+  },
+  {
+    "startAt": "2026-12-09T00:00:00.000Z",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "Protection des enfants : les députés votent l’imprescriptibilité des crimes sexuels",
+    "slug": "protection-enfance-decembre-2026",
+    "summary": "Le 9 décembre, l’Assemblée nationale adopte le compromis sur le projet de loi de protection des enfants, qui prévoit notamment l’imprescriptibilité des crimes sexuels commis sur des mineurs. Un vote au Sénat est encore attendu le 17 décembre. Le vote des députés et les réactions qui le saluent ne signifient donc pas que toutes les dispositions soient déjà entrées en vigueur.",
+    "angleNote": "Les associations de victimes et les responsables politiques documentés saluent un progrès dans la possibilité de saisir la justice. Des voix gouvernementales et écologistes convergent sur la protection des enfants, avec des revendications de contribution au texte. Le corpus montre surtout un accord sur l’objectif ; il ne détaille pas toutes les réserves juridiques ni les moyens de mise en œuvre.",
+    "id": 361,
+    "endAt": null,
+    "created_at": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "review_import_id": "review-2026-12-09-protection-enfance"
+  },
+  {
+    "startAt": "2026-12-09T00:00:00.000Z",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "Le PSG mis en examen dans l’enquête sur des opérations de renseignement autour du club",
+    "slug": "psg-barbouzeries-decembre-2026",
+    "summary": "Le 9 décembre, le Paris Saint-Germain est mis en examen dans l’affaire dite des « barbouzeries », instruite depuis 2022 et impliquant déjà d’anciens policiers et un ancien dirigeant de sa communication. Le club conteste sa responsabilité et annonce des recours. Cette étape de procédure n’est pas une condamnation ; les accusations doivent encore être examinées.",
+    "angleNote": "Les deux publications consultées privilégient l’enquête et la réponse du club plutôt que les résultats sportifs. Leur information initiale est attribuée à des sources proches du dossier et relayée par l’AFP. Le sujet porte sur les usages du renseignement, les responsabilités privées et les liens avec d’anciens policiers, sans clivage politique collectif suffisamment établi.",
+    "id": 362,
+    "endAt": null,
+    "created_at": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "review_import_id": "review-2026-12-09-psg-barbouzeries"
+  },
+  {
+    "startAt": "2026-12-09T00:00:00.000Z",
+    "category": "social",
+    "editorialStatus": "published",
+    "title": "Spotify annonce 400 suppressions d’emplois dans une stratégie liée à l’IA",
+    "slug": "spotify-licenciements-decembre-2026",
+    "summary": "Spotify annonce le 9 décembre la suppression de 400 emplois, soit environ 5 % de ses effectifs, selon les publications consultées. D’autres départs sont envisagés pour 2027, sous réserve de consultations. La réorganisation est présentée dans un contexte de développement de l’IA et de résultats favorables ; annonces de suppressions et départs effectivement réalisés restent distincts.",
+    "angleNote": "La presse sociale et la presse technologique critiquent le contraste entre la bonne santé de l’entreprise et les suppressions d’emplois. La direction présente l’anticipation comme un choix de compétitivité. Le clivage porte sur la répartition des gains de productivité et le coût humain des transformations ; le corpus ne permet pas d’attribuer chaque poste supprimé à un remplacement direct par l’IA.",
+    "id": 363,
+    "endAt": null,
+    "created_at": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "review_import_id": "review-2026-12-09-spotify-licenciements"
+  },
+  {
+    "startAt": "2026-12-09T00:00:00.000Z",
+    "category": "environnement",
+    "editorialStatus": "published",
+    "title": "Un rapport alerte sur l’Arctique malgré le retrait du financement fédéral américain",
+    "slug": "rapport-arctique-decembre-2026",
+    "summary": "Un rapport de référence présenté le 9 décembre décrit une banquise hivernale arctique à son plus bas niveau depuis le début des observations satellitaires. Il documente aussi le réchauffement et les transformations des milieux. Les chercheurs l’ont publié sous l’égide de l’Union américaine de géophysique après le retrait du soutien fédéral, selon les publications consultées.",
+    "angleNote": "Les médias convergent sur les indicateurs climatiques et insistent sur la poursuite du travail scientifique malgré les coupes américaines. Le volet politique concerne le financement et l’accès à l’information sur le climat. Le corpus ne présente pas un débat scientifique équilibré entre deux thèses opposées : il relate un rapport et les obstacles institutionnels rencontrés par ses auteurs.",
+    "id": 364,
+    "endAt": null,
+    "created_at": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "review_import_id": "review-2026-12-09-rapport-arctique"
+  },
+  {
+    "startAt": "2026-12-08T00:00:00.000Z",
+    "category": "environnement",
+    "editorialStatus": "published",
+    "title": "MaPrimeRénov’ : baisse budgétaire et recentrage annoncé sur les rénovations globales",
+    "slug": "maprimerenov-2027-decembre-2026",
+    "summary": "Les annonces des 8 et 9 décembre prévoient un budget MaPrimeRénov’ ramené de 3,2 à 2,1 milliards d’euros en 2027 et un recentrage sur les rénovations globales des logements les moins performants. La presse rapporte la sortie des petits travaux du dispositif. Les règles de cumul déjà modifiées et les arbitrages pour 2027 sont des changements distincts, à ne pas confondre.",
+    "angleNote": "Les médias économiques détaillent les arbitrages et les conditions d’accès. La presse écologiste et des élus de gauche dénoncent une réduction de l’aide alors que les besoins de rénovation demeurent élevés. Le clivage oppose économies budgétaires et continuité de la transition des logements ; les effets varient selon le chantier, sans disparition de toute aide à la rénovation.",
+    "id": 365,
+    "endAt": null,
+    "created_at": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "review_import_id": "review-2026-12-09-maprimerenov-2027"
+  },
+  {
+    "startAt": "2026-12-09T00:00:00.000Z",
+    "category": "politique",
+    "editorialStatus": "published",
+    "title": "Marine Le Pen expose ses projets institutionnels et ses priorités de gouvernement",
+    "slug": "lepen-entretien-decembre-2026",
+    "summary": "Dans un entretien au Grand Continent publié le 9 décembre, Marine Le Pen défend une restauration de la Ve République, évoque le septennat et précise son approche du référendum. Des messages de campagne exposent aussi ses priorités européennes et économiques. Ces propositions décrivent un programme et des réflexions internes, pas des réformes déjà adoptées.",
+    "angleNote": "Le RN et ses soutiens présentent le projet comme un retour de la souveraineté populaire et de la stabilité. La presse de gauche conteste cette image démocratique ; d’autres médias isolent les mesures institutionnelles annoncées. Le clivage porte sur le pouvoir présidentiel, les contre-pouvoirs et l’Europe, en distinguant déclarations de campagne et effets juridiques encore hypothétiques.",
+    "id": 366,
+    "endAt": null,
+    "created_at": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "review_import_id": "review-2026-12-09-lepen-entretien"
+  },
+  {
+    "startAt": "2026-12-08T00:00:00.000Z",
+    "category": "economie",
+    "editorialStatus": "published",
+    "title": "Frais bancaires : le RN propose de nouvelles règles, les médias examinent les chiffres",
+    "slug": "frais-bancaires-decembre-2026",
+    "summary": "Une vidéo de Marine Le Pen du 8 décembre et des réactions le lendemain relancent le débat sur les frais bancaires, la rémunération des comptes et les découverts. La candidate propose de modifier les règles si elle est élue. La vérification journalistique nuance la hausse des frais de tenue de compte : une partie vient de services autrefois gratuits devenus payants.",
+    "angleNote": "Le RN et des intervenants de radio réclament davantage de protection des clients et dénoncent le pouvoir des banques. Le fact-checking distingue la hausse moyenne affichée de l’expérience de chaque ménage. Le désaccord concerne les tarifs, l’encadrement et le financement des services ; les promesses de gratuité ne sont pas des droits déjà ouverts aux usagers.",
+    "id": 367,
+    "endAt": null,
+    "created_at": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "review_import_id": "review-2026-12-09-frais-bancaires"
+  },
+  {
+    "startAt": "2026-12-08T00:00:00.000Z",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Au Kenya, la justice annule un accord de coopération sanitaire avec les États-Unis",
+    "slug": "gouvernement-kenya-sante-decembre-2026",
+    "summary": "La Haute Cour kényane annule le 8 décembre un accord de coopération sanitaire signé avec Washington un an auparavant, selon les comptes rendus publiés le lendemain. Ce texte prévoyait notamment des échanges de données médicales. Son annulation intervient dans un contexte de contestation de la transparence des accords ; ses conséquences opérationnelles restent à préciser.",
+    "angleNote": "Les publications privilégient le contrôle judiciaire, la transparence de la négociation et la protection des données de santé. Elles décrivent une décision de justice plutôt qu’un affrontement entre populations nationales. Le corpus souligne la tension entre coopération sanitaire et garanties démocratiques, sans permettre de chiffrer ses effets sur l’accès aux soins.",
+    "id": 368,
+    "endAt": null,
+    "created_at": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "review_import_id": "review-2026-12-09-gouvernement-kenya-sante"
+  },
+  {
+    "startAt": "2026-12-09T00:00:00.000Z",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "Andrew Tate : de nouvelles accusations sexuelles et une procédure d’extradition au Royaume-Uni",
+    "slug": "tate-inculpation-decembre-2026",
+    "summary": "Le parquet britannique annonce le 9 décembre quatre nouvelles accusations sexuelles contre l’influenceur Andrew Tate, pour des faits qui remonteraient à 2012 et impliqueraient une mineure. D’autres poursuites sont déjà engagées. Les autorités disent travailler à son extradition depuis les États-Unis. Accusations, extradition et condamnation sont des étapes distinctes.",
+    "angleNote": "La presse éditoriale et l’audiovisuel convergent sur la procédure et rappellent l’influence masculiniste de l’intéressé. Le cadrage associe violences sexuelles et responsabilités d’une personnalité numérique. Les articles relaient surtout le parquet ; l’absence de défense détaillée dans ce corpus ne permet pas de présenter les accusations comme une culpabilité déjà jugée.",
+    "id": 369,
+    "endAt": null,
+    "created_at": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "review_import_id": "review-2026-12-09-tate-inculpation"
+  },
+  {
+    "startAt": "2026-12-04T00:00:00.000Z",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "À Lyon, une prestation de serment relance le débat sur les signes distinctifs des avocats",
+    "slug": "avocate-bandeau-decembre-2026",
+    "summary": "Le 4 décembre à Lyon, Hager Mansouri doit retirer un bandeau couvrant une partie de ses cheveux pour prêter serment comme avocate. Elle témoigne ensuite de son sentiment d’abandon. Le bâtonnier regrette l’embarras causé mais maintient l’interprétation du règlement sur les signes distinctifs. Le récit est publié le 9 décembre et repris par un média local.",
+    "angleNote": "Le témoignage de l’avocate met en avant le vécu d’une exclusion, tandis que l’ordre professionnel invoque ses règles. Le débat porte sur leur interprétation et leur application, pas sur une infraction pénale établie. Les deux publications s’appuient sur le même reportage de Mediapart : elles documentent une circulation du récit, sans deux enquêtes indépendantes.",
+    "id": 370,
+    "endAt": null,
+    "created_at": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "review_import_id": "review-2026-12-09-avocate-bandeau"
+  },
+  {
+    "startAt": "2026-12-09T00:00:00.000Z",
+    "category": "environnement",
+    "editorialStatus": "published",
+    "title": "Bien-être animal : Bruxelles propose la sortie des cages et la fin du broyage des poussins",
+    "slug": "elevages-cages-decembre-2026",
+    "summary": "La Commission européenne propose le 9 décembre d’interdire l’élevage en cage des volailles et le broyage des poussins, avec des périodes de transition. Elle souhaite aussi appliquer des exigences aux importations. Ces propositions doivent encore être discutées avec le Parlement et les États : les échéances annoncées ne sont pas des interdictions déjà en vigueur.",
+    "angleNote": "Les défenseurs des animaux saluent une avancée tout en jugeant les délais trop longs. La Commission invoque une adaptation réaliste des élevages et leur compétitivité. La presse détaille aussi les importations et les pratiques déjà interdites dans certains pays. Le clivage porte sur le rythme, l’étendue des protections et le coût de la transition pour les producteurs.",
+    "id": 371,
+    "endAt": null,
+    "created_at": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "review_import_id": "review-2026-12-09-elevages-cages"
+  },
+  {
+    "startAt": "2026-12-09T00:00:00.000Z",
+    "category": "medias",
+    "editorialStatus": "published",
+    "title": "Présidentielle : une étude documente des campagnes de désinformation attribuées à des réseaux russes",
+    "slug": "desinformation-campagne-decembre-2026",
+    "summary": "Une étude de NewsGuard présentée le 9 décembre recense des campagnes de désinformation visant notamment Édouard Philippe, Gabriel Attal et Raphaël Glucksmann. Les médias interrogent leur lien avec les positions de ces candidats sur l’Ukraine. Les décomptes et attributions proviennent de cette étude ; ils ne signifient ni que tous les messages soient repérés ni que les autres candidats soient sans exposition.",
+    "angleNote": "Le fact-checking met en avant les méthodes d’identification et le risque d’amplifier les intox en les racontant. D’autres récits privilégient les bénéficiaires politiques possibles de ces campagnes. Le corpus oppose l’objectif d’informer à celui de ne pas diffuser davantage les faux contenus, sans prouver une coordination avec les candidats que ces opérations épargnent.",
+    "id": 372,
+    "endAt": null,
+    "created_at": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "review_import_id": "review-2026-12-09-desinformation-campagne"
+  },
+  {
+    "startAt": "2026-12-09T00:00:00.000Z",
+    "category": "medias",
+    "editorialStatus": "published",
+    "title": "Rapport RSF : moins de journalistes tués, mais des formes de répression qui évoluent",
+    "slug": "rapport-rsf-decembre-2026",
+    "summary": "Dans son bilan publié le 9 décembre, Reporters sans frontières dénombre 35 journalistes tués en raison de leur métier entre décembre 2025 et décembre 2026, en baisse sur un an. L’ONG avertit que ce recul ne résume pas l’état de la liberté de la presse. Les médias consultés relaient ce bilan et ses alertes sur les autres formes de violence, de pression et de détention.",
+    "angleNote": "Les récits convergent sur la nécessité de lire les chiffres au-delà de leur baisse. L’audiovisuel privilégie les explications de l’ONG ; la presse examine la diversification des menaces et les terrains concernés. Il s’agit d’un bilan commun relayé par plusieurs rédactions, sans controverse collective suffisamment documentée pour opposer artificiellement deux camps.",
+    "id": 373,
+    "endAt": null,
+    "created_at": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "review_import_id": "review-2026-12-09-rapport-rsf"
+  },
+  {
+    "startAt": "2026-12-09T00:00:00.000Z",
+    "category": "environnement",
+    "editorialStatus": "published",
+    "title": "Chauffage au bois : une étude de Respire alerte sur la pollution des logements",
+    "slug": "chauffage-bois-pollution-decembre-2026",
+    "summary": "Une étude de l’association Respire, publiée le 9 décembre, rapporte des concentrations élevées de particules fines à l’intérieur et autour de logements chauffés au bois. Les mesures portent sur plusieurs dizaines d’habitations équipées de dispositifs différents. Ces résultats interrogent les politiques de chauffage et de qualité de l’air, sans décrire de manière identique tous les équipements.",
+    "angleNote": "Les publications relaient une alerte de santé environnementale et nuancent l’image écologique du chauffage au bois. Le cadrage privilégie la pollution mesurée et la protection des habitants, plutôt qu’une opposition entre usagers. Les deux articles reposent sur la même étude associative : ils ne permettent pas de conclure à un consensus représentatif de tous les acteurs de l’énergie.",
+    "id": 374,
+    "endAt": null,
+    "created_at": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "review_import_id": "review-2026-12-09-chauffage-bois-pollution"
+  },
+  {
+    "startAt": "2026-12-09T00:00:00.000Z",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "Affaire Sarkozy : une enquête administrative vise le policier auteur d’un livre",
+    "slug": "vidal-enquete-decembre-2026",
+    "summary": "Le 9 décembre, Laurent Nuñez annonce une enquête administrative visant Frédéric Vidal, policier ayant participé à l’enquête sur le financement libyen de Nicolas Sarkozy. Son livre revient sur ces investigations. Le ministre invoque le respect des secrets professionnels ; l’ouverture de cette enquête ne constitue ni une sanction déjà prononcée ni une condamnation judiciaire.",
+    "angleNote": "Le ministère met en avant neutralité et obligations des fonctionnaires ; le récit du policier et sa couverture journalistique valorisent le travail d’enquête et son intérêt public. Le désaccord porte sur la frontière entre témoignage, transparence et secret professionnel. Les suites annoncées restent conditionnelles : ce corpus ne permet pas de conclure à une faute déjà établie.",
+    "id": 375,
+    "endAt": null,
+    "created_at": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "review_import_id": "review-2026-12-09-vidal-enquete"
+  },
+  {
+    "startAt": "2026-12-09T00:00:00.000Z",
+    "category": "environnement",
+    "editorialStatus": "published",
+    "title": "Emballages plastiques : des associations contestent le respect des objectifs français",
+    "slug": "plastique-usage-unique-decembre-2026",
+    "summary": "Trois associations publient le 9 décembre un bilan critique des emballages plastiques à usage unique en France. Elles constatent une hausse depuis 2018 alors que la loi prévoit leur réduction, puis leur disparition du marché en 2040. Tonnage, nombre d’emballages et périodes observées ne sont pas des indicateurs interchangeables ; les conclusions restent attribuées à ce rapport.",
+    "angleNote": "Les médias généralistes et écologistes convergent sur l’écart entre objectifs publics et résultats rapportés par les associations. Certains soulignent la responsabilité politique, d’autres distinguent poids et nombre des emballages. Le corpus repose sur la même étude : il documente une critique de la mise en œuvre, sans exposer l’ensemble des réponses du gouvernement ou des industriels.",
+    "id": 376,
+    "endAt": null,
+    "created_at": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "review_import_id": "review-2026-12-09-plastique-usage-unique"
+  },
+  {
+    "startAt": "2026-12-08T00:00:00.000Z",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "À New York, Mamdani propose de taxer davantage les plus riches pour financer ses programmes",
+    "slug": "mamdani-taxe-decembre-2026",
+    "summary": "Lors d’un meeting à Brooklyn le 8 décembre, le maire de New York Zohran Mamdani propose d’augmenter l’impôt sur les revenus les plus élevés. Il annonce viser huit milliards de dollars de recettes supplémentaires pour financer des programmes sociaux. Le projet et les recettes espérées ne doivent pas être confondus avec une hausse déjà appliquée ou des fonds déjà disponibles.",
+    "angleNote": "La couverture généraliste expose les services que le maire veut financer ; la revue de presse internationale relaie la critique d’un tabloïd conservateur contre ce projet fiscal. Le clivage porte sur la redistribution, le coût de la vie et la charge imposée aux hauts revenus. Les bénéfices et effets économiques annoncés restent des arguments, pas des résultats constatés.",
+    "id": 377,
+    "endAt": null,
+    "created_at": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "review_import_id": "review-2026-12-09-mamdani-taxe"
+  },
+  {
+    "startAt": "2026-12-08T00:00:00.000Z",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Nancy Pelosi fait ses adieux au Congrès, avant son départ en janvier",
+    "slug": "pelosi-congres-decembre-2026",
+    "summary": "Nancy Pelosi prononce son discours d’adieu au Congrès américain le 8 décembre, avant de quitter la Chambre des représentants en janvier. Première femme à l’avoir présidée, elle revient sur près de quarante ans de carrière et défend l’action en faveur des femmes et des familles qui travaillent. Des responsables étrangers lui rendent hommage dans les messages documentés.",
+    "angleNote": "Les récits journalistiques et les hommages institutionnels convergent sur son parcours de pionnière et son opposition à Donald Trump. Les publications de presse insistent aussi sur les priorités sociales de son discours. Le corpus décrit une reconnaissance politique et un passage de relais ; il ne suffit pas à résumer toutes les critiques de son bilan au sein du Parti démocrate.",
+    "id": 378,
+    "endAt": null,
+    "created_at": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "review_import_id": "review-2026-12-09-pelosi-congres"
+  },
+  {
+    "startAt": "2026-12-09T00:00:00.000Z",
+    "category": "societe",
+    "editorialStatus": "published",
+    "title": "Journée de la laïcité : principes réaffirmés et contradictions débattues",
+    "slug": "constitution-laicite-decembre-2026",
+    "summary": "Le 9 décembre, anniversaire de la loi de 1905, des responsables politiques réaffirment leur attachement à la laïcité et à la liberté de conscience. Un entretien de presse interroge parallèlement les contradictions du modèle français dans le contexte présidentiel. Ces interventions portent sur l’interprétation d’un principe commun, sans annoncer à elles seules une modification de la loi.",
+    "angleNote": "Les voix centristes documentées présentent la laïcité comme une protection de chacun et une garantie d’égalité. L’analyse de presse privilégie les tensions et contradictions de son application. Il s’agit de cadrages différents autour d’une même référence républicaine ; le corpus reste trop limité pour attribuer à tous les courants une position uniforme ou mesurer un clivage global.",
+    "id": 379,
+    "endAt": null,
+    "created_at": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "review_import_id": "review-2026-12-09-constitution-laicite"
+  },
+  {
+    "category": "economie",
+    "editorialStatus": "published",
+    "title": "Pays de la Loire : les subventions aux réseaux de l’économie sociale et solidaire contestées",
+    "slug": "morancais-ess-decembre-2026",
+    "summary": "La présidente des Pays de la Loire, Christelle Morançais, défend l’arrêt des subventions régionales à des réseaux de l’économie sociale et solidaire. La décision suscite notamment une réaction écologiste sur les emplois d’insertion, les radios associatives et le réemploi. Les aides aux structures de réseau et celles versées directement aux entreprises du secteur doivent rester distinguées.",
+    "angleNote": "La presse libérale soutient la réduction des intermédiaires financés par l’argent public et l’arbitrage contre la hausse des impôts. La réaction écologiste documentée insiste sur les fonctions sociales et territoriales de ces structures. Le clivage est explicite sur l’utilité des subventions et les économies, sans que ce corpus établisse à lui seul le bilan de chaque organisme.",
+    "id": 380,
+    "startAt": "2026-12-08T21:47:47.000Z",
+    "endAt": null,
+    "created_at": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "review_import_id": "review-2026-12-09-morancais-ess"
   }
 ]
