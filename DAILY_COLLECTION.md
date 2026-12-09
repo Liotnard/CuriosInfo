@@ -4,10 +4,11 @@ La tâche Windows **CuriosInfo - collecte quotidienne** lance la collecte à **2
 
 ## Ce qui est exécuté
 
+0. Vérification automatique des sources des indépendants et influenceurs : cache privé de sept jours, réexamen des sources RSS en erreur dès le passage suivant. Les nouveaux flux doivent être déclarés par le site officiel et appartenir au même domaine ou à un sous-domaine ; les plateformes partagées ne deviennent jamais le flux personnel d’un auteur. Aucun appel IA ou TinyFish.
 1. Tous les flux RSS qualifiés, avec une nouvelle tentative ciblée des erreurs réseau temporaires (HTTP 408/429/5xx, délai dépassé, échec réseau).
-2. Les sources sociales, même si la passe RSS a échoué. Une nouvelle tentative cible les acteurs et plateformes affectés par une erreur temporaire. Les blocages d’accès et les attributions ambiguës ne sont pas retentés automatiquement.
+2. Les sources sociales (dont Bluesky par son API publique gratuite et YouTube par ses flux), même si la passe RSS a échoué. Une nouvelle tentative cible les acteurs et plateformes affectés par une erreur temporaire. Les blocages d’accès et les attributions ambiguës ne sont pas retentés automatiquement.
 3. La fusion des nouveautés dans `collection/collecting.json`, avec les protections existantes contre les doublons et les éditions concurrentes.
-4. Le nettoyage des archives thématiques clôturées et âgées de plus de trois mois calendaires.
+4. Le nettoyage des archives thématiques clôturées après un mois calendaire sans activité.
 5. Un rapport privé indiquant le résultat, les sources encore en erreur et les limites rencontrées.
 
 La fenêtre reste celle des collecteurs : trois jours par défaut. Une absence du PC pendant plusieurs jours peut donc laisser des manques ; une relance ne recrée pas des entrées déjà sorties d’un flux. Aucune promesse de rattrapage historique ni d’exhaustivité des réseaux sociaux.
@@ -72,9 +73,9 @@ Les rapports détaillés sont dans `collection/daily-last-run.json` et `collecti
 
 Codes de la passe quotidienne : **0** terminée sans avertissement détecté, **2** partielle, **1** échec bloquant. Une couverture partielle n’efface pas les candidats déjà collectés. Le Planificateur affiche le dernier code ; avant le premier passage, son résultat peut être `267011` (tâche jamais exécutée). `collect:status` renvoie 2 s’il n’existe pas encore de rapport, s’il est ancien, interrompu ou partiel. Même un code 0 ne prouve pas une couverture exhaustive.
 
-## Nettoyage après trois mois
+## Nettoyage après un mois sans activité
 
-La date dans `AAAA-MM-JJ-sujet` est la création initiale du dossier de suivi, en heure de Paris. Un dossier devient ancien **après** son troisième anniversaire mensuel, avec ajustement au dernier jour du mois si nécessaire. Exemple : `2026-11-09-trappes` devient éligible le 10 février 2027.
+La date dans `AAAA-MM-JJ-sujet` reste la création initiale du dossier. Le nettoyage retient la plus récente entre cette date et la dernière modification des fichiers qu’il contient, en heure de Paris. Un dossier devient ancien à l’anniversaire mensuel de cette dernière activité, avec ajustement au dernier jour du mois. Exemple : créé le 9 novembre et travaillé le 20 novembre, il ne devient éligible que le 20 décembre. La clôture seule ne contourne pas ce délai ni les protections de travaux en attente.
 
 Pour autoriser le nettoyage d’une archive dont le tri est terminé et dont les preuves ne sont plus nécessaires, l’opérateur crée dans ce dossier un `retention.json` :
 
@@ -110,3 +111,7 @@ npm run collect:social -- --posts-file CHEMIN_VERS_URLS.json --max-pages 20
 Le fichier est un tableau JSON d’URL originales. Chaque lien doit appartenir à un compte documenté et sélectionné ; les attributions ambiguës restent bloquées. Cette commande ne prétend pas avoir visité les profils. Elle partage le même compteur journalier de 800 tentatives et peut utiliser `--max-age-days` pour un suivi historique délimité.
 
 Le 15 novembre, la tâche s’est bien déclenchée à 21 h, puis Windows a enregistré une interruption `0xC000013A`. Sa cause n’a pas été déterminée. Les fichiers ont permis de retrouver 972 candidats RSS et 174 sociaux sauvegardés, malgré l’absence de bilan quotidien final. La vérification ciblée suivante a reconnu un doublon sans appel fournisseur. Les dossiers privés `interruption-recovery/` et `social-runs/` conservent les traces ; cette reprise ne doit pas être confondue avec une seconde exécution automatique complète.
+
+## Retrait automatique des sujets du site
+
+`npm run publish:data` exclut de l’index et des nouvelles fiches publiques les sujets dont la dernière publication liée date d’un mois calendaire ou davantage, en heure de Paris. Sans publication, startAt puis created_at servent de secours. Les corrections éditoriales et dates d’import ne prolongent pas le délai. Les JSON sources et l’historique de déduplication restent conservés ; un nouvel article lié réactive le sujet à la prochaine publication, sans changer sa date de début. Le compteur inactive_topics indique les exclusions. Cette règle s’applique lors de chaque publication, notamment le passage du soir ; le site statique ne change pas seul en l’absence de publication. Les anciennes versions immuables restent cohérentes pour les sessions déjà ouvertes.

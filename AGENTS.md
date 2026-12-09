@@ -16,11 +16,11 @@ Utiliser [COLLECTING.md](COLLECTING.md) et `collection/collecting.json` comme fi
 
 Nommer tout dossier thématique de `collection/` avec `AAAA-MM-JJ-sujet`, selon la date de création initiale du dossier de ce sujet en heure de Paris, et non la date de l’événement. Utiliser des mois et jours à deux chiffres ; conserver la date lors des mises à jour. Regrouper les preuves et tests du même sujet dans ce dossier. Conserver les chemins stables des dossiers techniques de registre, rapports et récupération. Le fichier opérateur reste `collection/collecting.json` ; ne pas pousser le contenu privé de `collection/` sur GitHub.
 
-Les archives thématiques datées peuvent être nettoyées après trois mois calendaires depuis leur date de création, après vérification des travaux et preuves encore nécessaires. Ne pas appliquer cette règle au fichier opérateur, au registre de déduplication, aux données publiques ou aux sauvegardes techniques. Voir COLLECTING.md.
+Les archives thématiques datées peuvent être nettoyées après un mois calendaire sans modification de leurs fichiers, après vérification des travaux et preuves encore nécessaires. Ne pas appliquer cette règle au fichier opérateur, au registre de déduplication, aux données publiques ou aux sauvegardes techniques. Voir COLLECTING.md. À chaque publication, retirer du site les sujets sans publication liée depuis un mois calendaire (heure de Paris), sans effacer les JSON sources ni utiliser updatedAt pour les rajeunir.
 
 ## Collecte quotidienne locale
 
-Voir DAILY_COLLECTION.md. La tâche Windows lance collect:daily à 21 h sans IA, import, Git ou publication. Les rapports privés indiquent les limites et erreurs restantes. Pour nettoyer une archive, exiger plus de trois mois, une clôture explicite dans retention.json et aucun travail en attente ; ne jamais contourner les protections en approuvant des brouillons artificiellement. La planification reste sur ce PC, pas sur le serveur.
+Voir DAILY_COLLECTION.md. La tâche Windows lance collect:daily à 21 h sans IA, import, Git ou publication. Les rapports privés indiquent les limites et erreurs restantes. Pour nettoyer une archive, exiger un mois sans activité, une clôture explicite dans retention.json et aucun travail en attente ; ne jamais contourner les protections en approuvant des brouillons artificiellement. La planification reste sur ce PC, pas sur le serveur.
 
 ## Périmètre de publication et accueil
 

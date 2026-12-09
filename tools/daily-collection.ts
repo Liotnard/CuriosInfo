@@ -61,8 +61,10 @@ export async function dailyCollection(dir:string,run:RunStep=executeStep,cleanup
   const file=path.join(dir,"daily-last-run.json"),tmp=file+".tmp";await fs.writeFile(tmp,JSON.stringify(report,null,2).replaceAll(process.env.TINYFISH_API_KEY||"__NO_KEY__","[REDACTED]")+"\n");await fs.rename(tmp,file);
  };
  try {
+  report.source_refresh=await run("source-refresh","tools/refresh-collection-sources.ts",[]);
   await save();
   Object.assign(report,await runCollectors(run,undefined,async(step)=>{report.steps??=[];report.steps.push(step);await save();}));
+  if(report.source_refresh.code!==0)report.warnings.push("Source refresh failed; configured sources were still collected");
   try{report.cleanup=await cleanup(dir,{apply:true});}catch(error:any){report.warnings.push("Archive cleanup skipped: "+error.message);}
   report.status=report.warnings.length?"partial":"ok";
  }catch(error:any){report.status="failed";report.warnings.push(String(error.message).replaceAll(process.env.TINYFISH_API_KEY||"__NO_KEY__","[REDACTED]"));}

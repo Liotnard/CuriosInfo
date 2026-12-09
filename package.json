@@ -21,6 +21,7 @@
     "collect:prepare": "node --env-file-if-exists=.env --import tsx tools/prepare-collecting.ts",
     "collect:apply": "node --env-file-if-exists=.env --import tsx tools/review-apply.ts --collecting",
     "collect:daily": "node --env-file-if-exists=.env --import tsx tools/daily-collect.ts",
+    "collect:refresh-sources": "node --env-file-if-exists=.env --import tsx tools/refresh-collection-sources.ts",
     "collect:status": "node --env-file-if-exists=.env --import tsx tools/collection-status.ts",
     "collect:cleanup": "node --env-file-if-exists=.env --import tsx tools/cleanup-collection.ts"
   },

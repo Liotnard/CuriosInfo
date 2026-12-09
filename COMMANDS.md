@@ -508,7 +508,8 @@ Voir [DAILY_COLLECTION.md](DAILY_COLLECTION.md) pour l’installation Windows, l
 |---|---|
 | `npm run collect:daily` | Collecte RSS puis sociale, reprises temporaires ciblées, rapport et nettoyage des archives clôturées éligibles ; aucun import ni publication |
 | `npm run collect:status` | Vérifie le dernier passage et signale un rapport absent, vieux de plus de 30 h, partiel ou interrompu |
-| `npm run collect:cleanup` | Simule le nettoyage des dossiers de sujets de plus de trois mois |
+| `npm run collect:refresh-sources` | Vérifie les flux des indépendants/influenceurs ; automatique avant la collecte quotidienne, cache de sept jours |
+| `npm run collect:cleanup` | Simule le nettoyage des dossiers thématiques clôturés sans activité depuis un mois |
 | `npm run collect:cleanup -- --apply` | Supprime seulement les dossiers anciens clôturés et sans blocage détecté |
 
 

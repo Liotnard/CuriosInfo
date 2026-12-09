@@ -12,19 +12,21 @@ async function archive(root:string,name:string,extra:Record<string,unknown>={}) 
  const dir=path.join(root,name);await fs.mkdir(dir);
  await fs.writeFile(path.join(dir,"retention.json"),JSON.stringify({version:1,closed:true}));
  for(const [file,value] of Object.entries(extra))await fs.writeFile(path.join(dir,file),JSON.stringify(value));
+ const oldDate=new Date(name.slice(0,10)+"T12:00:00Z");
+ for(const name of await fs.readdir(dir))await fs.utimes(path.join(dir,name),oldDate,oldDate);
  return dir;
 }
-test("retention uses Paris dates and three calendar months with clamped month ends",()=>{
+test("retention uses Paris dates and one inactive calendar month with clamped month ends",()=>{
  assert.equal(parisDate(new Date("2026-11-14T23:30:00Z")),"2026-11-15");
- assert.equal(expiresOn("2026-01-31"),"2026-04-30");
- assert.equal(expiresOn("2023-11-30"),"2024-02-29");
- assert.equal(expiresOn("2026-11-15"),"2027-02-15");
+ assert.equal(expiresOn("2026-01-31"),"2026-02-28");
+ assert.equal(expiresOn("2024-01-31"),"2024-02-29");
+ assert.equal(expiresOn("2026-11-15"),"2026-12-15");
  assert.throws(()=>expiresOn("2026-02-30"));
 });
 test("cleanup defaults to simulation and deletes only closed expired thematic archives",async()=>{
  const root=await fixture();try {
   const old=await archive(root,"2026-08-14-closed");
-  await archive(root,"2026-08-15-exact-anniversary");
+  await archive(root,"2026-10-16-before-anniversary");
   await archive(root,"2026-11-10-recent");
   await fs.mkdir(path.join(root,"2026-08-01-not-closed"));
   await archive(root,"2026-08-01-pending",{"inbox.json":{entries:[{status:"pending"}]}});
@@ -43,7 +45,7 @@ test("cleanup defaults to simulation and deletes only closed expired thematic ar
   await assert.rejects(fs.access(old));
   await fs.access(path.join(root,"import-backups"));
   assert.equal(await fs.readFile(path.join(root,"inbox.json"),"utf8"),before);
-  assert.equal(applied.folders.find(f=>f.name.endsWith("exact-anniversary"))?.status,"recent");
+  assert.equal(applied.folders.find(f=>f.name.endsWith("before-anniversary"))?.status,"recent");
  }finally{await fs.rm(root,{recursive:true,force:true});}
 });
 test("cleanup refuses shared collection lock and symbolic/junction traversal",async()=>{

@@ -2,6 +2,7 @@ import { promises as fs } from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
 import { ActorSchema, TopicSchema, ArticleSchema } from "../shared/schema";
+import {topicActivity} from "../shared/topic-activity";
 import { normalizeActor } from "./normalize";
 function unique(rows: {id:number;slug?:string}[]) {
   for (const key of ["id", "slug"] as const) {
@@ -9,7 +10,8 @@ function unique(rows: {id:number;slug?:string}[]) {
     if (new Set(values).size !== values.length) throw new Error(`Duplicate ${key}`);
   }
 }
-export async function publishData(source: string, output: string) {
+export async function publishData(source: string, output: string, options:{now?:Date}={}) {
+  const now=options.now??new Date();
   for(const name of [".review-import.lock", ".review-import.json"]){
     try { await fs.access(path.join(source,name)); } catch(error:any) { if(error.code === "ENOENT")continue; throw error; }
     throw new Error("Review import is active or unfinished; finish/recover it before publication");
@@ -25,7 +27,9 @@ export async function publishData(source: string, output: string) {
     if (!actorById.has(a.actorId)) throw new Error(`Article ${a.id}: missing actor ${a.actorId}`);
     if (a.topicId !== null && !topicIds.has(a.topicId)) throw new Error(`Article ${a.id}: missing topic ${a.topicId}`);
   }
-  const visibleTopics=topics.filter(t=>t.editorialStatus==="published").map(t=>({...t,articleCount:articles.filter(a=>a.topicId===t.id).length}));
+  const inactiveTopics=topics.filter(t=>t.editorialStatus==="published"&&topicActivity(t,articles.filter(a=>a.topicId===t.id),now).inactive);
+  const inactiveIds=new Set(inactiveTopics.map(t=>t.id));
+  const visibleTopics=topics.filter(t=>t.editorialStatus==="published"&&!inactiveIds.has(t.id)).map(t=>({...t,articleCount:articles.filter(a=>a.topicId===t.id).length}));
   const visibleIds=new Set(visibleTopics.map(t=>t.id));
   const publishedArticles=articles.filter(a=>a.topicId!==null&&visibleIds.has(a.topicId));
   // Immutable releases keep already-open browser sessions coherent across publications.
@@ -45,6 +49,6 @@ export async function publishData(source: string, output: string) {
     const temporary = path.join(output, `manifest.${version}.tmp`);
     await fs.writeFile(temporary,JSON.stringify({version,publishedAt:new Date().toISOString()}));
     await fs.rename(temporary,path.join(output,"manifest.json"));
-    return {version,actors:actors.length,topics:visibleTopics.length,articles:publishedArticles.length};
+    return {version,actors:actors.length,topics:visibleTopics.length,articles:publishedArticles.length,inactive_topics:inactiveTopics.length};
   } catch(error) { await fs.rm(release,{recursive:true,force:true}); throw error; }
 }

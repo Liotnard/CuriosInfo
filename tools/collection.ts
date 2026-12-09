@@ -1,3 +1,4 @@
+import {collectionActors} from "./collection-sources";
 import {promises as fs} from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
@@ -47,7 +48,7 @@ export async function downloadFeed(url:string){
 }
 export async function collectNews(options:{dataDir:string;collectionDir:string;config:z.infer<typeof ConfigSchema>;dryRun?:boolean;now?:Date;download?:typeof downloadFeed}){
  const config=ConfigSchema.parse(options.config),now=options.now ?? new Date(),download=options.download ?? downloadFeed;
- const actors=JSON.parse(await fs.readFile(path.join(options.dataDir,"actors.json"),"utf8"));
+ const actors=await collectionActors(options.dataDir,options.collectionDir);
  const articles=JSON.parse(await fs.readFile(path.join(options.dataDir,"articles.json"),"utf8"));
  const selected=config.actorIds.map(id=>{const actor=actors.find((a:any)=>a.id===id);if(!actor)throw new Error(`Unknown actor ${id}`);if(actor.source_qualification?.status!=="feed_verified")throw new Error(`Actor ${id} is not a qualified feed with entries`);return actor;});
  await fs.mkdir(options.collectionDir,{recursive:true});

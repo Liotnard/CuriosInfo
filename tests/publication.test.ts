@@ -14,16 +14,16 @@ test("publication validates data, strips private fields and preserves the active
  const write=async(name:string,data:unknown)=>writeFile(path.join(source,name+".json"),JSON.stringify(data));
  try{
  await write("actors",[actor]);await write("topics",[topic]);await write("articles",[article]);
- const first=await publishData(source,output);
+ const first=await publishData(source,output,{now:new Date("2026-01-15T12:00:00Z")});
  const manifest=await readFile(path.join(output,"manifest.json"),"utf8");
  const detail=JSON.parse(await readFile(path.join(output,"releases",first.version,"topics/sujet.json"),"utf8"));
  assert.equal(detail.articles[0].actor.libAutor,-2);assert.equal(detail.articles[0].privateNotes,undefined);assert.equal(detail.actorInTopic[0].privateKey,undefined);assert.deepEqual(detail.actorInTopic[0].additional_urls,["https://example.org/original"]);
- await write("articles",[{...article,actorId:999}]);await assert.rejects(publishData(source,output),/missing actor/);
+ await write("articles",[{...article,actorId:999}]);await assert.rejects(publishData(source,output,{now:new Date("2026-01-15T12:00:00Z")}),/missing actor/);
  assert.equal(await readFile(path.join(output,"manifest.json"),"utf8"),manifest);
- await write("articles",[{...article,url:"javascript:alert(1)"}]);await assert.rejects(publishData(source,output));
- await write("articles",[article]);await write("topics",[{...topic,slug:"../escape"}]);await assert.rejects(publishData(source,output));
- await write("topics",[topic,topic]);await assert.rejects(publishData(source,output),/Duplicate/);
- await write("topics",[{...topic,title:"Nouveau titre"}]);const second=await publishData(source,output);
+ await write("articles",[{...article,url:"javascript:alert(1)"}]);await assert.rejects(publishData(source,output,{now:new Date("2026-01-15T12:00:00Z")}));
+ await write("articles",[article]);await write("topics",[{...topic,slug:"../escape"}]);await assert.rejects(publishData(source,output,{now:new Date("2026-01-15T12:00:00Z")}));
+ await write("topics",[topic,topic]);await assert.rejects(publishData(source,output,{now:new Date("2026-01-15T12:00:00Z")}),/Duplicate/);
+ await write("topics",[{...topic,title:"Nouveau titre"}]);const second=await publishData(source,output,{now:new Date("2026-01-15T12:00:00Z")});
  assert.notEqual(first.version,second.version);
  assert.equal(JSON.parse(await readFile(path.join(output,"releases",first.version,"topics/sujet.json"),"utf8")).title,"Sujet");
  assert.equal(JSON.parse(await readFile(path.join(output,"releases",second.version,"topics/sujet.json"),"utf8")).title,"Nouveau titre");

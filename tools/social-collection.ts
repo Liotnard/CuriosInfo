@@ -1,3 +1,5 @@
+import {collectionActors} from "./collection-sources";
+import {blueskyPages} from "./bluesky";
 import {readCollecting,readTopics,buildCollecting,writeCollecting} from "./collecting";
 import {promises as fs} from "node:fs";
 import path from "node:path";
@@ -25,7 +27,7 @@ class CheckpointError extends Error {}
 export async function collectSocial(options:SocialOptions){
  const now=options.now??new Date(),cutoff=new Date(now.getTime()-(options.maxAgeDays??3)*86400000),terms=options.terms??[];
  const read=async(p:string)=>JSON.parse(await fs.readFile(p,"utf8"));
- const actors=await read(path.join(options.dataDir,"actors.json")),maps=await read(path.join(options.dataDir,"mapactors.json"));
+ const actors=await collectionActors(options.dataDir,options.collectionDir),maps=await read(path.join(options.dataDir,"mapactors.json"));
  if(options.actorIds?.some(id=>!actors.some((a:any)=>a.id===id)))throw new Error("Unknown actor ID");
  let sources=buildSocialSources(actors,maps).filter(s=>(!options.actorIds||options.actorIds.includes(s.actorId))&&(!options.platforms||options.platforms.includes(s.platform)));
  const supplied=(source:SocialSource)=>ownPostLinks(source,{url:source.url,links:options.postUrls??[]});
@@ -108,7 +110,11 @@ export async function collectSocial(options:SocialOptions){
    report.sources.push(r);report.active_source={actorId:source.actorId,platform:source.platform};await saveReport();
    if(source.ambiguous||source.scope_review){r.status="unavailable";r.errors.push("Account belongs to several actor records; ownership must be resolved");report.unavailable++;report.errors++;report.completed_sources++;await checkpoint();continue;}
    try{
-    if(source.platform==="youtube"){
+    if(source.platform==="bluesky"){
+     const feed=await blueskyPages(source,now,options.request,options.maxAgeDays??3);r.discovered_posts=feed.results.length;
+     for(const page of feed.results){retain(candidateFromPage(source,page,now),r);await maybeCheckpoint();}
+     r.limited_posts=feed.limited?1:0;r.status=feed.results.length?"public_posts_read":"feed_read";
+    }else if(source.platform==="youtube"){
      const feed=await youtubeFeed(source,options.request);let response;try{response=await (options.download??downloadFeed)(feed);}catch(e){if(/HTTP (404|500|502|503)/.test(String(e))&&!options.download)response=await downloadFeed(feed);else throw e;}
      const id=new URL(feed).searchParams.get("channel_id"),owner=/<yt:channelId>([^<]+)<\/yt:channelId>/.exec(response.xml)?.[1];
      if(!id||!(owner===id||owner===id.slice(2))||!response.xml.split("<entry>")[0].includes("https://www.youtube.com/channel/"+id))throw new Error("YouTube feed owner mismatch");

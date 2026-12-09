@@ -1,3 +1,4 @@
+import {collectionActors} from "./collection-sources";
 import {promises as fs} from "node:fs";
 import path from "node:path";
 import {parseArgs} from "node:util";
@@ -8,7 +9,7 @@ const {values}=parseArgs({options:{actors:{type:"string"},platforms:{type:"strin
 async function main(){
  const dataDir=path.resolve(process.env.JSON_DB_DIR||"data"),collectionDir=path.resolve(process.env.COLLECTION_DIR||"collection");
  if([dataDir,path.resolve("web"),path.resolve("dist")].some(root=>collectionDir===root||collectionDir.startsWith(root+path.sep)))throw new Error("Collection must remain private and outside sources/public files");
- const actors=JSON.parse(await fs.readFile(path.join(dataDir,"actors.json"),"utf8")),maps=JSON.parse(await fs.readFile(path.join(dataDir,"mapactors.json"),"utf8"));
+ const actors=await collectionActors(dataDir,collectionDir),maps=JSON.parse(await fs.readFile(path.join(dataDir,"mapactors.json"),"utf8"));
  const actorIds=values.actors?.split(",").map(Number);if(actorIds?.some(id=>!Number.isInteger(id)||id<1||!actors.some((a:any)=>a.id===id)))throw new Error("Invalid or unknown actor ID");
  const platforms=values.platforms?.split(",");const available=["x","instagram","facebook","tiktok","threads","youtube","twitch","telegram","bluesky"];
  if(platforms?.some(p=>!available.includes(p)))throw new Error("Unknown social platform");

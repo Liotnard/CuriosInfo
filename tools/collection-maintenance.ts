@@ -8,19 +8,10 @@ export function privateCollectionDir() {
  if(forbidden.some(root=>dir===root||dir.startsWith(root+path.sep)||root.startsWith(dir+path.sep)))throw new Error("Collection must remain separate from source and public directories");
  return dir;
 }
-export function parisDate(now=new Date()) {
- return new Intl.DateTimeFormat("sv-SE",{timeZone:"Europe/Paris",year:"numeric",month:"2-digit",day:"2-digit"}).format(now);
-}
-export function expiresOn(date:string) {
- const [year,month,day]=date.split("-").map(Number);
- const base=new Date(Date.UTC(year,month-1,day));
- if(base.toISOString().slice(0,10)!==date)throw new Error("Invalid folder date");
- const target=new Date(Date.UTC(year,month+2,1));
- const last=new Date(Date.UTC(target.getUTCFullYear(),target.getUTCMonth()+1,0)).getUTCDate();
- target.setUTCDate(Math.min(day,last));return target.toISOString().slice(0,10);
-}
-async function inspect(dir:string):Promise<{digest:string;blocked:string[]}> {
- const hash=createHash("sha256"),blocked:string[]=[];
+import {parisDate,expiresOn} from "../shared/topic-activity";
+export {parisDate,expiresOn} from "../shared/topic-activity";
+async function inspect(dir:string):Promise<{digest:string;blocked:string[];lastActivity:Date}> {
+ const hash=createHash("sha256"),blocked:string[]=[];let lastActivity=new Date(0);
  async function walk(folder:string) {
   for(const entry of (await fs.readdir(folder,{withFileTypes:true})).sort((a,b)=>a.name.localeCompare(b.name))) {
    const file=path.join(folder,entry.name),relative=path.relative(dir,file),stat=await fs.lstat(file);
@@ -29,6 +20,7 @@ async function inspect(dir:string):Promise<{digest:string;blocked:string[]}> {
    if(stat.isDirectory()) {await walk(file);continue;}
    if(!stat.isFile())throw new Error("Unsupported archive entry");
    const bytes=await fs.readFile(file);hash.update(bytes);
+   if(stat.mtime>lastActivity)lastActivity=stat.mtime;
    if(entry.name===".keep"||entry.name.endsWith(".lock"))blocked.push(relative);
    if(entry.name.endsWith(".json")) {
     const data=JSON.parse(bytes.toString("utf8").replace(/^\uFEFF/,""));
@@ -38,7 +30,7 @@ async function inspect(dir:string):Promise<{digest:string;blocked:string[]}> {
    }
   }
  }
- await walk(dir);return {digest:hash.digest("hex"),blocked};
+ await walk(dir);return {digest:hash.digest("hex"),blocked,lastActivity};
 }
 export async function cleanupTopics(collectionDir:string,options:{apply?:boolean;now?:Date}={}) {
  const absolute=path.resolve(collectionDir),rootStat=await fs.lstat(absolute);
@@ -47,16 +39,16 @@ export async function cleanupTopics(collectionDir:string,options:{apply?:boolean
  const lock=await fs.open(lockPath,"wx").catch(()=>{throw new Error("Collection is locked; cleanup skipped");});
  let activeText="";
  try{activeText=await fs.readFile(path.join(root,"collecting.json"),"utf8");JSON.parse(activeText);}catch(error:any){if(error.code!=="ENOENT"){await lock.close();await fs.rm(lockPath,{force:true});throw error;}}
- const report:{dry_run:boolean;date:string;folders:{name:string;status:string;reason?:string;expires_on?:string}[]}={dry_run:!options.apply,date:parisDate(options.now),folders:[]};
+ const report:{dry_run:boolean;date:string;folders:{name:string;status:string;reason?:string;expires_on?:string;last_activity?:string}[]}={dry_run:!options.apply,date:parisDate(options.now),folders:[]};
  try {
   for(const entry of (await fs.readdir(root,{withFileTypes:true})).sort((a,b)=>a.name.localeCompare(b.name))) {
    const match=/^(\d{4}-\d{2}-\d{2})-[a-z0-9]+(?:-[a-z0-9]+)*$/.exec(entry.name);
    if(!match)continue;
-   const item:{name:string;status:string;reason?:string;expires_on?:string}={name:entry.name,status:"protected"};report.folders.push(item);
+   const item:{name:string;status:string;reason?:string;expires_on?:string;last_activity?:string}={name:entry.name,status:"protected"};report.folders.push(item);
    try {
     item.expires_on=expiresOn(match[1]);
-    // "More than three months": retain the anniversary date itself.
-    if(report.date<=item.expires_on){item.status="recent";continue;}
+    // A calendar month of inactivity; file modifications reset the private archive clock.
+    if(report.date<item.expires_on){item.status="recent";continue;}
     if(activeText.includes(entry.name))throw new Error("Archive is referenced by collecting.json");
     const folder=path.resolve(root,entry.name),stat=await fs.lstat(folder);
     if(path.dirname(folder)!==root||stat.isSymbolicLink()||!stat.isDirectory()||await fs.realpath(folder)!==folder)throw new Error("Unsafe archive path");
@@ -65,6 +57,9 @@ export async function cleanupTopics(collectionDir:string,options:{apply?:boolean
     const retention=JSON.parse(await fs.readFile(marker,"utf8"));
     if(retention.version!==1||retention.closed!==true)throw new Error("Archive has not been marked closed by its operator");
     const before=await inspect(folder);
+    item.last_activity=[match[1],parisDate(before.lastActivity)].sort().at(-1)!;
+    item.expires_on=expiresOn(item.last_activity);
+    if(report.date<item.expires_on){item.status="recent";continue;}
     if(before.blocked.length)throw new Error(before.blocked.join("; "));
     item.status="eligible";
     if(options.apply) {

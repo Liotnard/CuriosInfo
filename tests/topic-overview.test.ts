@@ -39,14 +39,14 @@ test("publication computes counters from actual links and excludes archives with
  try{
   for(const [n,v] of [["actors",[actor]],["topics",topics],["articles",rows]] as const)await fs.writeFile(path.join(source,n+".json"),JSON.stringify(v));
   const original=await fs.readFile(path.join(source,"topics.json"),"utf8");
-  const result=await publishData(source,output),release=path.join(output,"releases",result.version);
+  const result=await publishData(source,output,{now:new Date(now)}),release=path.join(output,"releases",result.version);
   const index=JSON.parse(await fs.readFile(path.join(release,"index.json"),"utf8"));
   assert.equal(result.topics,1);assert.equal(result.articles,1);assert.equal(index[0].articleCount,1);assert.equal(index[0].category,"economie");
   assert.equal(JSON.parse(await fs.readFile(path.join(release,"topics/topic-1.json"),"utf8")).articleCount,1);
   await assert.rejects(fs.access(path.join(release,"topics/topic-2.json")));
   assert.equal(await fs.readFile(path.join(source,"topics.json"),"utf8"),original);
   await fs.writeFile(path.join(source,"articles.json"),JSON.stringify([article,{...rows[1],actorId:999}]));
-  await assert.rejects(publishData(source,output),/missing actor/);
+  await assert.rejects(publishData(source,output,{now:new Date(now)}),/missing actor/);
   assert.equal(JSON.parse(await fs.readFile(path.join(output,"manifest.json"),"utf8")).version,result.version);
  }finally{await fs.rm(root,{recursive:true,force:true});}
 });
