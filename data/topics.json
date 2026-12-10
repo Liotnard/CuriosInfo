@@ -119,7 +119,7 @@
     "startAt": "2026-11-08T00:00:00.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-06T21:29:42.183Z",
+    "updatedAt": "2026-12-10T21:17:17.020Z",
     "review_import_id": "review-2026-11-15-cnews-petition",
     "category": "medias",
     "editorialStatus": "published"
@@ -133,7 +133,7 @@
     "startAt": "2026-11-09T00:00:00.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-10T21:17:17.020Z",
     "review_import_id": "review-2026-11-15-riner-presidentielle",
     "category": "politique",
     "editorialStatus": "published"
@@ -217,7 +217,7 @@
     "startAt": "2026-11-08T08:37:24.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-10T21:17:17.020Z",
     "review_import_id": "review-2026-11-15-mobilisation-novembre",
     "category": "social",
     "editorialStatus": "published"
@@ -1254,12 +1254,12 @@
     "editorialStatus": "published",
     "title": "Présidentielle à gauche : accord annoncé entre écologistes et LFI, avant le vote des adhérents",
     "slug": "alliance-gauche-novembre-2026",
-    "summary": "Le projet d’accord entre LFI et les écologistes précise des mesures, la campagne et des candidatures communes, avant le vote des adhérents écologistes prévu en décembre. Dans une autre partie de la gauche, Karim Bouamrane retire sa candidature pour soutenir Raphaël Glucksmann. Ces évolutions renforcent des pôles concurrents, sans réaliser une union de toute la gauche.",
-    "angleNote": "Les partisans de la coalition autour de LFI défendent le rassemblement et un programme partagé ; les soutiens sociaux-démocrates construisent une autre candidature. Les désaccords portent sur la stratégie et les orientations, y compris au sein des écologistes. L’accord des directions ne remplace pas le vote militant ni une majorité électorale déjà acquise.",
+    "summary": "Les adhérents écologistes votent du 10 au 13 décembre sur l’accord de coalition conclu avec LFI pour la présidentielle. Le projet prévoit un soutien à Jean-Luc Mélenchon et des engagements communs, mais suscite des réserves dans le parti. Le vote s’inscrit dans une gauche divisée entre plusieurs candidatures ; l’accord des directions ne remplace pas l’approbation militante.",
+    "angleNote": "Une partie des écologistes défend l’union pour peser électoralement et obtenir des engagements ; d’autres expriment leur malaise sur la stratégie et les divergences politiques. La presse décrit aussi les enjeux financiers et de candidatures. Le clivage traverse le parti lui-même : une préférence de dirigeants ne vaut ni vote acquis ni adhésion unanime de la gauche.",
     "id": 91,
     "endAt": null,
     "created_at": "2026-11-20T01:43:56.246Z",
-    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-10T21:17:17.020Z",
     "review_import_id": "review-2026-11-20-alliance-gauche"
   },
   {
@@ -1833,7 +1833,7 @@
     "id": 132,
     "endAt": null,
     "created_at": "2026-11-25T02:17:44.297Z",
-    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-10T21:17:17.020Z",
     "review_import_id": "review-2026-11-25-abattement-retraites"
   },
   {
@@ -1987,7 +1987,7 @@
     "startAt": "2026-11-22T09:31:44.000Z",
     "endAt": null,
     "created_at": "2026-11-25T02:17:44.297Z",
-    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-10T21:17:17.020Z",
     "review_import_id": "review-2026-11-25-calendrier-presidentielle"
   },
   {
@@ -2203,15 +2203,15 @@
   {
     "category": "international",
     "editorialStatus": "published",
-    "title": "Israël : Eisenkot annonce pouvoir former un gouvernement, avant le vote de confiance",
+    "title": "Israël : la Knesset investit Gadi Eisenkot à la tête d’un gouvernement fragile",
     "slug": "coalition-israel-novembre-2026",
-    "summary": "Le 9 décembre, Gadi Eisenkot signe un accord de coalition avec Judaïsme unifié de la Torah, avant le vote de confiance prévu le lendemain à la Knesset. L’accord lui donne une majorité théorique, sous réserve de défections. Benyamin Netanyahou conteste l’alternance et appelle ses soutiens à se mobiliser. La signature des accords ne vaut pas encore investiture.",
-    "angleNote": "Les médias opposent l’objectif commun de remplacer Netanyahu aux désaccords de ses adversaires sur les soutiens acceptables. Les questions du vote arabe et du service militaire des ultraorthodoxes structurent les négociations. Le clivage traverse le camp du changement ; la presse souligne la fragilité de l’accord plutôt qu’une alternance déjà acquise.",
+    "summary": "Le 10 décembre, la Knesset accorde sa confiance au gouvernement de Gadi Eisenkot par 58 voix contre 50, les autres députés étant absents ou s’abstenant. L’ancien chef d’état-major succède à Benyamin Netanyahou avec une coalition hétérogène. Le vote concrétise l’alternance, sans effacer les désaccords internes ni garantir une majorité stable sur chaque texte.",
+    "angleNote": "Les médias soulignent à la fois la fin du gouvernement Netanyahu et la fragilité de ses successeurs. Les soutiens de la coalition promettent de réduire les fractures internes ; ses adversaires contestent ses alliances. Les reportages régionaux interrogent la portée réelle du changement pour les Palestiniens et le Liban, sans assimiler alternance et rupture déjà acquise.",
     "id": 159,
     "startAt": "2026-11-26T17:02:09.000Z",
     "endAt": null,
     "created_at": "2026-11-27T02:28:50.757Z",
-    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-10T21:17:17.020Z",
     "review_import_id": "review-2026-11-27-coalition-israel"
   },
   {
@@ -2316,14 +2316,14 @@
     "startAt": "2026-11-30T00:00:00.000Z",
     "category": "justice",
     "editorialStatus": "published",
-    "title": "Rima Hassan condamnée pour apologie du terrorisme, sans peine d’inéligibilité",
+    "title": "Rima Hassan fait appel ; sa plainte contre Laurent Nuñez est classée",
     "slug": "rima-hassan-novembre-2026",
-    "summary": "Le tribunal correctionnel de Paris condamne Rima Hassan le 30 novembre à six mois de prison avec sursis pour apologie du terrorisme, sans peine d’inéligibilité. Le dossier concerne une publication citant Kozo Okamoto, auteur d’un attentat meurtrier en Israël en 1972. La décision porte sur ce message ; elle n’équivaut pas à une interdiction générale du soutien à la cause palestinienne.",
-    "angleNote": "Les publications convergent sur la condamnation, mais leur mise en avant varie entre gravité de l’infraction et absence d’inéligibilité. Le débat distingue soutien à une cause et valorisation d’un acte terroriste. Le corpus ne suffit pas à attribuer une position uniforme aux familles politiques ni à confondre la peine prononcée avec les réquisitions.",
+    "summary": "Rima Hassan fait appel de sa condamnation pour apologie du terrorisme. Le 10 décembre, sa plainte contre Laurent Nuñez au sujet de fuites pendant sa garde à vue est classée sans suite ; elle annonce un recours à la Cour européenne des droits de l’homme. Ces deux procédures sont distinctes : le classement de la plainte ne tranche pas l’appel sur la condamnation.",
+    "angleNote": "Les médias distinguent la condamnation liée à une publication de l’eurodéputée et sa contestation des fuites qui l’ont visée. Les soutiens dénoncent une atteinte à sa réputation ; le ministre nie avoir organisé ces fuites. Le désaccord documenté porte sur la responsabilité des divulgations et les recours, sans position uniforme attribuable à toutes les gauches.",
     "id": 167,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-10T21:17:17.020Z",
     "review_import_id": "review-2026-11-30-rima-hassan"
   },
   {
@@ -2435,7 +2435,7 @@
     "id": 175,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-10T21:17:17.020Z",
     "review_import_id": "review-2026-11-30-budget-etat-2027"
   },
   {
@@ -2498,14 +2498,14 @@
     "startAt": "2026-11-30T00:00:00.000Z",
     "category": "justice",
     "editorialStatus": "published",
-    "title": "À Bordeaux, un ancien instituteur de Saint-Genès jugé pour des violences sexuelles sur mineures",
+    "title": "Saint-Genès à Bordeaux : l’ancien instituteur condamné à vingt ans, un appel annoncé",
     "slug": "saint-genes-novembre-2026",
-    "summary": "Le procès d’un ancien instituteur de Saint-Genès-la-Salle s’ouvre le 30 novembre devant la cour criminelle de Gironde. Il est poursuivi pour des viols, agressions sexuelles et autres atteintes visant des élèves entre 2008 et 2023. L’affaire interroge aussi les mécanismes de protection et d’alerte dans l’établissement ; l’ouverture des audiences ne constitue pas le verdict.",
-    "angleNote": "Les publications se concentrent sur la parole des victimes présumées, la durée des faits reprochés et la protection des enfants. La mise en contexte institutionnelle complète le récit judiciaire. Aucun clivage collectif n’est établi dans ce corpus restreint ; il ne permet pas de généraliser la responsabilité à l’ensemble de l’enseignement catholique.",
+    "summary": "Le 10 décembre, la cour criminelle de Gironde condamne Gilles Delignac, ancien instituteur de Saint-Genès à Bordeaux, à vingt ans de réclusion pour des violences sexuelles sur des élèves. La peine est assortie d’une période de sûreté des deux tiers. Sa défense annonce un appel. Le dossier interroge aussi les mécanismes d’alerte et de protection dans l’établissement.",
+    "angleNote": "Les médias convergent sur la gravité des violences et la parole des victimes. Les récits judiciaires mettent en avant la peine maximale et le risque de récidive ; d’autres passages interrogent les alertes et la responsabilité institutionnelle. Aucun clivage partisan collectif n’est établi, et la condamnation ne doit pas être généralisée à tout l’enseignement catholique.",
     "id": 180,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-10T21:17:17.020Z",
     "review_import_id": "review-2026-11-30-saint-genes"
   },
   {
@@ -2631,7 +2631,7 @@
     "id": 189,
     "endAt": null,
     "created_at": "2026-12-03T21:01:04.554Z",
-    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-10T21:17:17.020Z",
     "review_import_id": "review-2026-12-03-lepen-diplomatie"
   },
   {
@@ -3807,7 +3807,7 @@
     "id": 273,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-10T21:17:17.020Z",
     "review_import_id": "review-2026-12-05-malm-expulsion"
   },
   {
@@ -4199,7 +4199,7 @@
     "id": 301,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-10T21:17:17.020Z",
     "review_import_id": "review-2026-12-05-martinez-agression"
   },
   {
@@ -4262,14 +4262,14 @@
     "startAt": "2026-12-05T00:00:00.000Z",
     "category": "politique",
     "editorialStatus": "published",
-    "title": "Marine Le Pen évoque ses options judiciaires et sa dernière campagne présidentielle",
+    "title": "Marine Le Pen : un examen du pourvoi envisagé le 4 mars, sous condition",
     "slug": "lepen-candidature-decembre-2026",
-    "summary": "Dans un entretien à LCI, Marine Le Pen affirme qu’elle ne se représentera plus à la présidentielle en cas de défaite en 2027. Elle évoque aussi la possibilité de retirer son pourvoi en cassation dans l’affaire des assistants parlementaires européens si celui-ci menaçait sa candidature. Ces déclarations conditionnelles ne signifient ni retrait actuel ni éligibilité définitivement acquise.",
-    "angleNote": "La candidate met en avant sa détermination pour 2027 tout en envisageant l’après-défaite. La presse généraliste insiste davantage sur les contraintes judiciaires ou sur la fin possible d’un cycle politique. Le corpus révèle surtout des différences de focale entre stratégie de campagne et calendrier pénal ; il ne suffit pas à décrire une position commune de tous les électeurs du RN.",
+    "summary": "La Cour de cassation annonce le 10 décembre que l’examen du pourvoi de Marine Le Pen dans l’affaire des assistants parlementaires devrait se tenir le 4 mars 2027, si aucune question prioritaire de constitutionnalité n’est transmise. Dans le cas contraire, l’audience pourrait être reportée en juin. Ni le calendrier définitif ni l’issue du recours ne sont encore acquis.",
+    "angleNote": "La presse généraliste et les chaînes d’information rapprochent le calendrier judiciaire de la campagne présidentielle. Le RN défend ses recours constitutionnels, tandis que les analyses juridiques en précisent les effets possibles. Le clivage porte sur les garanties procédurales et leurs conséquences politiques ; une date annoncée ne préjuge pas de la décision.",
     "id": 306,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-07T21:19:11.991Z",
+    "updatedAt": "2026-12-10T21:17:17.020Z",
     "review_import_id": "review-2026-12-06-lepen-candidature"
   },
   {
@@ -4297,7 +4297,7 @@
     "id": 308,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-10T21:17:17.020Z",
     "review_import_id": "review-2026-12-06-bollore-proces"
   },
   {
@@ -4339,7 +4339,7 @@
     "id": 311,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-09T21:26:40.475Z",
+    "updatedAt": "2026-12-10T21:17:17.020Z",
     "review_import_id": "review-2026-12-06-lisnard-campagne"
   },
   {
@@ -4363,11 +4363,11 @@
     "title": "Quarante ans après la mort de Malik Oussekine, Paris prépare un nouvel hommage",
     "slug": "oussekine-memoire-decembre-2026",
     "summary": "Le 6 décembre, Paris rend hommage à Malik Oussekine, tué par des policiers en 1986 en marge de mobilisations étudiantes. La municipalité annonce qu’elle proposera au Conseil de Paris de donner son nom à l’avenue Lamoricière, qui honore une figure de la colonisation de l’Algérie. Cette annonce ne signifie pas que le changement de dénomination est déjà définitivement voté.",
-    "angleNote": "Les proches, associations antiracistes et voix de gauche relient la mémoire du drame aux violences policières et à la responsabilité de l’État. La presse généraliste présente aussi le choix d’un nom remplaçant une figure coloniale. Les cadrages convergent sur l’hommage, avec une place variable donnée au débat actuel ; le corpus ne documente pas d’opposition collective à inventer.",
+    "angleNote": "Les proches, associations antiracistes et voix de gauche relient l’hommage aux violences policières et à la mémoire coloniale. Un commentaire critique conteste l’ampleur de la campagne municipale et son opportunité pendant les mobilisations lycéennes. Le désaccord documenté porte sur l’usage politique de la commémoration, sans opposition générale au devoir de mémoire.",
     "id": 313,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-10T21:17:17.020Z",
     "review_import_id": "review-2026-12-06-oussekine-memoire"
   },
   {
@@ -4941,7 +4941,7 @@
     "id": 354,
     "endAt": null,
     "created_at": "2026-12-08T23:27:36.749Z",
-    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-10T21:17:17.020Z",
     "review_import_id": "review-2026-12-08-influenceuse-kazakhstan"
   },
   {
@@ -4965,11 +4965,11 @@
     "title": "Mort de Ginette Kolinka : hommages à une passeuse de mémoire de la Shoah",
     "slug": "ginette-kolinka-decembre-2026",
     "summary": "Ginette Kolinka, rescapée d’Auschwitz-Birkenau et figure de la transmission de la mémoire de la Shoah, meurt le 9 décembre à 101 ans. Sa famille et le président de la République annoncent sa disparition. Les hommages rappellent ses témoignages dans les établissements scolaires et son engagement pour faire connaître les persécutions nazies aux générations suivantes.",
-    "angleNote": "Les médias et les responsables politiques documentés convergent sur la transmission et la lutte contre l’oubli. Les récits journalistiques retracent son parcours ; les hommages institutionnels et de gauche insistent sur la responsabilité collective face à l’antisémitisme et au racisme. Le corpus exprime surtout une convergence mémorielle, sans affrontement politique constitué.",
+    "angleNote": "Les médias et les responsables politiques documentés, de plusieurs familles, convergent sur la transmission de la mémoire et la lutte contre l’antisémitisme. Les récits retracent le parcours de la rescapée ; les hommages insistent sur la responsabilité des générations suivantes. Ce corpus exprime une convergence mémorielle, sans affrontement partisan constitué.",
     "id": 356,
     "endAt": null,
     "created_at": "2026-12-09T21:16:29.042Z",
-    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-10T21:17:17.020Z",
     "review_import_id": "review-2026-12-09-ginette-kolinka"
   },
   {
@@ -4983,7 +4983,7 @@
     "id": 357,
     "endAt": null,
     "created_at": "2026-12-09T21:16:29.042Z",
-    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-10T21:17:17.020Z",
     "review_import_id": "review-2026-12-09-catastrophes-cout-2026"
   },
   {
@@ -5025,7 +5025,7 @@
     "id": 360,
     "endAt": null,
     "created_at": "2026-12-09T21:16:29.042Z",
-    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-10T21:17:17.020Z",
     "review_import_id": "review-2026-12-09-melenchon-facebook"
   },
   {
@@ -5095,7 +5095,7 @@
     "id": 365,
     "endAt": null,
     "created_at": "2026-12-09T21:16:29.042Z",
-    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-10T21:17:17.020Z",
     "review_import_id": "review-2026-12-09-maprimerenov-2027"
   },
   {
@@ -5109,7 +5109,7 @@
     "id": 366,
     "endAt": null,
     "created_at": "2026-12-09T21:16:29.042Z",
-    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-10T21:17:17.020Z",
     "review_import_id": "review-2026-12-09-lepen-entretien"
   },
   {
@@ -5179,7 +5179,7 @@
     "id": 371,
     "endAt": null,
     "created_at": "2026-12-09T21:16:29.042Z",
-    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-10T21:17:17.020Z",
     "review_import_id": "review-2026-12-09-elevages-cages"
   },
   {
@@ -5235,7 +5235,7 @@
     "id": 375,
     "endAt": null,
     "created_at": "2026-12-09T21:16:29.042Z",
-    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-10T21:17:17.020Z",
     "review_import_id": "review-2026-12-09-vidal-enquete"
   },
   {
@@ -5307,5 +5307,243 @@
     "created_at": "2026-12-09T21:16:29.042Z",
     "updatedAt": "2026-12-09T21:16:29.042Z",
     "review_import_id": "review-2026-12-09-morancais-ess"
+  },
+  {
+    "startAt": "2026-12-10",
+    "category": "social",
+    "editorialStatus": "published",
+    "title": "À Marseille, la garde à vue d’un lycéen mobilisé relance le débat sur la répression",
+    "slug": "eustache-garde-vue-decembre-2026",
+    "summary": "Eustache, élève de 17 ans exclu du lycée Montgrand à Marseille, est placé en garde à vue le 10 décembre après une plainte de son proviseur pour intimidation. Il est ensuite relâché ; des médias rapportent une obligation de stage de citoyenneté. Des soutiens dénoncent le traitement d’une figure du mouvement lycéen. La garde à vue n’équivaut pas à une condamnation.",
+    "angleNote": "La presse indépendante insiste sur la disproportion alléguée de l’intervention et sur le soutien au mouvement lycéen. D’autres récits privilégient les accusations d’intimidation, l’exclusion et le parcours militant. Le clivage documenté concerne l’autorité scolaire et la liberté de mobilisation ; les versions des parties restent à distinguer du résultat judiciaire.",
+    "id": 381,
+    "endAt": null,
+    "created_at": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "review_import_id": "review-2026-12-10-eustache-garde-vue"
+  },
+  {
+    "startAt": "2026-12-10",
+    "category": "societe",
+    "editorialStatus": "published",
+    "title": "À La Courneuve, les colis de Noël sans vin suscitent une polémique",
+    "slug": "colis-noel-courneuve-decembre-2026",
+    "summary": "Le maire de La Courneuve, Aly Diouara, retire l’alcool des colis de Noël distribués aux seniors, au profit de jus de fruit. Il invoque la santé publique et des considérations économiques. Des bénéficiaires et commentateurs contestent ce choix. Le motif religieux prêté à la décision par certaines critiques reste une interprétation, et non un fait établi.",
+    "angleNote": "La municipalité défend la prévention et la gestion du budget ; des bénéficiaires invoquent le libre choix et la tradition. Dans certaines émissions, la discussion devient une controverse identitaire. Le clivage oppose donc politique de santé, autonomie des personnes et soupçon de motivation religieuse, sans que ce dernier soit démontré par les éléments disponibles.",
+    "id": 382,
+    "endAt": null,
+    "created_at": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "review_import_id": "review-2026-12-10-colis-noel-courneuve"
+  },
+  {
+    "startAt": "2026-12-09",
+    "category": "medias",
+    "editorialStatus": "published",
+    "title": "TF1 relance son projet de rachat de M6, sous réserve des autorisations",
+    "slug": "tf1-m6-decembre-2026",
+    "summary": "TF1, Bouygues et RTL Group annoncent le 9 décembre des négociations exclusives pour une reprise de M6, quatre ans après une première tentative abandonnée. Le projet valorise M6 à 1,9 milliard d’euros. Les groupes invoquent la concurrence des plateformes ; les accords annoncés ne constituent ni un rachat achevé ni une autorisation des régulateurs.",
+    "angleNote": "La presse économique met en avant la taille critique recherchée face aux plateformes américaines. Les médias généralistes et spécialisés replacent le projet dans les questions de concurrence, de fréquences et de concentration. Le désaccord porte surtout sur les conditions acceptables du rapprochement ; le corpus ne permet pas de décrire un soutien unanime de la profession.",
+    "id": 383,
+    "endAt": null,
+    "created_at": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "review_import_id": "review-2026-12-10-tf1-m6"
+  },
+  {
+    "startAt": "2026-12-06",
+    "category": "societe",
+    "editorialStatus": "published",
+    "title": "À Paris, une installation de Lubaina Himid vandalisée dans une chapelle",
+    "slug": "hanging-art-himid-decembre-2026",
+    "summary": "Le 6 décembre, des membres d’un collectif catholique intégriste décrochent et déplacent une partie d’une installation de Lubaina Himid et Magda Stawarska dans la chapelle Saint-Louis de la Pitié-Salpêtrière. L’œuvre est présentée au Festival d’automne. Les publications rapportent une contestation au nom du blasphème, qui ne constitue pas en droit français une interdiction de l’œuvre.",
+    "angleNote": "La presse consultée présente l’intervention comme une attaque contre la liberté de création. Elle rapporte la justification religieuse des militants sans l’adopter. L’opposition documentée porte sur l’usage d’un lieu cultuel et la liberté artistique ; ce corpus restreint ne permet pas d’attribuer la position du collectif à l’ensemble des catholiques.",
+    "id": 384,
+    "endAt": null,
+    "created_at": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "review_import_id": "review-2026-12-10-hanging-art-himid"
+  },
+  {
+    "startAt": "2026-12-10",
+    "category": "politique",
+    "editorialStatus": "published",
+    "title": "Macron appelle les armées à accélérer leur transformation par l’IA",
+    "slug": "armee-intelligence-artificielle-decembre-2026",
+    "summary": "Le 10 décembre, à l’École de guerre, Emmanuel Macron présente l’intelligence artificielle et la robotisation comme une transformation majeure des conflits. Il appelle à accélérer les investissements et la coopération européenne, notamment autour des capacités souveraines. Il promet un contrôle humain approprié ; le discours ne vaut pas adoption d’un nouveau budget.",
+    "angleNote": "Les médias généralistes et les chaînes d’information rapprochent l’urgence technologique de la souveraineté européenne. Certains privilégient les drones et les armes autonomes, d’autres les capacités industrielles et le contrôle humain. Le corpus reprend surtout le cadrage présidentiel : il ne documente pas encore un débat contradictoire assez large sur ces choix.",
+    "id": 385,
+    "endAt": null,
+    "created_at": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "review_import_id": "review-2026-12-10-armee-intelligence-artificielle"
+  },
+  {
+    "startAt": "2026-12-10",
+    "category": "social",
+    "editorialStatus": "published",
+    "title": "Sans domicile : l’Insee recense 343 000 personnes dans l’Hexagone en 2025",
+    "slug": "sans-domicile-insee-decembre-2026",
+    "summary": "L’Insee et la Drees publient le 10 décembre une enquête sur les personnes sans domicile dans l’Hexagone au printemps 2025. Elles en dénombrent 343 000, dont près d’un tiers de mineurs. Ce total comprend les personnes hébergées en centre ou à l’hôtel : il ne désigne pas uniquement celles qui dorment dans la rue ou dans un lieu impropre à l’habitation.",
+    "angleNote": "Les médias consultés convergent sur l’ampleur de la précarité résidentielle. La presse indépendante insiste sur les enfants à la rue ; les médias généralistes détaillent aussi les femmes, les travailleurs et les personnes hébergées. Les différences portent sur les profils mis en avant, sans opposition collective documentée sur les politiques à mener.",
+    "id": 386,
+    "endAt": null,
+    "created_at": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "review_import_id": "review-2026-12-10-sans-domicile-insee"
+  },
+  {
+    "startAt": "2026-12-10",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Poutine réaffirme ses objectifs en Ukraine lors de sa conférence annuelle",
+    "slug": "poutine-conference-decembre-2026",
+    "summary": "Lors de sa conférence annuelle du 10 décembre, Vladimir Poutine défend les objectifs militaires russes en Ukraine et évoque Kaliningrad ainsi que les relations avec la France après la présidentielle de 2027. Emmanuel Macron réaffirme sa disponibilité pour des négociations et accuse Moscou de s’y dérober. Les annonces militaires doivent rester attribuées à leurs auteurs.",
+    "angleNote": "Les médias internationaux et généralistes mêlent compte rendu des déclarations et analyse de la mise en scène présidentielle. Certains insistent sur les menaces et les revendications militaires, d’autres sur l’absence de calendrier de paix. L’écart entre discours de coopération et poursuite de la guerre domine ; ces annonces ne démontrent pas un changement effectif de stratégie.",
+    "id": 387,
+    "endAt": null,
+    "created_at": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "review_import_id": "review-2026-12-10-poutine-conference"
+  },
+  {
+    "startAt": "2026-12-09",
+    "category": "social",
+    "editorialStatus": "published",
+    "title": "PrEP injectable : la HAS recommande une prise en charge du lénacapavir",
+    "slug": "prep-remboursement-decembre-2026",
+    "summary": "La Haute Autorité de santé se prononce en faveur du remboursement du lénacapavir, traitement préventif contre le VIH administré par injection semestrielle. Son avis est relayé le 10 décembre. La décision gouvernementale et les conditions tarifaires restent distinctes de cette recommandation : la prise en charge ne doit pas être présentée comme déjà effective.",
+    "angleNote": "Les médias généralistes présentent l’espacement des injections comme un progrès pour l’accès à la prévention. Les comptes rendus distinguent l’avis sanitaire des décisions de remboursement et de prix. Le corpus fait surtout apparaître une convergence sur cet enjeu de santé publique ; il ne documente pas d’opposition collective à inventer.",
+    "id": 388,
+    "endAt": null,
+    "created_at": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "review_import_id": "review-2026-12-10-prep-remboursement"
+  },
+  {
+    "startAt": "2026-12-10",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "La CNDA reconnaît réfugié un Palestinien de Cisjordanie",
+    "slug": "asile-cisjordanie-decembre-2026",
+    "summary": "Une décision de la Cour nationale du droit d’asile rendue publique le 10 décembre reconnaît le statut de réfugié à un Palestinien de Cisjordanie. La cour examine les persécutions subies par sa famille et l’absence de protection effective. Elle maintient un examen individuel : cette décision n’accorde pas automatiquement le statut à tous les Palestiniens de ce territoire.",
+    "angleNote": "La presse indépendante présente la décision comme une ouverture importante du droit à la protection. Les comptes rendus généralistes soulignent les motifs retenus et la portée individuelle de l’examen. Les publications convergent sur l’évolution juridique ; elles ne suffisent pas à reconstituer un affrontement entre partisans et adversaires de l’accueil.",
+    "id": 389,
+    "endAt": null,
+    "created_at": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "review_import_id": "review-2026-12-10-asile-cisjordanie"
+  },
+  {
+    "startAt": "2026-12-10",
+    "category": "economie",
+    "editorialStatus": "published",
+    "title": "Euro numérique : un compromis européen ouvre la voie au projet",
+    "slug": "euro-numerique-decembre-2026",
+    "summary": "Les États membres et le Parlement européen annoncent le 10 décembre un compromis sur le cadre juridique de l’euro numérique. Ce moyen de paiement porté par la BCE vise à compléter les espèces et à réduire la dépendance aux réseaux privés américains. Des votes formels restent nécessaires ; l’accord ne signifie pas que cette monnaie soit déjà disponible.",
+    "angleNote": "La presse économique et généraliste insiste sur la souveraineté des paiements face aux opérateurs américains. Une voix souverainiste documentée alerte, à l’inverse, sur les risques de surveillance des achats et de contrôle de l’argent. Le clivage oppose autonomie stratégique et garanties des libertés, sans permettre d’attribuer cette critique à tous les opposants à l’UE.",
+    "id": 390,
+    "endAt": null,
+    "created_at": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "review_import_id": "review-2026-12-10-euro-numerique"
+  },
+  {
+    "startAt": "2026-12-10",
+    "category": "societe",
+    "editorialStatus": "published",
+    "title": "Australie : un bilan nuancé des restrictions des réseaux sociaux aux mineurs",
+    "slug": "australie-reseaux-sociaux-decembre-2026",
+    "summary": "Un an après l’entrée en vigueur des restrictions australiennes pour les moins de 16 ans, une étude d’eSafety publiée en décembre décrit des usages encore répandus. Elle observe les expériences des enfants et des familles pendant les premiers mois du dispositif. Des comptes ont été fermés, sans que cela prouve un abandon des plateformes par leurs utilisateurs.",
+    "angleNote": "Les médias généralistes mettent en avant les contournements et la persistance des usages ; la presse spécialisée distingue davantage la période observée de la date de publication du bilan. La tension porte sur l’efficacité réelle de la régulation et ses indicateurs. Le corpus ne permet ni de conclure à une absence totale d’effet, ni de parler au nom de tous les parents.",
+    "id": 391,
+    "endAt": null,
+    "created_at": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "review_import_id": "review-2026-12-10-australie-reseaux-sociaux"
+  },
+  {
+    "startAt": "2026-12-10",
+    "category": "politique",
+    "editorialStatus": "published",
+    "title": "Le Parlement adopte une loi sur le cinéma et les cartes illimitées",
+    "slug": "cartes-cinema-decembre-2026",
+    "summary": "Le Parlement adopte définitivement le 10 décembre une proposition de loi de soutien au cinéma. Elle vise notamment la diffusion de films d’art et d’essai en zone rurale et réforme l’encadrement des cartes d’accès illimité. Le texte intervient dans le partage des recettes entre exploitants, distributeurs et créateurs ; son adoption ne décrit pas à elle seule tous ses effets futurs.",
+    "angleNote": "La communication gouvernementale insiste sur le soutien à la filière et l’accès aux films. La presse généraliste relaie aussi les réserves professionnelles sur les cartes illimitées et l’exposition des œuvres. Le clivage concerne la répartition des recettes et la diversité culturelle, plutôt qu’une opposition simple entre défenseurs et adversaires du cinéma.",
+    "id": 392,
+    "endAt": null,
+    "created_at": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "review_import_id": "review-2026-12-10-cartes-cinema"
+  },
+  {
+    "startAt": "2026-12-06",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Washington confirme une visite du directeur du FBI à Moscou",
+    "slug": "fbi-moscou-decembre-2026",
+    "summary": "Washington confirme que le directeur du FBI, Kash Patel, s’est rendu en Russie pour des échanges avec ses homologues. Le déplacement, situé par les médias entre les 6 et 8 décembre, suscite des interrogations sur ses objectifs et son calendrier. Les autorités donnent peu de précisions ; les hypothèses diplomatiques ne doivent pas être présentées comme des accords conclus.",
+    "angleNote": "Les médias généralistes et internationaux insistent sur le caractère inhabituel et discret du déplacement. Les explications officielles évoquent la coopération entre services ; les analyses questionnent ses implications dans la guerre en Ukraine. Il s’agit surtout d’un écart entre communication institutionnelle et demande de transparence, sans motif secret établi.",
+    "id": 393,
+    "endAt": null,
+    "created_at": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "review_import_id": "review-2026-12-10-fbi-moscou"
+  },
+  {
+    "startAt": "2026-12-07",
+    "category": "politique",
+    "editorialStatus": "published",
+    "title": "La Poste : le gouvernement veut développer les boîtes aux lettres regroupées",
+    "slug": "boites-lettres-decembre-2026",
+    "summary": "Devant le Sénat, le gouvernement défend un développement des boîtes aux lettres regroupées pour réduire les coûts de distribution du courrier, dont le volume a fortement baissé. Le dispositif existe déjà dans certains quartiers. Le montant d’économies avancé est de 33 millions d’euros ; cette orientation ne signifie pas une suppression générale déjà décidée des boîtes individuelles.",
+    "angleNote": "Les comptes rendus économiques insistent sur l’efficacité et le coût du service postal. Les chaînes d’information mettent davantage en scène le changement concret pour les habitants et les tournées des facteurs. La tension entre économies et proximité est identifiable, mais le corpus reste trop limité pour décrire une opposition constituée des usagers ou des syndicats.",
+    "id": 394,
+    "endAt": null,
+    "created_at": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "review_import_id": "review-2026-12-10-boites-lettres"
+  },
+  {
+    "startAt": "2026-12-10",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "Jean-Vincent Placé condamné pour agressions sexuelles, sa défense annonce un appel",
+    "slug": "place-condamnation-decembre-2026",
+    "summary": "Le tribunal de Paris condamne le 10 décembre l’ancien secrétaire d’État Jean-Vincent Placé à deux ans de prison, dont huit mois sous bracelet électronique, pour des agressions sexuelles sur deux femmes, dont une ancienne collaboratrice. Sa défense annonce faire appel. Le jugement souligne la position de pouvoir de l’ancien élu ; il n’est pas définitif.",
+    "angleNote": "Les médias généralistes et les chaînes d’information convergent sur les témoignages et le rapport de pouvoir professionnel. Ils rapportent aussi la contestation de la défense et l’appel annoncé. Le corpus documente une opposition judiciaire entre les parties, sans montrer un clivage collectif entre camps politiques sur la décision.",
+    "id": 395,
+    "endAt": null,
+    "created_at": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "review_import_id": "review-2026-12-10-place-condamnation"
+  },
+  {
+    "startAt": "2026-12-10",
+    "category": "environnement",
+    "editorialStatus": "published",
+    "title": "Loups : une population estimée en hausse de 25 %, un débat sur les prélèvements",
+    "slug": "loups-france-decembre-2026",
+    "summary": "L’OFB publie le 10 décembre une estimation de 1 360 loups en moyenne en France à l’hiver 2025-2026, soit une hausse de 25 % sur un an. Les autorités indiquent que les attaques sur les troupeaux sont restées stables. Cette évolution pourrait relever le plafond des tirs en 2027 ; elle ne permet pas à elle seule de conclure à une tendance durable.",
+    "angleNote": "Les médias généralistes mettent en regard la progression estimée et la protection des troupeaux. La presse écologique souligne la surprise et les incertitudes du comptage. Le débat se situe entre conservation et gestion de la prédation, mais les publications ne suffisent pas à attribuer un avis unanime aux éleveurs ou aux défenseurs de la biodiversité.",
+    "id": 396,
+    "endAt": null,
+    "created_at": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "review_import_id": "review-2026-12-10-loups-france"
+  },
+  {
+    "startAt": "2026-12-10",
+    "category": "politique",
+    "editorialStatus": "published",
+    "title": "Données fiscales : la Cnil met Bercy en demeure de renforcer sa sécurité",
+    "slug": "cnil-fisc-decembre-2026",
+    "summary": "La Cnil annonce le 10 décembre une mise en demeure du ministère chargé des comptes publics après deux violations de données pendant l’été 2026. Elle relève des insuffisances de sécurité et de conservation des données à la DGFIP, qui dispose de six mois pour les corriger. Cette procédure ne constitue pas encore une sanction financière.",
+    "angleNote": "La presse spécialisée détaille les manquements techniques et les durées de conservation, tandis que les médias généralistes privilégient l’exposition des données fiscales et le délai imposé. Les cadrages convergent sur la responsabilité de l’administration. Le corpus ne contient pas assez de réponses politiques pour établir une opposition entre familles partisanes.",
+    "id": 397,
+    "endAt": null,
+    "created_at": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "review_import_id": "review-2026-12-10-cnil-fisc"
   }
 ]
