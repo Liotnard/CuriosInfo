@@ -119,7 +119,7 @@
     "startAt": "2026-11-08T00:00:00.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
     "review_import_id": "review-2026-11-15-cnews-petition",
     "category": "medias",
     "editorialStatus": "published"
@@ -189,7 +189,7 @@
     "startAt": "2026-11-08T08:49:59.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
     "review_import_id": "review-2026-11-15-smic-fonction-publique",
     "category": "social",
     "editorialStatus": "published"
@@ -217,7 +217,7 @@
     "startAt": "2026-11-08T08:37:24.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
     "review_import_id": "review-2026-11-15-mobilisation-novembre",
     "category": "social",
     "editorialStatus": "published"
@@ -1259,7 +1259,7 @@
     "id": 91,
     "endAt": null,
     "created_at": "2026-11-20T01:43:56.246Z",
-    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
     "review_import_id": "review-2026-11-20-alliance-gauche"
   },
   {
@@ -1282,12 +1282,12 @@
     "title": "Présidentielle 2027 : l’Arcom étend les règles de pluralisme aux créateurs de contenus",
     "slug": "arcom-createurs-novembre-2026",
     "summary": "L’Arcom annonce le 19 novembre que les principaux créateurs de contenus traitant de la présidentielle de 2027 devront respecter des règles de pluralisme, comme les radios et télévisions. Une phase d’équité puis d’égalité des temps est prévue pendant la campagne. Le régulateur justifie cette extension par le poids des nouvelles audiences numériques.",
-    "angleNote": "L’Arcom invoque le poids des audiences et l’équité politique ; Jean Massiet critique l’application du pluralisme sur Internet. Next.ink rapporte les objections de créateurs et les discussions avec le secteur, tandis que Le Monde et Franceinfo expliquent le cadre. Clivage désormais documenté sur la faisabilité et la liberté éditoriale, sans assimiler tous les internautes aux créateurs concernés.",
+    "angleNote": "Le régulateur invoque le poids des audiences numériques pour étendre le pluralisme. Des créateurs et une partie de la presse indépendante dénoncent une contrainte disproportionnée ou un traitement plus indulgent des chaînes traditionnelles. Le clivage porte sur l’égalité des règles et la liberté éditoriale, sans permettre de présenter tous les créateurs comme un front unique.",
     "id": 93,
     "startAt": "2026-11-19T16:51:06.000Z",
     "endAt": null,
     "created_at": "2026-11-20T01:43:56.246Z",
-    "updatedAt": "2026-11-25T02:17:44.297Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
     "review_import_id": "review-2026-11-20-arcom-createurs"
   },
   {
@@ -1730,12 +1730,12 @@
     "editorialStatus": "published",
     "title": "Budget européen : coupes proposées, taxe numérique et désaccords entre États",
     "slug": "budget-union-europeenne-novembre-2026",
-    "summary": "Au sommet européen du 26 novembre, Emmanuel Macron critique les coupes proposées dans le budget 2028-2034, qu’il juge contraires aux besoins d’investissement. Il défend notamment les moyens de la politique agricole commune. Les États discutent aussi de nouvelles recettes, dont une taxe numérique. Les montants et les arbitrages du futur budget ne sont pas définitivement adoptés.",
-    "angleNote": "Le désaccord oppose recherche d’économies et financement de priorités communes, de l’agriculture à l’investissement stratégique. Les publications françaises soulignent les objections de Paris, tandis que la presse spécialisée suit les recettes possibles. Ces positions restent des négociations entre intérêts et projets ; elles ne forment pas un partage simple entre pays dépensiers et vertueux.",
+    "summary": "Les discussions sur le budget européen 2028-2034 opposent priorités sociales, agricoles, numériques et de défense. Les publications du 11 décembre rapportent un report du rendez-vous de négociation à janvier. Le Parlement demande de préserver un Fonds social européen renforcé ; les montants proposés et l’organisation future des enveloppes restent en négociation.",
+    "angleNote": "Les pays favorables à contenir le budget s’opposent aux défenseurs d’une hausse et de la cohésion. Les récits généralistes mettent en avant le rapport de force entre États ; les publications agricoles soulignent les risques pour les aides. Le clivage concerne montants et répartition des priorités, sans compromis définitif ni suppression déjà actée des politiques sociales.",
     "id": 125,
     "endAt": null,
     "created_at": "2026-11-25T02:17:44.297Z",
-    "updatedAt": "2026-11-27T02:28:50.757Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
     "review_import_id": "review-2026-11-25-budget-union-europeenne"
   },
   {
@@ -1828,12 +1828,12 @@
     "editorialStatus": "published",
     "title": "Pensions : indexation annoncée et plafonnement de l’abattement fiscal dans le débat budgétaire",
     "slug": "abattement-retraites-novembre-2026",
-    "summary": "Le gouvernement maintient le projet de plafonner à 1 000 euros l’abattement fiscal sur les pensions, tout en promettant qu’aucun retraité ne deviendra imposable du seul fait de cette mesure. Le RN demande son rétablissement intégral et continue de peser sur le débat budgétaire le 9 décembre. Amendements annoncés, arbitrages et règles déjà applicables doivent rester distingués.",
-    "angleNote": "Le RN et des voix de gauche défendent les retraités, mais divergent sur les financements et les stratégies de censure. Des centristes et une partie des commentateurs critiquent le déséquilibre entre dépenses pour les pensions et soutien à la jeunesse. Le clivage porte sur la redistribution entre revenus et générations, sans effet fiscal identique pour tous les foyers.",
+    "summary": "L’exécutif confirme l’indexation intégrale des retraites et un compromis sur leur abattement fiscal, avec la promesse qu’aucun foyer ne devienne imposable du seul fait de la réforme. Le RN revendique ses concessions ; des responsables centristes critiquent la priorité accordée aux pensions. Ces arbitrages budgétaires ne signifient pas que toutes les nouvelles règles soient déjà en vigueur.",
+    "angleNote": "Le RN défend les pensionnés et présente le compromis comme une victoire. Des voix centristes mettent en avant l’équité entre générations et le financement de l’emploi ou des jeunes. La presse détaille les effets fiscaux plutôt qu’un gain uniforme pour tous les retraités. Le clivage porte sur la répartition des efforts, avec des positions différentes au sein des droites.",
     "id": 132,
     "endAt": null,
     "created_at": "2026-11-25T02:17:44.297Z",
-    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
     "review_import_id": "review-2026-11-25-abattement-retraites"
   },
   {
@@ -2211,7 +2211,7 @@
     "startAt": "2026-11-26T17:02:09.000Z",
     "endAt": null,
     "created_at": "2026-11-27T02:28:50.757Z",
-    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
     "review_import_id": "review-2026-11-27-coalition-israel"
   },
   {
@@ -2344,14 +2344,14 @@
     "startAt": "2026-11-28T00:00:00.000Z",
     "category": "politique",
     "editorialStatus": "published",
-    "title": "Banquets du Canon français : de Biarritz à Vannes, tensions et liberté de réunion",
+    "title": "Banquets du Canon français : sécurité, liberté de réunion et demandes d’interdiction",
     "slug": "canon-biarritz-novembre-2026",
-    "summary": "Après les violences de Biarritz, un banquet du Canon français se tient à Vannes le 5 décembre sous forte protection policière. Le repas n’est pas perturbé ; une manifestation d’opposants, des interpellations et des signalements de blessés alimentent les réactions. Les responsabilités et les circonstances des incidents restent à distinguer du déroulement du banquet.",
-    "angleNote": "La droite et l’extrême droite défendent la liberté de réunion et dénoncent les entraves aux banquets. À gauche et dans des collectifs antifascistes, les critiques portent sur la dimension identitaire et les réseaux organisateurs. Une autre divergence traverse les opposants entre interdiction et contre-rassemblement ; le débat sur la réponse policière ajoute un second axe de tension.",
+    "summary": "Après le banquet de Vannes et les tensions avec ses opposants, une nouvelle date du Canon français est annoncée à Grenoble en avril 2027. La maire demande à la préfecture d’envisager une interdiction, en invoquant l’ordre public et le contexte électoral. Cette demande ne vaut pas arrêté d’interdiction ; les responsabilités dans les incidents précédents restent distinctes.",
+    "angleNote": "Les élus opposés au banquet invoquent les risques de troubles et son inscription dans une séquence électorale. Les organisateurs et des habitants interrogés défendent la convivialité et la liberté de réunion. Le clivage porte sur la portée politique de ces rassemblements et la proportionnalité d’une interdiction, sans unanimité locale démontrée.",
     "id": 169,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-12-06T21:29:42.183Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
     "review_import_id": "review-2026-11-30-canon-biarritz"
   },
   {
@@ -2428,14 +2428,14 @@
     "startAt": "2026-11-29T00:00:00.000Z",
     "category": "politique",
     "editorialStatus": "published",
-    "title": "Budgets 2027 : vote au Sénat, nouvelles concessions et stratégie de censure",
+    "title": "Budgets 2027 : premières censures rejetées, nouveaux 49.3 et arbitrages",
     "slug": "budget-etat-2027-novembre-2026",
-    "summary": "Le 9 décembre, le Sénat adopte un budget de l’État remanié, dont le retour à l’Assemblée pourrait entraîner un nouveau 49.3. Les premières motions de censure sur le budget de la Sécurité sociale doivent être examinées le 11 décembre. Le RN annonce qu’il ne les votera pas. Ces annonces et votes intermédiaires ne signifient pas que les deux budgets soient définitivement adoptés.",
-    "angleNote": "L’exécutif défend ses concessions et invoque le risque d’incertitude. Les gauches veulent censurer un budget jugé trop austère ; le RN refuse les premières motions tout en maintenant ses exigences sur les retraites. Le clivage porte sur la répartition des efforts et sur les stratégies parlementaires, avec des positions qui peuvent varier selon le texte ou l’étape de procédure.",
+    "summary": "Le 11 décembre, le gouvernement survit aux premières motions de censure sur le budget de la Sécurité sociale puis recourt de nouveau au 49.3 dans la séquence budgétaire. Le RN revendique des concessions et écarte de nouvelles censures à ce stade ; les gauches déposent d’autres motions. Les deux budgets suivent des procédures distinctes et ne sont pas tous deux définitivement adoptés.",
+    "angleNote": "L’exécutif invoque stabilité et prévention d’une crise financière. Le RN met en avant ses concessions, notamment pour les retraités, tandis que les gauches dénoncent les économies et contestent les choix sociaux. Des désaccords traversent aussi les oppositions sur la censure : les stratégies parlementaires ne se confondent pas avec l’approbation de toutes les mesures.",
     "id": 175,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
     "review_import_id": "review-2026-11-30-budget-etat-2027"
   },
   {
@@ -2505,7 +2505,7 @@
     "id": 180,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
     "review_import_id": "review-2026-11-30-saint-genes"
   },
   {
@@ -2855,7 +2855,7 @@
     "id": 205,
     "endAt": null,
     "created_at": "2026-12-03T21:01:04.554Z",
-    "updatedAt": "2026-12-07T21:19:11.991Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
     "review_import_id": "review-2026-12-03-pma-dpia"
   },
   {
@@ -3373,7 +3373,7 @@
     "startAt": "2026-12-01T05:39:31.000Z",
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-07T21:19:11.991Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
     "review_import_id": "review-2026-12-04-intervention-haiti"
   },
   {
@@ -3695,7 +3695,7 @@
     "startAt": "2026-12-03T07:53:11.000Z",
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
     "review_import_id": "review-2026-12-04-datacenters"
   },
   {
@@ -4101,7 +4101,7 @@
     "startAt": "2026-12-04T06:00:00.000Z",
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-06T21:29:42.183Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
     "review_import_id": "review-2026-12-05-jouets-ia"
   },
   {
@@ -4180,12 +4180,12 @@
     "editorialStatus": "published",
     "title": "Du meeting du Havre au boycott de LFI par BFMTV : conflit sur le pluralisme et l’indépendance",
     "slug": "melenchon-havre-decembre-2026",
-    "summary": "Après l’exclusion temporaire de LFI de BFMTV annoncée le 7 décembre, la Société des journalistes et des syndicats de la chaîne critiquent la décision. Ils condamnent aussi les attaques visant leur rédaction. La direction défend son indépendance ; les Insoumis dénoncent une censure. Aucun jugement ne tranche dans les sources consultées la légalité de cette consigne.",
-    "angleNote": "Le désaccord traverse la chaîne : des journalistes contestent l’exclusion d’un parti tout en rejetant les pressions politiques, alors que la direction invoque les attaques subies. LFI réclame le pluralisme et critique l’actionnaire. Le clivage oppose plusieurs conceptions de la protection du travail journalistique ; il ne se résume pas à un front unique des journalistes contre les Insoumis.",
+    "summary": "Le conflit entre BFMTV et LFI se prolonge après la coupure du meeting du Havre et la consigne d’exclusion temporaire de la chaîne. Le 11 décembre, Manuel Bompard annonce que les Insoumis ne répondront plus à ses sollicitations dans l’attente d’un échange avec la direction. Les récits distinguent indépendance de la rédaction, accès aux antennes et critiques politiques.",
+    "angleNote": "La direction de la chaîne invoque son indépendance face aux attaques ; les Insoumis dénoncent une décision de censure et organisent leur propre refus de participation. Des journalistes contestent les pressions sur la rédaction comme l’exclusion d’un parti. Le clivage oppose plusieurs conceptions du pluralisme, sans assimiler direction, salariés et public à un seul bloc.",
     "id": 300,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
     "review_import_id": "review-2026-12-05-melenchon-havre"
   },
   {
@@ -4269,7 +4269,7 @@
     "id": 306,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
     "review_import_id": "review-2026-12-06-lepen-candidature"
   },
   {
@@ -4297,7 +4297,7 @@
     "id": 308,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
     "review_import_id": "review-2026-12-06-bollore-proces"
   },
   {
@@ -4334,12 +4334,12 @@
     "editorialStatus": "published",
     "title": "David Lisnard : percée dans les sondages, ralliements et critiques du programme",
     "slug": "lisnard-campagne-decembre-2026",
-    "summary": "Le 9 décembre, de nouvelles analyses examinent la percée de David Lisnard et ses réseaux numériques. Une étude décrit un noyau de soutiens très actif, sans pouvoir identifier le statut de chaque compte. Son programme libéral continue de diviser ; sondages, paris en ligne et activité numérique restent des indicateurs distincts, sans qualification électorale acquise.",
-    "angleNote": "Les soutiens libéraux valorisent la réduction de la dépense et la liberté de choix ; les gauches dénoncent les effets sur les protections sociales et l’immigration. Le RN conteste sa capacité à rompre avec le macronisme. La presse examine aussi la fabrication de sa visibilité, sans que l’activité coordonnée de soutiens suffise à démontrer une ingérence étrangère.",
+    "summary": "Après sa progression dans les sondages, David Lisnard défend le 10 décembre sur France 2 un programme libéral : mise en concurrence de l’assurance maladie, simplification territoriale et déchéance de nationalité dans certains cas. Ses propositions et ses soutiens alimentent les réactions du lendemain. Leur exposition médiatique ne vaut ni adoption de réformes ni résultat électoral.",
+    "angleNote": "Les soutiens libéraux valorisent la rupture avec la bureaucratie et le discours de liberté. Des voix de gauche contestent les effets sociaux et la déchéance de nationalité ; des responsables du RN l’assimilent au macronisme. Une voix écologiste souligne l’absence de questions sur le climat. Les critiques visent donc des axes distincts, sans former un camp homogène.",
     "id": 311,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
     "review_import_id": "review-2026-12-06-lisnard-campagne"
   },
   {
@@ -4437,7 +4437,7 @@
     "id": 318,
     "endAt": null,
     "created_at": "2026-12-07T21:19:11.991Z",
-    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
     "review_import_id": "review-2026-12-07-notredame-vitraux"
   },
   {
@@ -4549,7 +4549,7 @@
     "id": 326,
     "endAt": null,
     "created_at": "2026-12-07T21:19:11.991Z",
-    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
     "review_import_id": "review-2026-12-07-saxe-anhalt"
   },
   {
@@ -4614,12 +4614,12 @@
     "editorialStatus": "published",
     "title": "Mort de Valentin à Nîmes : enquête judiciaire et réactions politiques",
     "slug": "valentin-nimes-decembre-2026",
-    "summary": "Deux suspects sont mis en examen pour meurtre et complicité après la mort de Valentin, 22 ans, à Nîmes dans la nuit du 6 décembre. Le 8, un hommage municipal rassemble ses proches. Des responsables politiques et une influenceuse commentent le drame et ses causes ; le mobile racial qu’elle affirme n’est pas établi dans les éléments judiciaires consultés.",
-    "angleNote": "Les responsables de droite documentés privilégient sécurité, fermeté et hommage à la victime. Une influenceuse avance explicitement une lecture de racisme anti-blanc, alors que le récit du parquet décrit une altercation et une rixe sans établir ce mobile. Le contraste oppose interprétation politique et état de l’enquête ; ni l’origine prêtée aux suspects ni la colère ne remplacent une qualification judiciaire.",
+    "summary": "Le 11 décembre, plus d’un millier de personnes rendent hommage à Valentin Rey avant ses obsèques à Langlade, après sa mort à Nîmes. Sa famille appelle les responsables publics à réagir. L’enquête porte sur une agression à l’arme blanche survenue le week-end précédent ; les réactions politiques sur la violence ne remplacent pas l’établissement judiciaire du mobile.",
+    "angleNote": "Les proches et les hommages municipaux privilégient le recueillement et l’exigence de justice. Des voix communistes comme de droite condamnent la violence, avec des accents différents : refus de sa banalisation ou dénonciation de l’insécurité. Le corpus montre cette convergence et ces cadrages, sans établir le mobile racial parfois affirmé dans les commentaires.",
     "id": 331,
     "endAt": null,
     "created_at": "2026-12-07T21:19:11.991Z",
-    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
     "review_import_id": "review-2026-12-07-valentin-nimes"
   },
   {
@@ -4964,12 +4964,12 @@
     "editorialStatus": "published",
     "title": "Mort de Ginette Kolinka : hommages à une passeuse de mémoire de la Shoah",
     "slug": "ginette-kolinka-decembre-2026",
-    "summary": "Ginette Kolinka, rescapée d’Auschwitz-Birkenau et figure de la transmission de la mémoire de la Shoah, meurt le 9 décembre à 101 ans. Sa famille et le président de la République annoncent sa disparition. Les hommages rappellent ses témoignages dans les établissements scolaires et son engagement pour faire connaître les persécutions nazies aux générations suivantes.",
-    "angleNote": "Les médias et les responsables politiques documentés, de plusieurs familles, convergent sur la transmission de la mémoire et la lutte contre l’antisémitisme. Les récits retracent le parcours de la rescapée ; les hommages insistent sur la responsabilité des générations suivantes. Ce corpus exprime une convergence mémorielle, sans affrontement partisan constitué.",
+    "summary": "Après la mort de Ginette Kolinka le 9 décembre, l’Élysée annonce le 11 un hommage national présidé par Emmanuel Macron la semaine suivante. La date précise reste à confirmer dans les publications consultées. Les hommages à la rescapée d’Auschwitz-Birkenau saluent la transmission de la mémoire de la Shoah ; l’annonce de la présence du RN suscite aussi une controverse.",
+    "angleNote": "Les hommages convergent sur la mémoire et la lutte contre l’antisémitisme. Une partie de la presse conteste toutefois la participation annoncée du RN, en rappelant les avertissements de la rescapée contre l’extrême droite. La convergence mémorielle n’efface donc pas un conflit sur la légitimité politique de certains participants, sans remettre en cause tous les hommages.",
     "id": 356,
     "endAt": null,
     "created_at": "2026-12-09T21:16:29.042Z",
-    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
     "review_import_id": "review-2026-12-09-ginette-kolinka"
   },
   {
@@ -4983,7 +4983,7 @@
     "id": 357,
     "endAt": null,
     "created_at": "2026-12-09T21:16:29.042Z",
-    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
     "review_import_id": "review-2026-12-09-catastrophes-cout-2026"
   },
   {
@@ -5021,11 +5021,11 @@
     "title": "Une enquête sur les comptes Facebook de Mélenchon suscite une contestation du candidat",
     "slug": "melenchon-facebook-decembre-2026",
     "summary": "Le 9 décembre, Mediapart publie une enquête sur des messages partagés entre juin et septembre par des comptes Facebook associés à Jean-Luc Mélenchon, qu’il qualifie d’antisémites et complotistes. Son équipe évoque des erreurs et des suppressions. Le candidat conteste la présentation du journal et publie sa réponse. Ces accusations restent attribuées à l’enquête et ne constituent pas un jugement.",
-    "angleNote": "Le journal d’enquête interroge la responsabilité de la communication du candidat ; un relais reprend ses accusations, tandis que le dirigeant insoumis dénonce une campagne contre lui. Le conflit porte sur le contenu des partages et leur qualification. Le relais ne constitue pas une enquête indépendante supplémentaire, et ce corpus ne permet pas de généraliser aux électeurs de gauche.",
+    "angleNote": "Les médias généralistes reprennent l’enquête et les réactions aux contenus antisémites relayés ; l’équipe de campagne invoque des erreurs. Une voix de la presse indépendante admet le caractère problématique des messages mais critique la présentation et la hiérarchie médiatique de l’affaire. Le désaccord porte aussi sur le traitement journalistique, sans nier les publications documentées.",
     "id": 360,
     "endAt": null,
     "created_at": "2026-12-09T21:16:29.042Z",
-    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
     "review_import_id": "review-2026-12-09-melenchon-facebook"
   },
   {
@@ -5048,12 +5048,12 @@
     "editorialStatus": "published",
     "title": "Le PSG mis en examen dans l’enquête sur des opérations de renseignement autour du club",
     "slug": "psg-barbouzeries-decembre-2026",
-    "summary": "Le 9 décembre, le Paris Saint-Germain est mis en examen dans l’affaire dite des « barbouzeries », instruite depuis 2022 et impliquant déjà d’anciens policiers et un ancien dirigeant de sa communication. Le club conteste sa responsabilité et annonce des recours. Cette étape de procédure n’est pas une condamnation ; les accusations doivent encore être examinées.",
-    "angleNote": "Les deux publications consultées privilégient l’enquête et la réponse du club plutôt que les résultats sportifs. Leur information initiale est attribuée à des sources proches du dossier et relayée par l’AFP. Le sujet porte sur les usages du renseignement, les responsabilités privées et les liens avec d’anciens policiers, sans clivage politique collectif suffisamment établi.",
+    "summary": "La mise en examen du Paris Saint-Germain dans l’affaire dite des « barbouzeries » est rendue publique le 9 décembre. L’instruction porte sur des opérations de renseignement et des transmissions d’informations, avec d’anciens policiers et responsables du club déjà mis en cause. Le PSG conteste sa responsabilité et annonce des recours ; cette étape ne constitue pas une condamnation.",
+    "angleNote": "Les médias généralistes replacent les soupçons dans les rapports entre communication du club, renseignement privé et fichiers de police. La défense conteste l’imputation à la personne morale. Le corpus documente surtout un affrontement judiciaire sur les responsabilités ; il ne permet pas d’attribuer une opinion collective aux supporters ni au monde du football.",
     "id": 362,
     "endAt": null,
     "created_at": "2026-12-09T21:16:29.042Z",
-    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
     "review_import_id": "review-2026-12-09-psg-barbouzeries"
   },
   {
@@ -5216,12 +5216,12 @@
     "editorialStatus": "published",
     "title": "Chauffage au bois : une étude de Respire alerte sur la pollution des logements",
     "slug": "chauffage-bois-pollution-decembre-2026",
-    "summary": "Une étude de l’association Respire, publiée le 9 décembre, rapporte des concentrations élevées de particules fines à l’intérieur et autour de logements chauffés au bois. Les mesures portent sur plusieurs dizaines d’habitations équipées de dispositifs différents. Ces résultats interrogent les politiques de chauffage et de qualité de l’air, sans décrire de manière identique tous les équipements.",
-    "angleNote": "Les publications relaient une alerte de santé environnementale et nuancent l’image écologique du chauffage au bois. Le cadrage privilégie la pollution mesurée et la protection des habitants, plutôt qu’une opposition entre usagers. Les deux articles reposent sur la même étude associative : ils ne permettent pas de conclure à un consensus représentatif de tous les acteurs de l’énergie.",
+    "summary": "Une étude de Respire alerte en décembre sur les particules fines dans des logements chauffés au bois. Des chercheurs interrogent sa méthode, notamment l’absence de comparaison avec d’autres logements, tandis que la filière conteste ses conclusions. Les effets sur l’air et sur le climat doivent être distingués, ainsi que les équipements, usages et conditions de mesure.",
+    "angleNote": "L’association met en avant l’exposition aux particules ; la filière bois dénonce une présentation alarmiste. Des chercheurs soulignent à la fois la pollution connue et les limites de l’étude. Le désaccord porte sur la méthode et les comparaisons entre modes de chauffage, sans permettre de réduire le débat à une opposition entre écologistes et industriels.",
     "id": 374,
     "endAt": null,
     "created_at": "2026-12-09T21:16:29.042Z",
-    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
     "review_import_id": "review-2026-12-09-chauffage-bois-pollution"
   },
   {
@@ -5235,7 +5235,7 @@
     "id": 375,
     "endAt": null,
     "created_at": "2026-12-09T21:16:29.042Z",
-    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
     "review_import_id": "review-2026-12-09-vidal-enquete"
   },
   {
@@ -5333,7 +5333,7 @@
     "id": 382,
     "endAt": null,
     "created_at": "2026-12-10T21:17:17.020Z",
-    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
     "review_import_id": "review-2026-12-10-colis-noel-courneuve"
   },
   {
@@ -5347,7 +5347,7 @@
     "id": 383,
     "endAt": null,
     "created_at": "2026-12-10T21:17:17.020Z",
-    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
     "review_import_id": "review-2026-12-10-tf1-m6"
   },
   {
@@ -5385,11 +5385,11 @@
     "title": "Sans domicile : l’Insee recense 343 000 personnes dans l’Hexagone en 2025",
     "slug": "sans-domicile-insee-decembre-2026",
     "summary": "L’Insee et la Drees publient le 10 décembre une enquête sur les personnes sans domicile dans l’Hexagone au printemps 2025. Elles en dénombrent 343 000, dont près d’un tiers de mineurs. Ce total comprend les personnes hébergées en centre ou à l’hôtel : il ne désigne pas uniquement celles qui dorment dans la rue ou dans un lieu impropre à l’habitation.",
-    "angleNote": "Les médias consultés convergent sur l’ampleur de la précarité résidentielle. La presse indépendante insiste sur les enfants à la rue ; les médias généralistes détaillent aussi les femmes, les travailleurs et les personnes hébergées. Les différences portent sur les profils mis en avant, sans opposition collective documentée sur les politiques à mener.",
+    "angleNote": "Les médias mettent en avant la précarité résidentielle, avec des accents différents sur les enfants, les femmes et les travailleurs. Une prise de parole politique privilégie la part des personnes immigrées dans certaines catégories recensées. Le contraste porte sur les causes et priorités à retenir ; ces sous-populations ne doivent pas être confondues avec tous les sans-domicile.",
     "id": 386,
     "endAt": null,
     "created_at": "2026-12-10T21:17:17.020Z",
-    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
     "review_import_id": "review-2026-12-10-sans-domicile-insee"
   },
   {
@@ -5445,7 +5445,7 @@
     "id": 390,
     "endAt": null,
     "created_at": "2026-12-10T21:17:17.020Z",
-    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
     "review_import_id": "review-2026-12-10-euro-numerique"
   },
   {
@@ -5459,7 +5459,7 @@
     "id": 391,
     "endAt": null,
     "created_at": "2026-12-10T21:17:17.020Z",
-    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
     "review_import_id": "review-2026-12-10-australie-reseaux-sociaux"
   },
   {
@@ -5545,5 +5545,243 @@
     "created_at": "2026-12-10T21:17:17.020Z",
     "updatedAt": "2026-12-10T21:17:17.020Z",
     "review_import_id": "review-2026-12-10-cnil-fisc"
+  },
+  {
+    "startAt": "2026-12-11",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Ukraine : deux trêves annoncées pour les fêtes, leur application reste à établir",
+    "slug": "cessez-feu-ukraine-decembre-2026",
+    "summary": "Après un échange entre Donald Trump et Vladimir Poutine, Moscou propose le 11 décembre deux courtes trêves en Ukraine autour du Nouvel An et du Noël orthodoxe, ainsi qu’un échange de prisonniers. Kiev se dit favorable à une pause, selon les déclarations relayées. Les annonces diplomatiques ne démontrent ni un cessez-le-feu déjà effectif ni un accord durable sur la fin de la guerre.",
+    "angleNote": "Les comptes rendus diplomatiques mettent en avant la médiation américaine et les annonces humanitaires. Les médias internationaux les replacent dans la poursuite des frappes et les garanties encore nécessaires. L’écart entre promesse de pause et réalité du conflit domine ; le corpus ne permet pas de présenter les parties comme déjà accordées sur toutes les modalités.",
+    "id": 398,
+    "endAt": null,
+    "created_at": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "review_import_id": "review-2026-12-11-cessez-feu-ukraine"
+  },
+  {
+    "startAt": "2026-12-09",
+    "category": "social",
+    "editorialStatus": "published",
+    "title": "Dans le Nord, un incendie au domicile d’agents pénitentiaires relance les alertes",
+    "slug": "agents-penitentiaires-nord-decembre-2026",
+    "summary": "Le domicile d’un couple d’agents de la prison de Lille-Annœullin est visé par un incendie volontaire le 9 décembre. Leur fils adolescent est présent ; la famille est ensuite relogée. Des syndicats évoquent des menaces et une possible intimidation liée au métier. L’enquête doit établir les auteurs et le mobile : la piste de représailles n’est pas une conclusion judiciaire.",
+    "angleNote": "Les syndicats pénitentiaires et le ministre de la Justice condamnent l’attaque et demandent la protection des agents et de leurs proches. Les reportages privilégient le témoignage de la famille et les menaces alléguées. Le corpus fait apparaître une convergence sur la sécurité professionnelle, sans opposition partisane documentée sur les mesures concrètes.",
+    "id": 399,
+    "endAt": null,
+    "created_at": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "review_import_id": "review-2026-12-11-agents-penitentiaires-nord"
+  },
+  {
+    "startAt": "2026-12-11",
+    "category": "politique",
+    "editorialStatus": "published",
+    "title": "Macron aux Antilles : bilan contesté et nouvelles annonces sur les services publics",
+    "slug": "macron-antilles-decembre-2026",
+    "summary": "Emmanuel Macron commence le 11 décembre une tournée de trois jours en Martinique, en Guadeloupe et à Saint-Martin. Il reconnaît des résultats insuffisants et annonce un renforcement de la lutte contre le narcotrafic. Vie chère, eau, santé et équipements publics figurent aussi au programme. Les inaugurations et annonces restent à distinguer de leurs effets durables sur place.",
+    "angleNote": "La communication présidentielle insiste sur l’action et les engagements à poursuivre. La presse généraliste et les chaînes d’information soulignent aussi les retards et l’aveu de résultats insuffisants. Le décalage entre annonces et quotidien structure le cadrage, mais le corpus retenu ne permet pas d’attribuer un avis unanime à l’ensemble des habitants des Antilles.",
+    "id": 400,
+    "endAt": null,
+    "created_at": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "review_import_id": "review-2026-12-11-macron-antilles"
+  },
+  {
+    "startAt": "2026-12-11",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "Bally Bagayoko entendu librement dans l’enquête sur son emploi à la RATP",
+    "slug": "bagayoko-ratp-decembre-2026",
+    "summary": "Le maire de Saint-Denis, Bally Bagayoko, est entendu le 11 décembre en audition libre par la brigade financière anticorruption dans l’enquête du Parquet national financier sur son emploi à la RATP. Ses avocats affirment qu’il a répondu aux questions et conteste toute infraction. Cette audition ne constitue ni une mise en examen ni une condamnation.",
+    "angleNote": "Les médias généralistes et les chaînes d’information privilégient les soupçons d’emploi fictif et les enjeux de probité publique. Ils relaient aussi la contestation de l’élu et les précisions de ses avocats sur son statut. Le corpus documente une procédure et une défense ; il ne suffit pas à attribuer un jugement collectif aux électeurs ou aux camps politiques.",
+    "id": 401,
+    "endAt": null,
+    "created_at": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "review_import_id": "review-2026-12-11-bagayoko-ratp"
+  },
+  {
+    "startAt": "2026-12-11",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "Rue d’Aubagne : des peines de prison requises en appel après les effondrements",
+    "slug": "aubagne-appel-decembre-2026",
+    "summary": "Au procès en appel des effondrements de la rue d’Aubagne, qui ont tué huit personnes à Marseille en 2018, l’avocat général requiert le 11 décembre des peines de prison contre plusieurs prévenus, dont des propriétaires, un expert et un ancien élu. Les réquisitions interrogent la gestion de l’habitat indigne ; elles ne constituent pas encore la décision de la cour.",
+    "angleNote": "La presse généraliste insiste sur les peines demandées et la chaîne des responsabilités. Les récits replacent l’affaire dans la rentabilité des logements, les expertises et les pouvoirs de police municipale. Les cadrages convergent sur les défaillances alléguées ; le corpus ne permet pas de transformer les réquisitions en verdict ni d’inventer une opposition partisane.",
+    "id": 402,
+    "endAt": null,
+    "created_at": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "review_import_id": "review-2026-12-11-aubagne-appel"
+  },
+  {
+    "startAt": "2026-12-11",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "En Iran, les pénuries d’énergie entraînent fermetures et journée fériée",
+    "slug": "iran-penuries-decembre-2026",
+    "summary": "Face aux pénuries de gaz et d’électricité, les autorités iraniennes décrètent une nouvelle journée fériée le 12 décembre et ferment des établissements scolaires. Des coupures touchent aussi le quotidien et les services. Les publications relient la crise aux dégâts de la guerre, aux sanctions et à des problèmes structurels de gestion ; leur poids respectif reste discuté.",
+    "angleNote": "Les reportages généralistes montrent les restrictions vécues par la population et les appels officiels aux économies. L’analyse internationale insiste aussi sur la gouvernance et le risque de contestation. Les cadrages se complètent davantage qu’ils ne s’opposent ; le corpus ne permet pas de présenter tous les Iraniens comme partisans d’une même explication ou réaction.",
+    "id": 403,
+    "endAt": null,
+    "created_at": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "review_import_id": "review-2026-12-11-iran-penuries"
+  },
+  {
+    "startAt": "2026-12-11",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Succession à l’ONU : la candidature de Lana Nusseibeh divise les soutiens diplomatiques",
+    "slug": "onu-nusseibeh-decembre-2026",
+    "summary": "La candidature de l’Émirienne Lana Nusseibeh à la succession d’António Guterres au secrétariat général de l’ONU suscite des controverses. Les publications du 11 décembre décrivent des soutiens américain et français, ainsi que des réserves britanniques. Des votes informels et démarches diplomatiques sont rapportés ; ils ne valent pas nomination définitive.",
+    "angleNote": "La presse généraliste décrit les rapports de force au Conseil de sécurité. Une enquête met davantage en avant les tensions entre choix présidentiel français et diplomates ; un autre récit insiste sur les réserves britanniques. Le clivage documenté concerne les soutiens diplomatiques et la légitimité de la candidature, sans élection déjà acquise.",
+    "id": 404,
+    "endAt": null,
+    "created_at": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "review_import_id": "review-2026-12-11-onu-nusseibeh"
+  },
+  {
+    "startAt": "2026-12-11",
+    "category": "social",
+    "editorialStatus": "published",
+    "title": "Minima sociaux : 4,52 millions d’allocataires fin 2025, selon la Drees",
+    "slug": "minima-sociaux-decembre-2026",
+    "summary": "La Drees publie le 11 décembre son panorama des minima sociaux : 4,52 millions de personnes en bénéficiaient fin 2025, soit une hausse de 2,3 % sur un an. Les montants versés atteignent 34,8 milliards d’euros. L’évolution concerne des prestations et publics différents ; elle ne se résume ni au seul RSA ni à un décompte de personnes sans emploi.",
+    "angleNote": "Les médias consultés convergent sur la hausse du nombre d’allocataires et détaillent les prestations. Certains mettent davantage en avant les demandeurs d’emploi en fin de droits, d’autres le coût et la diversité des aides. Le corpus fournit surtout un constat statistique ; il ne documente pas un affrontement collectif sur les causes ou les réformes à conduire.",
+    "id": 405,
+    "endAt": null,
+    "created_at": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "review_import_id": "review-2026-12-11-minima-sociaux"
+  },
+  {
+    "startAt": "2026-12-11",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "Sébastien Delogu condamné pour recel et divulgation de documents, un appel annoncé",
+    "slug": "delogu-condamnation-decembre-2026",
+    "summary": "Le tribunal de Marseille condamne le 11 décembre le député LFI Sébastien Delogu à deux ans de prison avec sursis et un an d’inéligibilité sans exécution immédiate, pour recel et publication de documents privés dérobés à un chef d’entreprise. Sa défense annonce un appel. Les faits s’inscrivent dans un conflit social ; le jugement n’est pas définitif.",
+    "angleNote": "Les médias convergent sur la condamnation, avec des accents différents : atteinte à la vie privée et gravité des faits, contexte du conflit social ou conséquences électorales. Certains commentaires critiquent le maintien du mandat ; la presse locale précise les effets procéduraux de la peine. Le débat mêle probité et droits de la défense, sans position uniforme de chaque camp.",
+    "id": 406,
+    "endAt": null,
+    "created_at": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "review_import_id": "review-2026-12-11-delogu-condamnation"
+  },
+  {
+    "startAt": "2026-12-11",
+    "category": "economie",
+    "editorialStatus": "published",
+    "title": "L’Union européenne revoit la fiscalité du tabac et du vapotage",
+    "slug": "taxes-tabac-ue-decembre-2026",
+    "summary": "Les ministres des finances de l’Union européenne s’accordent le 11 décembre sur une modernisation de la fiscalité du tabac, incluant le vapotage. La réforme prévoit des taux minimaux relevés et une application progressive à partir de 2028. L’accord ne correspond donc pas à une hausse immédiate et identique du prix de tous les produits dans chaque pays.",
+    "angleNote": "Les autorités européennes invoquent la santé publique et l’adaptation aux nouveaux produits. Les médias généralistes détaillent surtout les taxes et leurs effets pour les consommateurs ; les émissions replacent le débat dans la prévention du tabagisme. Le corpus ne permet pas d’opposer simplement tous les vapoteurs à une politique sanitaire unanime.",
+    "id": 407,
+    "endAt": null,
+    "created_at": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "review_import_id": "review-2026-12-11-taxes-tabac-ue"
+  },
+  {
+    "startAt": "2026-12-11",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "À Zaporijjia, des frappes russes meurtrières visent des transports publics",
+    "slug": "frappes-zaporijjia-decembre-2026",
+    "summary": "Le 11 décembre, les autorités ukrainiennes annoncent au moins 25 morts dans deux frappes russes sur des transports publics à Zaporijjia, dont un bus municipal. Les attaques interviennent alors que de nouvelles trêves sont discutées. Le bilan reste attribué aux autorités locales ; les qualifications pénales et les intentions militaires demandent un examen distinct.",
+    "angleNote": "Les médias généralistes et internationaux convergent sur les victimes civiles et le contraste avec les annonces diplomatiques. Les responsables ukrainiens et une voix sociale-démocrate documentée dénoncent une stratégie de terreur. L’intensité de ces condamnations est forte, mais le corpus ne suffit pas à résumer les positions de toutes les familles politiques françaises.",
+    "id": 408,
+    "endAt": null,
+    "created_at": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "review_import_id": "review-2026-12-11-frappes-zaporijjia"
+  },
+  {
+    "startAt": "2026-12-10",
+    "category": "societe",
+    "editorialStatus": "published",
+    "title": "Passeports et visas : des failles dans six pays révélées par un chercheur",
+    "slug": "passeports-fuite-decembre-2026",
+    "summary": "Le chercheur en cybersécurité Eaton Zveare affirme avoir accédé à des documents de voyage dans les systèmes de six pays et présente ses résultats en décembre. Les exemples incluent des personnalités, mais concernent plus largement la sécurité des voyageurs. Les documents exposés ne doivent pas être rediffusés ; les affirmations du chercheur et les enquêtes ouvertes restent à distinguer.",
+    "angleNote": "Les médias généralistes privilégient les personnalités touchées et la démonstration spectaculaire. La presse spécialisée insiste sur l’exposition de données à grande échelle et les failles de gestion. Les cadrages convergent sur la vulnérabilité des systèmes ; ils ne suffisent pas à attribuer l’intrusion à un État ni à conclure que seules les célébrités sont concernées.",
+    "id": 409,
+    "endAt": null,
+    "created_at": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "review_import_id": "review-2026-12-11-passeports-fuite"
+  },
+  {
+    "startAt": "2026-12-11",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Le déploiement de missiles japonais à Hokkaidō ravive les tensions avec Moscou",
+    "slug": "japon-missiles-decembre-2026",
+    "summary": "Le Japon met en service le 11 décembre des missiles de longue portée sur l’île d’Hokkaidō. Tokyo présente ce déploiement comme un dispositif de dissuasion et de riposte. Moscou proteste, dans une région marquée par le différend sur les Kouriles. La portée annoncée et les réactions diplomatiques ne prouvent pas qu’une attaque soit programmée.",
+    "angleNote": "Les médias internationaux et généralistes rapprochent le déploiement du contentieux territorial et de l’évolution de la défense japonaise. Tokyo invoque sa sécurité ; Moscou dénonce une menace. L’opposition stratégique entre gouvernements est nette, tandis que le corpus ne permet pas d’inférer l’opinion de l’ensemble des populations des deux pays.",
+    "id": 410,
+    "endAt": null,
+    "created_at": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "review_import_id": "review-2026-12-11-japon-missiles"
+  },
+  {
+    "startAt": "2026-12-10",
+    "category": "medias",
+    "editorialStatus": "published",
+    "title": "Rossel reprend 80 % du Groupe Sud Ouest : nouvelle concentration dans la presse régionale",
+    "slug": "rossel-sud-ouest-decembre-2026",
+    "summary": "Rossel officialise en décembre la reprise des 80 % du Groupe Sud Ouest détenus par la famille Lemoîne. Les sociétés de personnel conservent 20 % du capital. L’opération intervient après le feu vert des autorités de concurrence et renforce un groupe déjà présent dans plusieurs régions. Le changement d’actionnaire ne permet pas, à lui seul, de déduire une nouvelle ligne éditoriale.",
+    "angleNote": "La presse locale met en avant la transmission du groupe, les engagements de l’acquéreur et la place des salariés au capital. La presse communiste insiste sur l’accélération de la concentration. Le contraste porte sur l’avenir industriel et l’indépendance des médias ; le corpus ne démontre pas qu’un changement de ligne ait déjà eu lieu.",
+    "id": 411,
+    "endAt": null,
+    "created_at": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "review_import_id": "review-2026-12-11-rossel-sud-ouest"
+  },
+  {
+    "startAt": "2026-12-09",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "La France renvoie à Bakou un ancien agent azerbaïdjanais, son avocate alerte",
+    "slug": "azerbaidjan-expulsion-decembre-2026",
+    "summary": "Un ancien agent présumé du renseignement azerbaïdjanais est renvoyé de France vers Bakou, via Istanbul, dans la nuit du 8 au 9 décembre, selon les révélations relayées le 11 et son avocate. Il aurait alerté les services français sur des projets d’assassinat d’opposants en exil. Sa défense dénonce les risques encourus ; les autorités n’ont pas apporté de réponse complète dans le corpus.",
+    "angleNote": "Les publications généralistes mettent en regard la mesure d’éloignement et les alertes de l’avocate sur la protection d’un informateur présumé. L’enjeu oppose logique administrative et risque allégué de persécutions. Le corpus donne surtout accès aux révélations journalistiques et à la défense ; il ne reconstitue pas encore un contradictoire institutionnel complet.",
+    "id": 412,
+    "endAt": null,
+    "created_at": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "review_import_id": "review-2026-12-11-azerbaidjan-expulsion"
+  },
+  {
+    "startAt": "2026-12-10",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "L’Argentine refuse l’entrée à Enrique Santiago, la gauche communiste proteste",
+    "slug": "enrique-santiago-expulsion-decembre-2026",
+    "summary": "Enrique Santiago, secrétaire général du Parti communiste d’Espagne et député, rapporte avoir été refoulé d’Argentine le 10 décembre alors qu’il venait participer à une rencontre du Groupe de Puebla. Son renvoi est confirmé dans plusieurs récits journalistiques. Il dénonce une décision arbitraire ; cette contestation ne constitue pas une décision de justice sur sa légalité.",
+    "angleNote": "La presse communiste et un responsable du PCF présentent le refoulement comme une atteinte au débat et aux libertés politiques sous le gouvernement Milei. Les récits espagnols documentent aussi la protestation de l’intéressé. Le corpus converge sur cette critique, mais ne permet pas de restituer un débat contradictoire complet avec les autorités argentines.",
+    "id": 413,
+    "endAt": null,
+    "created_at": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "review_import_id": "review-2026-12-11-enrique-santiago-expulsion"
+  },
+  {
+    "startAt": "2026-12-11",
+    "category": "social",
+    "editorialStatus": "published",
+    "title": "Au Mucem, Pierre-Olivier Costa démis de ses fonctions après une crise de gouvernance",
+    "slug": "mucem-costa-decembre-2026",
+    "summary": "Le ministère de la Culture annonce le 11 décembre la fin des fonctions de Pierre-Olivier Costa à la présidence du Mucem. Mis en cause pour harcèlement moral et sexuel, ce qu’il conteste, il avait été suspendu puis réintégré. La décision administrative intervient dans une crise avec les équipes ; elle ne constitue pas un jugement pénal sur les accusations.",
+    "angleNote": "La presse généraliste met en avant la décision ministérielle et les accusations contestées. Les récits consacrés au musée soulignent le soulagement des équipes et les attentes sur sa gouvernance. Les cadrages rapprochent fonctionnement d’un établissement public et conditions de travail, sans permettre de conclure à une position commune de tout le secteur culturel.",
+    "id": 414,
+    "endAt": null,
+    "created_at": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "review_import_id": "review-2026-12-11-mucem-costa"
   }
 ]
