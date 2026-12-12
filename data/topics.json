@@ -105,21 +105,21 @@
     "startAt": "2026-10-23T00:00:00.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-12T21:19:11.039Z",
     "review_import_id": "review-2026-11-15-trappes",
     "category": "justice",
     "editorialStatus": "published"
   },
   {
-    "title": "Pluralisme : RSF demande une suspension de CNews, la chaîne et des élus dénoncent une censure",
+    "title": "CNews : manifestations pour « débrancher » la chaîne et controverse sur la censure",
     "slug": "petition-cnews-classee-assemblee-novembre-2026",
-    "summary": "Reporters sans frontières demande le 26 novembre à l’Arcom de suspendre CNews pendant un mois pour des manquements présumés au pluralisme, sur la base d’une analyse de programmes. La chaîne conteste la méthode et dénonce un acharnement. Des responsables politiques réagissent à cette saisine, distincte de la pétition déjà suivie. Aucune suspension n’est annoncée comme décidée.",
-    "angleNote": "L’association défend l’application des obligations de pluralisme. La chaîne et plusieurs responsables de droite et d’extrême droite présentent la demande comme une censure ; les analyses médiatiques discutent méthode, proportionnalité et pouvoirs du régulateur. Le clivage est fort sur la sanction et la liberté éditoriale, sans confondre demande et décision.",
+    "summary": "Le 12 décembre, des manifestants demandent à l’Arcom de mettre fin à l’autorisation d’émettre de CNews, en dénonçant des discours racistes. Des rassemblements ont lieu à Paris et dans d’autres villes. Des responsables de droite y voient une demande de censure. Ces mobilisations et prises de position ne constituent pas une décision du régulateur de retirer la fréquence.",
+    "angleNote": "Les collectifs antiracistes et antifascistes invoquent la responsabilité des médias dans la diffusion de la haine. Des voix de droite défendent la liberté de la presse et dénoncent une logique de fermeture. Le clivage est marqué sur le rôle du régulateur et les limites du pluralisme ; les accusations de contribution à des violences restent à attribuer à leurs auteurs.",
     "id": 10,
     "startAt": "2026-11-08T00:00:00.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-12T21:19:11.039Z",
     "review_import_id": "review-2026-11-15-cnews-petition",
     "category": "medias",
     "editorialStatus": "published"
@@ -211,13 +211,13 @@
   {
     "title": "Mobilisation de la jeunesse : annonces gouvernementales et désaccords sur la poursuite du mouvement",
     "slug": "mobilisations-vie-chere-14-17-novembre-2026",
-    "summary": "Le 9 décembre, le ministre de l’Éducation fait état de plus de mille exclusions définitives depuis le début du mouvement lycéen, pour des actes de violence selon ses déclarations. Les annonces gouvernementales n’éteignent pas tous les blocages. Les publications donnent aussi la parole aux jeunes mobilisés ; exclusions, plaintes et condamnations pénales restent des catégories distinctes.",
+    "summary": "Le 12 décembre, des lycéens réunis à Paris affirment vouloir poursuivre la mobilisation malgré les annonces gouvernementales et les inquiétudes pour le baccalauréat. Des rendez-vous sont annoncés les 17 et 19 décembre. Le mouvement porte notamment sur Parcoursup et le tri social ; les appels relayés en ligne ne constituent pas un décompte de participants effectifs.",
     "angleNote": "Le gouvernement et les cadrages sécuritaires défendent les sanctions contre les violences. La presse sociale et indépendante souligne la répression et l’apprentissage politique des jeunes ; des récits généralistes interrogent l’accalmie après les annonces. Le clivage est marqué sur l’ordre scolaire et la légitimité de la mobilisation, sans attribuer à tous les élèves les actes d’une partie d’entre eux.",
     "id": 17,
     "startAt": "2026-11-08T08:37:24.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-12T21:19:11.039Z",
     "review_import_id": "review-2026-11-15-mobilisation-novembre",
     "category": "social",
     "editorialStatus": "published"
@@ -1259,7 +1259,7 @@
     "id": 91,
     "endAt": null,
     "created_at": "2026-11-20T01:43:56.246Z",
-    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-12T21:19:11.039Z",
     "review_import_id": "review-2026-11-20-alliance-gauche"
   },
   {
@@ -2211,7 +2211,7 @@
     "startAt": "2026-11-26T17:02:09.000Z",
     "endAt": null,
     "created_at": "2026-11-27T02:28:50.757Z",
-    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-12T21:19:11.039Z",
     "review_import_id": "review-2026-11-27-coalition-israel"
   },
   {
@@ -2430,12 +2430,12 @@
     "editorialStatus": "published",
     "title": "Budgets 2027 : premières censures rejetées, nouveaux 49.3 et arbitrages",
     "slug": "budget-etat-2027-novembre-2026",
-    "summary": "Le 11 décembre, le gouvernement survit aux premières motions de censure sur le budget de la Sécurité sociale puis recourt de nouveau au 49.3 dans la séquence budgétaire. Le RN revendique des concessions et écarte de nouvelles censures à ce stade ; les gauches déposent d’autres motions. Les deux budgets suivent des procédures distinctes et ne sont pas tous deux définitivement adoptés.",
-    "angleNote": "L’exécutif invoque stabilité et prévention d’une crise financière. Le RN met en avant ses concessions, notamment pour les retraités, tandis que les gauches dénoncent les économies et contestent les choix sociaux. Des désaccords traversent aussi les oppositions sur la censure : les stratégies parlementaires ne se confondent pas avec l’approbation de toutes les mesures.",
+    "summary": "Le 12 décembre, Roland Lescure précise que plus de la moitié des quatre milliards d’euros d’économies supplémentaires annoncées pour 2027 reposeront sur l’État et ses opérateurs. Les groupes parlementaires contestent ou défendent les arbitrages, après de nouveaux 49.3. La séquence de censure continue ; ces annonces ne signifient pas l’adoption définitive de tous les budgets.",
+    "angleNote": "L’exécutif met en avant la maîtrise du déficit et le risque financier. Les critiques parlementaires discutent la répartition des coupes et les concessions accordées ; des analyses contestent aussi l’idée d’une crise déjà écartée. Le désaccord porte sur la crédibilité des prévisions et l’équité de l’effort, sans bloc d’opposition homogène sur chaque mesure.",
     "id": 175,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-12T21:19:11.039Z",
     "review_import_id": "review-2026-11-30-budget-etat-2027"
   },
   {
@@ -3295,15 +3295,15 @@
   {
     "category": "economie",
     "editorialStatus": "published",
-    "title": "Hausse annoncée des péages en 2027 : des automobilistes saisissent la justice",
+    "title": "Péages 2027 : Vinci réclame de fortes hausses, l’État rappelle son pouvoir d’homologation",
     "slug": "peages-decembre-2026",
-    "summary": "Une hausse moyenne de 2,5 % des péages est annoncée pour le 1er février 2027. En parallèle, environ 1 300 automobilistes contestent les tarifs devant le Conseil d’État. La requête et l’augmentation annoncée sont deux éléments distincts : aucun remboursement ni aucune baisse imposée par la justice ne sont établis dans ce corpus.",
-    "angleNote": "Les publications de TF1 et LCI partagent le même environnement éditorial et donnent surtout la parole aux automobilistes qui contestent les tarifs et les profits des concessions. Le cadrage associe pouvoir d’achat et recours juridique. Ce corpus convergent ne constitue pas un panorama contradictoire des arguments des usagers, de l’État et des concessionnaires.",
+    "summary": "Vinci réclame des hausses de péages pouvant atteindre 61,8 % sur certains réseaux à partir de février 2027, en invoquant une taxe accrue. Le ministère rappelle que les tarifs doivent être homologués et qu’il n’acceptera pas ces montants hors du cadre annoncé. Ces demandes et un éventuel contentieux ne constituent donc pas une hausse déjà applicable aux automobilistes.",
+    "angleNote": "Le concessionnaire invoque la répercussion de sa fiscalité ; l’État défend l’encadrement des tarifs. Les médias privilégient le coût des trajets, tandis qu’une voix souverainiste propose de supprimer les péages à la fin des concessions. Le clivage porte sur le partage du coût et le modèle autoroutier, sans annoncer la gratuité immédiate des réseaux.",
     "id": 237,
     "startAt": "2026-12-03T08:47:18.000Z",
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-12T21:19:11.039Z",
     "review_import_id": "review-2026-12-04-peages"
   },
   {
@@ -3373,7 +3373,7 @@
     "startAt": "2026-12-01T05:39:31.000Z",
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-12T21:19:11.039Z",
     "review_import_id": "review-2026-12-04-intervention-haiti"
   },
   {
@@ -3527,7 +3527,7 @@
     "id": 253,
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-12T21:19:11.039Z",
     "review_import_id": "review-2026-12-04-indemnisation-essais-nucleaires"
   },
   {
@@ -3807,7 +3807,7 @@
     "id": 273,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-12T21:19:11.039Z",
     "review_import_id": "review-2026-12-05-malm-expulsion"
   },
   {
@@ -3870,14 +3870,14 @@
     "startAt": "2026-12-04T00:00:00.000Z",
     "category": "environnement",
     "editorialStatus": "published",
-    "title": "Catastrophes naturelles : le Parlement adopte les réparations résilientes",
+    "title": "Réparation résiliente : la loi est promulguée, des critères restent à préciser",
     "slug": "reparations-resilientes-decembre-2026",
-    "summary": "Le 4 décembre, le Parlement adopte définitivement un texte permettant de mieux financer des réparations résistantes à de nouvelles catastrophes naturelles, plutôt qu’une remise à l’identique. Les conditions concrètes doivent encore être précisées par décret. Ce volet assurantiel est distinct des autres propositions sur la reconnaissance des dommages liés aux sols argileux.",
-    "angleNote": "Les publications parlementaires et les relais d’information convergent sur l’intérêt de mieux protéger les sinistrés et de prévenir la répétition des dégâts. Elles présentent surtout les changements attendus de l’indemnisation. Aucun clivage politique net n’est documenté dans ce lot ; l’enjeu porte sur la mise en œuvre effective et les conditions restant à définir.",
+    "summary": "La loi sur la réparation résiliente après une catastrophe naturelle est promulguée le 12 décembre. Elle permet d’orienter l’indemnisation vers des réparations mieux adaptées aux risques, et dans certains cas vers un autre bien. Les critères de résilience doivent encore être précisés par décret ; le principe voté ne signifie pas une prise en charge automatique de toute demande.",
+    "angleNote": "Les défenseurs du texte veulent éviter de financer des reconstructions reproduisant les mêmes vulnérabilités. Les médias généralistes expliquent les possibilités nouvelles et les conditions restant à préciser. Le corpus décrit surtout une convergence sur l’adaptation aux risques ; il ne permet pas de conclure à un accord sur chaque coût ni sur les modalités d’indemnisation.",
     "id": 278,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-12T21:19:11.039Z",
     "review_import_id": "review-2026-12-05-reparations-resilientes"
   },
   {
@@ -4334,12 +4334,12 @@
     "editorialStatus": "published",
     "title": "David Lisnard : percée dans les sondages, ralliements et critiques du programme",
     "slug": "lisnard-campagne-decembre-2026",
-    "summary": "Après sa progression dans les sondages, David Lisnard défend le 10 décembre sur France 2 un programme libéral : mise en concurrence de l’assurance maladie, simplification territoriale et déchéance de nationalité dans certains cas. Ses propositions et ses soutiens alimentent les réactions du lendemain. Leur exposition médiatique ne vaut ni adoption de réformes ni résultat électoral.",
-    "angleNote": "Les soutiens libéraux valorisent la rupture avec la bureaucratie et le discours de liberté. Des voix de gauche contestent les effets sociaux et la déchéance de nationalité ; des responsables du RN l’assimilent au macronisme. Une voix écologiste souligne l’absence de questions sur le climat. Les critiques visent donc des axes distincts, sans former un camp homogène.",
+    "summary": "À la veille de son meeting lyonnais du 13 décembre, David Lisnard bénéficie de nouveaux sondages et réactions à son programme. Édouard Philippe l’appelle à débattre. Le média Vert affirme que ses demandes d’accréditation ont été refusées par l’équipe de campagne. Intentions de vote, fréquentation attendue et accès de la presse restent des enjeux distincts, sans résultat électoral acquis.",
+    "angleNote": "Les soutiens libéraux valorisent la rupture réformatrice ; des critiques contestent ses propositions sociales et sécuritaires. La presse interroge aussi les réseaux militants et les rapports de force à droite. Une rédaction écologique dénonce un refus d’accès au meeting. Ces axes se superposent, sans que toute critique du candidat implique une même préférence électorale.",
     "id": 311,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-12T21:19:11.039Z",
     "review_import_id": "review-2026-12-06-lisnard-campagne"
   },
   {
@@ -4544,12 +4544,12 @@
     "editorialStatus": "published",
     "title": "Saxe-Anhalt : Ulrich Siegmund élu, l’AfD prend la tête du gouvernement régional",
     "slug": "saxe-anhalt-decembre-2026",
-    "summary": "Le 8 décembre, Ulrich Siegmund, dirigeant de l’AfD, est élu ministre-président de Saxe-Anhalt. L’extrême droite accède ainsi à la tête d’un Land dans l’Allemagne d’après-guerre. Des opposants manifestent et les réactions nationales se multiplient. Ses projets pour l’éducation, la culture et l’immigration restent à distinguer de mesures déjà mises en œuvre.",
-    "angleNote": "Les partisans de l’AfD présentent le vote comme une victoire démocratique et espèrent son extension à d’autres régions. Des associations, des opposants et des responsables politiques européens dénoncent une rupture historique et des menaces pour les droits. Le clivage est fort sur l’usage du pouvoir et les conséquences de la normalisation de l’extrême droite.",
+    "summary": "Le 12 décembre, des dizaines de milliers de personnes manifestent en Allemagne contre l’arrivée de l’AfD à la tête de la Saxe-Anhalt. Ulrich Siegmund, élu ministre-président le 8, défend son programme et cherche à se normaliser auprès de ses homologues. Les appels à interdire le parti et ses projets régionaux restent distincts de décisions judiciaires ou de réformes déjà appliquées.",
+    "angleNote": "Les opposants mobilisés dénoncent une rupture démocratique et certains réclament l’interdiction du parti. Les dirigeants de l’AfD revendiquent leur légitimité électorale ; d’autres responsables maintiennent leurs distances tout en discutant les moyens juridiques. Le clivage porte sur la normalisation et la réponse institutionnelle, sans opinion uniforme de toute l’Allemagne.",
     "id": 326,
     "endAt": null,
     "created_at": "2026-12-07T21:19:11.991Z",
-    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-12T21:19:11.039Z",
     "review_import_id": "review-2026-12-07-saxe-anhalt"
   },
   {
@@ -4614,12 +4614,12 @@
     "editorialStatus": "published",
     "title": "Mort de Valentin à Nîmes : enquête judiciaire et réactions politiques",
     "slug": "valentin-nimes-decembre-2026",
-    "summary": "Le 11 décembre, plus d’un millier de personnes rendent hommage à Valentin Rey avant ses obsèques à Langlade, après sa mort à Nîmes. Sa famille appelle les responsables publics à réagir. L’enquête porte sur une agression à l’arme blanche survenue le week-end précédent ; les réactions politiques sur la violence ne remplacent pas l’établissement judiciaire du mobile.",
-    "angleNote": "Les proches et les hommages municipaux privilégient le recueillement et l’exigence de justice. Des voix communistes comme de droite condamnent la violence, avec des accents différents : refus de sa banalisation ou dénonciation de l’insécurité. Le corpus montre cette convergence et ces cadrages, sans établir le mobile racial parfois affirmé dans les commentaires.",
+    "summary": "Le 12 décembre, le parquet de Nîmes indique que les investigations ne permettent pas, à ce stade, de retenir un mobile raciste dans la mort de Valentin. Deux personnes restent mises en examen et détenues. La préfecture interdit un rassemblement annoncé en hommage à la victime. L’état actuel de l’enquête doit être distingué des affirmations politiques sur les causes du meurtre.",
+    "angleNote": "Les hommages et prises de parole politiques relient le drame à la violence et à la sécurité. Certaines interprétations lui prêtent un mobile raciste, que le parquet ne retient pas au vu des investigations actuelles. Le contraste oppose donc récit militant et état judiciaire du dossier ; il ne permet ni de clore toutes les hypothèses, ni de généraliser la culpabilité à un groupe.",
     "id": 331,
     "endAt": null,
     "created_at": "2026-12-07T21:19:11.991Z",
-    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-12T21:19:11.039Z",
     "review_import_id": "review-2026-12-07-valentin-nimes"
   },
   {
@@ -4731,7 +4731,7 @@
     "id": 339,
     "endAt": null,
     "created_at": "2026-12-07T21:19:11.991Z",
-    "updatedAt": "2026-12-07T21:19:11.991Z",
+    "updatedAt": "2026-12-12T21:19:11.039Z",
     "review_import_id": "review-2026-12-07-nice-proces-appel"
   },
   {
@@ -4964,12 +4964,12 @@
     "editorialStatus": "published",
     "title": "Mort de Ginette Kolinka : hommages à une passeuse de mémoire de la Shoah",
     "slug": "ginette-kolinka-decembre-2026",
-    "summary": "Après la mort de Ginette Kolinka le 9 décembre, l’Élysée annonce le 11 un hommage national présidé par Emmanuel Macron la semaine suivante. La date précise reste à confirmer dans les publications consultées. Les hommages à la rescapée d’Auschwitz-Birkenau saluent la transmission de la mémoire de la Shoah ; l’annonce de la présence du RN suscite aussi une controverse.",
+    "summary": "Après la mort de Ginette Kolinka le 9 décembre, l’Élysée précise qu’un hommage national aura lieu jeudi 17 décembre au matin aux Invalides, sous la présidence d’Emmanuel Macron. Les publications reviennent sur la transmission de la mémoire de la Shoah. La cérémonie reste à venir ; les controverses sur les participants ne doivent pas être confondues avec son déroulement effectif.",
     "angleNote": "Les hommages convergent sur la mémoire et la lutte contre l’antisémitisme. Une partie de la presse conteste toutefois la participation annoncée du RN, en rappelant les avertissements de la rescapée contre l’extrême droite. La convergence mémorielle n’efface donc pas un conflit sur la légitimité politique de certains participants, sans remettre en cause tous les hommages.",
     "id": 356,
     "endAt": null,
     "created_at": "2026-12-09T21:16:29.042Z",
-    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-12T21:19:11.039Z",
     "review_import_id": "review-2026-12-09-ginette-kolinka"
   },
   {
@@ -4997,7 +4997,7 @@
     "id": 358,
     "endAt": null,
     "created_at": "2026-12-09T21:16:29.042Z",
-    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-12T21:19:11.039Z",
     "review_import_id": "review-2026-12-09-missile-france"
   },
   {
@@ -5123,7 +5123,7 @@
     "id": 367,
     "endAt": null,
     "created_at": "2026-12-09T21:16:29.042Z",
-    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-12T21:19:11.039Z",
     "review_import_id": "review-2026-12-09-frais-bancaires"
   },
   {
@@ -5333,7 +5333,7 @@
     "id": 382,
     "endAt": null,
     "created_at": "2026-12-10T21:17:17.020Z",
-    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-12T21:19:11.039Z",
     "review_import_id": "review-2026-12-10-colis-noel-courneuve"
   },
   {
@@ -5389,7 +5389,7 @@
     "id": 386,
     "endAt": null,
     "created_at": "2026-12-10T21:17:17.020Z",
-    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-12T21:19:11.039Z",
     "review_import_id": "review-2026-12-10-sans-domicile-insee"
   },
   {
@@ -5445,7 +5445,7 @@
     "id": 390,
     "endAt": null,
     "created_at": "2026-12-10T21:17:17.020Z",
-    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-12T21:19:11.039Z",
     "review_import_id": "review-2026-12-10-euro-numerique"
   },
   {
@@ -5522,14 +5522,14 @@
     "startAt": "2026-12-10",
     "category": "environnement",
     "editorialStatus": "published",
-    "title": "Loups : une population estimée en hausse de 25 %, un débat sur les prélèvements",
+    "title": "Loups : hausse annoncée du plafond de tirs après la progression estimée de la population",
     "slug": "loups-france-decembre-2026",
-    "summary": "L’OFB publie le 10 décembre une estimation de 1 360 loups en moyenne en France à l’hiver 2025-2026, soit une hausse de 25 % sur un an. Les autorités indiquent que les attaques sur les troupeaux sont restées stables. Cette évolution pourrait relever le plafond des tirs en 2027 ; elle ne permet pas à elle seule de conclure à une tendance durable.",
-    "angleNote": "Les médias généralistes mettent en regard la progression estimée et la protection des troupeaux. La presse écologique souligne la surprise et les incertitudes du comptage. Le débat se situe entre conservation et gestion de la prédation, mais les publications ne suffisent pas à attribuer un avis unanime aux éleveurs ou aux défenseurs de la biodiversité.",
+    "summary": "Le 12 décembre, le préfet référent annonce le relèvement de 21 à 23 % du plafond de loups pouvant être abattus en 2026, avec un arrêté attendu le lendemain. Cette annonce suit une estimation de population en hausse de 25 %. Les attaques sur les troupeaux sont décrites comme stables ; annonce réglementaire, nombre estimé et tirs effectivement réalisés restent distincts.",
+    "angleNote": "Les autorités et une organisation d’éleveurs invoquent la protection des troupeaux et l’atteinte du plafond précédent. Les médias rapprochent cette décision de la hausse estimée de la population et des incertitudes du comptage. Le débat associe conservation et prédation ; le corpus ne permet pas de présenter tous les éleveurs ou écologistes comme un camp uniforme.",
     "id": 396,
     "endAt": null,
     "created_at": "2026-12-10T21:17:17.020Z",
-    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-12T21:19:11.039Z",
     "review_import_id": "review-2026-12-10-loups-france"
   },
   {
@@ -5557,7 +5557,7 @@
     "id": 398,
     "endAt": null,
     "created_at": "2026-12-11T21:12:21.445Z",
-    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-12T21:19:11.039Z",
     "review_import_id": "review-2026-12-11-cessez-feu-ukraine"
   },
   {
@@ -5580,12 +5580,12 @@
     "editorialStatus": "published",
     "title": "Macron aux Antilles : bilan contesté et nouvelles annonces sur les services publics",
     "slug": "macron-antilles-decembre-2026",
-    "summary": "Emmanuel Macron commence le 11 décembre une tournée de trois jours en Martinique, en Guadeloupe et à Saint-Martin. Il reconnaît des résultats insuffisants et annonce un renforcement de la lutte contre le narcotrafic. Vie chère, eau, santé et équipements publics figurent aussi au programme. Les inaugurations et annonces restent à distinguer de leurs effets durables sur place.",
-    "angleNote": "La communication présidentielle insiste sur l’action et les engagements à poursuivre. La presse généraliste et les chaînes d’information soulignent aussi les retards et l’aveu de résultats insuffisants. Le décalage entre annonces et quotidien structure le cadrage, mais le corpus retenu ne permet pas d’attribuer un avis unanime à l’ensemble des habitants des Antilles.",
+    "summary": "Le 12 décembre, Emmanuel Macron inaugure le nouveau CHU de Guadeloupe et annonce une réunion à la mi-janvier sur l’eau potable, au cours de sa tournée antillaise. Il défend ses engagements sur les services publics et la sécurité. Présent en Martinique, Jean-Luc Mélenchon critique son bilan. Les annonces et inaugurations restent à distinguer de leurs effets durables sur le quotidien.",
+    "angleNote": "Le président met en avant les équipements livrés et les engagements à poursuivre. La gauche insoumise dénonce un bilan insuffisant et insiste sur les urgences sociales et le narcotrafic. Les reportages donnent aussi accès aux attentes et à la lassitude locale. Le clivage entre bilan et promesses est documenté, sans unanimité des habitants ni équivalence entre annonce et résultat.",
     "id": 400,
     "endAt": null,
     "created_at": "2026-12-11T21:12:21.445Z",
-    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-12T21:19:11.039Z",
     "review_import_id": "review-2026-12-11-macron-antilles"
   },
   {
@@ -5613,7 +5613,7 @@
     "id": 402,
     "endAt": null,
     "created_at": "2026-12-11T21:12:21.445Z",
-    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-12T21:19:11.039Z",
     "review_import_id": "review-2026-12-11-aubagne-appel"
   },
   {
@@ -5627,7 +5627,7 @@
     "id": 403,
     "endAt": null,
     "created_at": "2026-12-11T21:12:21.445Z",
-    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-12T21:19:11.039Z",
     "review_import_id": "review-2026-12-11-iran-penuries"
   },
   {
@@ -5697,7 +5697,7 @@
     "id": 408,
     "endAt": null,
     "created_at": "2026-12-11T21:12:21.445Z",
-    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-12T21:19:11.039Z",
     "review_import_id": "review-2026-12-11-frappes-zaporijjia"
   },
   {
@@ -5711,7 +5711,7 @@
     "id": 409,
     "endAt": null,
     "created_at": "2026-12-11T21:12:21.445Z",
-    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-12T21:19:11.039Z",
     "review_import_id": "review-2026-12-11-passeports-fuite"
   },
   {
@@ -5753,7 +5753,7 @@
     "id": 412,
     "endAt": null,
     "created_at": "2026-12-11T21:12:21.445Z",
-    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-12T21:19:11.039Z",
     "review_import_id": "review-2026-12-11-azerbaidjan-expulsion"
   },
   {
@@ -5783,5 +5783,131 @@
     "created_at": "2026-12-11T21:12:21.445Z",
     "updatedAt": "2026-12-11T21:12:21.445Z",
     "review_import_id": "review-2026-12-11-mucem-costa"
+  },
+  {
+    "startAt": "2026-12-12",
+    "category": "politique",
+    "editorialStatus": "published",
+    "title": "À Mayotte, Marine Le Pen met l’immigration au centre d’un accueil contrasté",
+    "slug": "le-pen-mayotte-decembre-2026",
+    "summary": "Marine Le Pen entame le 12 décembre un déplacement de campagne à Mayotte, deux ans après le cyclone Chido. Elle lie développement, sécurité et lutte contre l’immigration irrégulière, tout en critiquant les Comores. Des soutiens l’accueillent à l’aéroport, mais des opposants dénoncent aussi sa présence. Ses précédents scores ne permettent pas de présenter l’île comme unanimement acquise.",
+    "angleNote": "La candidate et ses soutiens font de la sécurité et de l’immigration des conditions du redressement. Des opposants dénoncent la xénophobie ; les reportages soulignent aussi la reconstruction et les services publics. Le clivage est documenté sur les causes des difficultés et les réponses proposées, tandis que les récits médiatiques diffèrent dans la place donnée aux contestataires.",
+    "id": 415,
+    "endAt": null,
+    "created_at": "2026-12-12T21:19:11.039Z",
+    "updatedAt": "2026-12-12T21:19:11.039Z",
+    "review_import_id": "review-2026-12-12-le-pen-mayotte"
+  },
+  {
+    "startAt": "2026-12-12",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Explosions à Barič : lourd bilan humain et questions sur la sécurité industrielle",
+    "slug": "serbie-explosions-decembre-2026",
+    "summary": "Dans la nuit du 11 au 12 décembre, des explosions ravagent l’usine Prva Iskra à Barič, près de Belgrade. Les autorités serbes annoncent au moins onze morts et plus de 1 600 blessés, un bilan provisoire, ainsi que des évacuations et trois jours de deuil national. Les causes restent à établir ; l’hypothèse de sabotage évoquée par un ministre ne constitue pas une conclusion d’enquête.",
+    "angleNote": "Les médias généralistes privilégient le bilan, les dégâts et les secours ; les récits de fond interrogent l’industrie de défense et la proximité des habitations. Des responsables politiques français expriment leur solidarité. Le corpus converge sur la gravité du drame, avec des différences de cadrage sur la prévention ; il ne documente pas de responsabilité déjà établie.",
+    "id": 416,
+    "endAt": null,
+    "created_at": "2026-12-12T21:19:11.039Z",
+    "updatedAt": "2026-12-12T21:19:11.039Z",
+    "review_import_id": "review-2026-12-12-serbie-explosions"
+  },
+  {
+    "startAt": "2026-12-12",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Belgique : De Wever démissionne, son gouvernement reste chargé des affaires courantes",
+    "slug": "belgique-budget-demission-decembre-2026",
+    "summary": "Le roi Philippe accepte le 12 décembre la démission de Bart De Wever après l’échec des négociations budgétaires entre les cinq partis de sa coalition. Le gouvernement est chargé des affaires courantes. Les désaccords portent notamment sur l’équilibre entre économies et recettes ; la démission ne signifie donc pas la disparition de toute administration ou de tout exécutif.",
+    "angleNote": "La presse généraliste insiste sur l’impasse de la coalition et la continuité institutionnelle. Les récits économiques soulignent la dette et les efforts budgétaires ; d’autres cadrages mettent en avant les réformes sociales contestées. Le clivage concerne la répartition des efforts et la capacité à gouverner, sans réduire la crise à une seule opposition linguistique.",
+    "id": 417,
+    "endAt": null,
+    "created_at": "2026-12-12T21:19:11.039Z",
+    "updatedAt": "2026-12-12T21:19:11.039Z",
+    "review_import_id": "review-2026-12-12-belgique-budget-demission"
+  },
+  {
+    "startAt": "2026-12-10",
+    "category": "politique",
+    "editorialStatus": "published",
+    "title": "Cyberattaque au Trésor : plusieurs services mis hors ligne à titre préventif",
+    "slug": "tresor-cyberattaque-decembre-2026",
+    "summary": "Bercy rend publique le 12 décembre une cyberattaque contre la direction générale du Trésor, survenue dans la nuit du 9 au 10. Plusieurs services sont mis hors ligne pendant les investigations ; une faille liée à un logiciel Microsoft est évoquée. Cet incident est distinct des intrusions antérieures à la DGFIP et de sa mise en demeure par la Cnil.",
+    "angleNote": "Les médias généralistes rapprochent l’incident des alertes répétées sur la sécurité de Bercy. La presse spécialisée insiste sur la faille et les mesures de défense. Les publications convergent sur l’enjeu de protection des systèmes publics ; l’absence de bilan complet interdit d’affirmer un vol de données ou d’attribuer l’attaque à un État.",
+    "id": 418,
+    "endAt": null,
+    "created_at": "2026-12-12T21:19:11.039Z",
+    "updatedAt": "2026-12-12T21:19:11.039Z",
+    "review_import_id": "review-2026-12-12-tresor-cyberattaque"
+  },
+  {
+    "startAt": "2026-12-12",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Carles Puigdemont revient en Catalogne et appelle à relancer l’indépendantisme",
+    "slug": "puigdemont-retour-decembre-2026",
+    "summary": "Carles Puigdemont revient à Barcelone le 12 décembre, après neuf ans passés principalement en Belgique à la suite de la tentative de sécession catalane de 2017. Accueilli par des partisans et au Parlement régional, il appelle à relancer l’indépendantisme. Son retour après l’évolution de sa situation judiciaire ne vaut ni nouveau référendum autorisé ni majorité politique acquise.",
+    "angleNote": "Les soutiens indépendantistes présentent le retour comme un symbole de persévérance. Les médias généralistes et internationaux interrogent aussi l’affaiblissement du mouvement et le contexte politique espagnol. Le contraste porte sur l’élan symbolique et les rapports de force réels ; le corpus ne permet pas de parler au nom de tous les Catalans.",
+    "id": 419,
+    "endAt": null,
+    "created_at": "2026-12-12T21:19:11.039Z",
+    "updatedAt": "2026-12-12T21:19:11.039Z",
+    "review_import_id": "review-2026-12-12-puigdemont-retour"
+  },
+  {
+    "startAt": "2026-12-12",
+    "category": "politique",
+    "editorialStatus": "published",
+    "title": "Présidentielle : Natacha Polony défend le bien commun lors de son premier meeting",
+    "slug": "polony-premier-meeting-decembre-2026",
+    "summary": "Natacha Polony réunit ses soutiens le 12 décembre à Paris pour son premier meeting présidentiel. La candidate souverainiste défend le bien commun, la nation et une critique de la primauté du marché. Son équipe revendique plus de 300 parrainages ; ce chiffre déclaré et la fréquentation du meeting ne signifient pas que sa candidature soit déjà officiellement validée.",
+    "angleNote": "Les récits généralistes mettent en avant la souveraineté et la critique du libéralisme économique. Un reportage souligne la présence de déçus de la droite comme de la gauche. Le corpus décrit surtout la proposition de la candidate et ses soutiens, sans débat contradictoire assez fourni pour conclure à un rassemblement durable de ces électorats.",
+    "id": 420,
+    "endAt": null,
+    "created_at": "2026-12-12T21:19:11.039Z",
+    "updatedAt": "2026-12-12T21:19:11.039Z",
+    "review_import_id": "review-2026-12-12-polony-premier-meeting"
+  },
+  {
+    "startAt": "2026-12-11",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Une attaque visant une mosquée à Milwaukee fait un mort et un blessé",
+    "slug": "milwaukee-mosquee-decembre-2026",
+    "summary": "Le 11 décembre, un tireur de 19 ans portant une croix gammée tue une personne et en blesse une autre devant le Centre islamique Dawah à Milwaukee. Un témoin armé l’abat. La police décrit une attaque visant la communauté musulmane ; des écrits racistes sont examinés. L’enquête doit préciser son parcours et ses éventuels liens, au-delà des premiers éléments établis.",
+    "angleNote": "Les médias généralistes insistent sur le ciblage antimusulman et les références néonazies. Des voix françaises de gauche dénoncent les violences suprémacistes et rapprochent Milwaukee de Trappes ; d’autres récits privilégient l’enquête et l’intervention du témoin. Le corpus converge sur la condamnation, sans démontrer de lien opérationnel entre les deux attaques.",
+    "id": 421,
+    "endAt": null,
+    "created_at": "2026-12-12T21:19:11.039Z",
+    "updatedAt": "2026-12-12T21:19:11.039Z",
+    "review_import_id": "review-2026-12-12-milwaukee-mosquee"
+  },
+  {
+    "startAt": "2026-12-12",
+    "category": "environnement",
+    "editorialStatus": "published",
+    "title": "DPE : les changements de calcul font sortir des logements de la catégorie des passoires",
+    "slug": "dpe-reclassements-decembre-2026",
+    "summary": "Un décompte de l’AFP à partir de données officielles estime que les réformes du DPE de 2024 à 2027 feront sortir 1,15 million de résidences principales des classes F et G. Les petits logements et le chauffage électrique sont particulièrement concernés. Un reclassement dû au mode de calcul ne signifie pas, à lui seul, qu’une rénovation ou une baisse de consommation ait eu lieu.",
+    "angleNote": "Les médias retenus privilégient les effets sur le nombre de passoires et le parc locatif. Leur mise en contexte distingue assouplissement des règles et amélioration physique des bâtiments. La tension entre indicateur administratif et performance réelle est centrale ; le corpus ne suffit pas à attribuer un avis unanime aux propriétaires, locataires ou professionnels.",
+    "id": 422,
+    "endAt": null,
+    "created_at": "2026-12-12T21:19:11.039Z",
+    "updatedAt": "2026-12-12T21:19:11.039Z",
+    "review_import_id": "review-2026-12-12-dpe-reclassements"
+  },
+  {
+    "startAt": "2026-12-11",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Aux États-Unis, le Congrès vote un financement provisoire pour éviter le shutdown",
+    "slug": "budget-americain-accord-decembre-2026",
+    "summary": "Le Congrès américain adopte un texte prolongeant le financement fédéral jusqu’en mars 2027, afin d’éviter une paralysie avant Noël. Les publications du 12 décembre relatent le compromis et les étapes de promulgation. Le financement provisoire ne constitue pas un budget annuel complet et ne comprend pas toutes les aides supplémentaires demandées après les catastrophes climatiques.",
+    "angleNote": "Les comptes rendus généralistes mettent en avant la continuité des services et le compromis parlementaire. Le reportage international donne aussi la parole aux sinistrés privés de nouvelles aides à la reconstruction. Le contraste oppose soulagement institutionnel et besoins sociaux non couverts, sans permettre de considérer toutes les dépenses comme définitivement arbitrées.",
+    "id": 423,
+    "endAt": null,
+    "created_at": "2026-12-12T21:19:11.039Z",
+    "updatedAt": "2026-12-12T21:19:11.039Z",
+    "review_import_id": "review-2026-12-12-budget-americain-accord"
   }
 ]
