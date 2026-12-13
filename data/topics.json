@@ -119,7 +119,7 @@
     "startAt": "2026-11-08T00:00:00.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-12T21:19:11.039Z",
+    "updatedAt": "2026-12-13T21:17:11.015Z",
     "review_import_id": "review-2026-11-15-cnews-petition",
     "category": "medias",
     "editorialStatus": "published"
@@ -209,15 +209,15 @@
     "editorialStatus": "published"
   },
   {
-    "title": "Mobilisation de la jeunesse : annonces gouvernementales et désaccords sur la poursuite du mouvement",
+    "title": "Mobilisation lycéenne : nouvelle interdiction des rassemblements près de seize lycées parisiens",
     "slug": "mobilisations-vie-chere-14-17-novembre-2026",
-    "summary": "Le 12 décembre, des lycéens réunis à Paris affirment vouloir poursuivre la mobilisation malgré les annonces gouvernementales et les inquiétudes pour le baccalauréat. Des rendez-vous sont annoncés les 17 et 19 décembre. Le mouvement porte notamment sur Parcoursup et le tri social ; les appels relayés en ligne ne constituent pas un décompte de participants effectifs.",
-    "angleNote": "Le gouvernement et les cadrages sécuritaires défendent les sanctions contre les violences. La presse sociale et indépendante souligne la répression et l’apprentissage politique des jeunes ; des récits généralistes interrogent l’accalmie après les annonces. Le clivage est marqué sur l’ordre scolaire et la légitimité de la mobilisation, sans attribuer à tous les élèves les actes d’une partie d’entre eux.",
+    "summary": "Un arrêté interdit les rassemblements non déclarés à proximité de seize lycées parisiens du 14 au 18 décembre. La préfecture invoque des troubles à l’ordre public ; l’Unef annonce sa contestation. Le mouvement lycéen, notamment contre Parcoursup et le tri social, se poursuit après les annonces gouvernementales. Cette mesure est distincte d’une interdiction générale de manifester dans Paris.",
+    "angleNote": "Les autorités et les cadrages sécuritaires défendent la prévention des violences et les sanctions. Les organisations mobilisées et la presse sociale mettent en avant la liberté de manifester et les revendications scolaires. Le clivage est marqué sur l’ordre public et les droits des jeunes, sans assimiler tous les élèves aux actes violents rapportés autour de certains établissements.",
     "id": 17,
     "startAt": "2026-11-08T08:37:24.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-12T21:19:11.039Z",
+    "updatedAt": "2026-12-13T21:17:11.015Z",
     "review_import_id": "review-2026-11-15-mobilisation-novembre",
     "category": "social",
     "editorialStatus": "published"
@@ -1252,14 +1252,14 @@
     "startAt": "2026-11-18T00:00:00.000Z",
     "category": "politique",
     "editorialStatus": "published",
-    "title": "Présidentielle à gauche : accord annoncé entre écologistes et LFI, avant le vote des adhérents",
+    "title": "Les écologistes valident à 67 % leur ralliement à Mélenchon, malgré des départs",
     "slug": "alliance-gauche-novembre-2026",
-    "summary": "Les adhérents écologistes votent du 10 au 13 décembre sur l’accord de coalition conclu avec LFI pour la présidentielle. Le projet prévoit un soutien à Jean-Luc Mélenchon et des engagements communs, mais suscite des réserves dans le parti. Le vote s’inscrit dans une gauche divisée entre plusieurs candidatures ; l’accord des directions ne remplace pas l’approbation militante.",
-    "angleNote": "Une partie des écologistes défend l’union pour peser électoralement et obtenir des engagements ; d’autres expriment leur malaise sur la stratégie et les divergences politiques. La presse décrit aussi les enjeux financiers et de candidatures. Le clivage traverse le parti lui-même : une préférence de dirigeants ne vaut ni vote acquis ni adhésion unanime de la gauche.",
+    "summary": "Le 13 décembre, les adhérents écologistes approuvent à 67 % l’accord avec LFI pour soutenir Jean-Luc Mélenchon à la présidentielle, avec une participation annoncée de 75 %. Marine Tondelier renonce à sa candidature et défend l’union. Des opposants internes maintiennent leurs réserves ; Pierre Hurmic annonce son départ du parti. Le vote majoritaire ne signifie pas une adhésion unanime.",
+    "angleNote": "Les soutiens écologistes et insoumis valorisent l’union face à la droite et à l’extrême droite. Des écologistes dissidents craignent l’effacement de leur autonomie et contestent les divergences de fond ; à droite, le ralliement est décrit comme un reniement. Le clivage traverse donc aussi le parti écologiste, au-delà de l’opposition entre familles politiques.",
     "id": 91,
     "endAt": null,
     "created_at": "2026-11-20T01:43:56.246Z",
-    "updatedAt": "2026-12-12T21:19:11.039Z",
+    "updatedAt": "2026-12-13T21:17:11.015Z",
     "review_import_id": "review-2026-11-20-alliance-gauche"
   },
   {
@@ -1979,15 +1979,15 @@
   {
     "category": "politique",
     "editorialStatus": "published",
-    "title": "Présidentielle 2027 : nouvelles consultations sur un calendrier toujours contesté",
+    "title": "Présidentielle 2027 : nouvelle réunion de consultation sur les dates le 15 décembre",
     "slug": "calendrier-presidentielle-novembre-2026",
-    "summary": "Le 9 décembre, Emmanuel Macron demande de nouvelles consultations sur les dates de la présidentielle de 2027. Le calendrier des 18 avril et 2 mai est contesté en raison du 1er-Mai ; une option aux 11 et 25 avril est discutée. Laurent Nuñez prévoit une décision au plus tard fin janvier ou début février. La réouverture des échanges ne vaut pas adoption d’un nouveau calendrier.",
-    "angleNote": "Le candidat de droite présente le calendrier comme un risque pour la sincérité du scrutin. La presse généraliste et les chaînes d’information reprennent son argumentation, avec une place variable donnée au contexte de campagne. Le corpus documente surtout cette contestation ; il ne contient pas assez de réponses pour attribuer une opposition unanime à l’ensemble de ses concurrents.",
+    "summary": "Laurent Nuñez doit réunir le 15 décembre les équipes de campagne pour une nouvelle consultation sur les dates de la présidentielle de 2027. Le calendrier des 18 avril et 2 mai est contesté, notamment en raison du 1er-Mai ; une option aux 11 et 25 avril est discutée. La réunion annoncée le 13 décembre ne vaut pas changement adopté des dates du scrutin.",
+    "angleNote": "Les contestataires du calendrier mettent en avant la participation et la sincérité du scrutin. Les médias généralistes et les chaînes d’information décrivent la reprise des consultations et les contraintes du calendrier. Le corpus documente surtout ce débat d’organisation électorale ; il ne permet pas de présenter tous les candidats comme unis derrière une même solution.",
     "id": 143,
     "startAt": "2026-11-22T09:31:44.000Z",
     "endAt": null,
     "created_at": "2026-11-25T02:17:44.297Z",
-    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-13T21:17:11.015Z",
     "review_import_id": "review-2026-11-25-calendrier-presidentielle"
   },
   {
@@ -2203,15 +2203,15 @@
   {
     "category": "international",
     "editorialStatus": "published",
-    "title": "Israël : la Knesset investit Gadi Eisenkot à la tête d’un gouvernement fragile",
+    "title": "Israël : le gouvernement Eisenkot affiche une ouverture diplomatique, sous contestation",
     "slug": "coalition-israel-novembre-2026",
-    "summary": "Le 10 décembre, la Knesset accorde sa confiance au gouvernement de Gadi Eisenkot par 58 voix contre 50, les autres députés étant absents ou s’abstenant. L’ancien chef d’état-major succède à Benyamin Netanyahou avec une coalition hétérogène. Le vote concrétise l’alternance, sans effacer les désaccords internes ni garantir une majorité stable sur chaque texte.",
-    "angleNote": "Les médias soulignent à la fois la fin du gouvernement Netanyahu et la fragilité de ses successeurs. Les soutiens de la coalition promettent de réduire les fractures internes ; ses adversaires contestent ses alliances. Les reportages régionaux interrogent la portée réelle du changement pour les Palestiniens et le Liban, sans assimiler alternance et rupture déjà acquise.",
+    "summary": "Le 13 décembre, le nouveau gouvernement de Gadi Eisenkot multiplie les signaux diplomatiques et reconnaît la gravité des souffrances à Gaza. Ursula von der Leyen se dit prête à relancer les relations entre l’Union européenne et Israël. Des manifestations de soutien et d’opposition ont lieu. L’alternance ne signifie pas que les combats ont cessé ni que la coalition dispose d’une majorité stable.",
+    "angleNote": "Les récits diplomatiques soulignent la possibilité d’un nouveau départ avec les partenaires européens. Une partie de la presse insiste sur l’écart entre les déclarations d’ouverture et la poursuite des violences à Gaza ; les opposants israéliens contestent la coalition. Le clivage porte sur la portée réelle de l’alternance, davantage que sur une rupture déjà accomplie.",
     "id": 159,
     "startAt": "2026-11-26T17:02:09.000Z",
     "endAt": null,
     "created_at": "2026-11-27T02:28:50.757Z",
-    "updatedAt": "2026-12-12T21:19:11.039Z",
+    "updatedAt": "2026-12-13T21:17:11.015Z",
     "review_import_id": "review-2026-11-27-coalition-israel"
   },
   {
@@ -2428,14 +2428,14 @@
     "startAt": "2026-11-29T00:00:00.000Z",
     "category": "politique",
     "editorialStatus": "published",
-    "title": "Budgets 2027 : premières censures rejetées, nouveaux 49.3 et arbitrages",
+    "title": "Budgets 2027 : arbitrages sur les économies et défense du recours au 49.3",
     "slug": "budget-etat-2027-novembre-2026",
-    "summary": "Le 12 décembre, Roland Lescure précise que plus de la moitié des quatre milliards d’euros d’économies supplémentaires annoncées pour 2027 reposeront sur l’État et ses opérateurs. Les groupes parlementaires contestent ou défendent les arbitrages, après de nouveaux 49.3. La séquence de censure continue ; ces annonces ne signifient pas l’adoption définitive de tous les budgets.",
-    "angleNote": "L’exécutif met en avant la maîtrise du déficit et le risque financier. Les critiques parlementaires discutent la répartition des coupes et les concessions accordées ; des analyses contestent aussi l’idée d’une crise déjà écartée. Le désaccord porte sur la crédibilité des prévisions et l’équité de l’effort, sans bloc d’opposition homogène sur chaque mesure.",
+    "summary": "Le 13 décembre, le gouvernement défend ses arbitrages budgétaires et le recours au 49.3. Plus de la moitié des quatre milliards d’euros d’économies supplémentaires annoncées doivent reposer sur l’État et ses opérateurs. Des suppressions de postes sont détaillées dans les publications. L’adoption de certains textes ne signifie pas que l’ensemble du parcours budgétaire soit définitivement achevé.",
+    "angleNote": "L’exécutif présente la stabilisation financière et la continuité budgétaire comme des conditions d’une campagne sereine. Les critiques parlementaires et les analyses économiques interrogent la répartition des coupes, les concessions et la crédibilité des prévisions. Le désaccord porte sur l’équité de l’effort et la méthode de gouvernement, sans opposition homogène sur chaque mesure.",
     "id": 175,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-12-12T21:19:11.039Z",
+    "updatedAt": "2026-12-13T21:17:11.015Z",
     "review_import_id": "review-2026-11-30-budget-etat-2027"
   },
   {
@@ -3303,7 +3303,7 @@
     "startAt": "2026-12-03T08:47:18.000Z",
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-12T21:19:11.039Z",
+    "updatedAt": "2026-12-13T21:17:11.015Z",
     "review_import_id": "review-2026-12-04-peages"
   },
   {
@@ -3359,7 +3359,7 @@
     "startAt": "2026-12-01T12:01:40.000Z",
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-13T21:17:11.015Z",
     "review_import_id": "review-2026-12-04-vote-16-ans"
   },
   {
@@ -3807,7 +3807,7 @@
     "id": 273,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-12T21:19:11.039Z",
+    "updatedAt": "2026-12-13T21:17:11.015Z",
     "review_import_id": "review-2026-12-05-malm-expulsion"
   },
   {
@@ -4101,7 +4101,7 @@
     "startAt": "2026-12-04T06:00:00.000Z",
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-13T21:17:11.015Z",
     "review_import_id": "review-2026-12-05-jouets-ia"
   },
   {
@@ -4122,14 +4122,14 @@
     "startAt": "2026-12-05T00:00:00.000Z",
     "category": "politique",
     "editorialStatus": "published",
-    "title": "Yaël Braun-Pivet propose une refonte des institutions et la suppression du 49.3",
+    "title": "Yaël Braun-Pivet défend une refonte institutionnelle et davantage de participation citoyenne",
     "slug": "braunpivet-institutions-decembre-2026",
-    "summary": "Le 5 décembre, Yaël Braun-Pivet présente vingt-cinq propositions de réforme des institutions, dont la suppression du 49.3, davantage de proportionnelle et un vote de confiance obligatoire. Elles visent à modifier les relations entre gouvernement et Parlement. Il s’agit de propositions de débat et de campagne, qui n’ont pas encore changé la Constitution ni les règles applicables.",
-    "angleNote": "La présidence de l’Assemblée met en avant le rééquilibrage des pouvoirs et la recherche de compromis. La presse politique et les chaînes d’information soulignent la portée des changements proposés dans un Parlement fragmenté. Les publications retenues documentent surtout ce plaidoyer institutionnel ; elles ne permettent pas encore de décrire un affrontement constitué sur chaque mesure.",
+    "summary": "Après ses propositions du 5 décembre, Yaël Braun-Pivet défend le 13 décembre un vote de confiance obligatoire pour le Premier ministre et la fin du 49.3. Elle propose aussi davantage de conventions citoyennes et une commission des pétitions à l’Assemblée. Ces changements visent les rapports entre citoyens, Parlement et gouvernement ; ils n’ont pas encore modifié les règles constitutionnelles.",
+    "angleNote": "La présidence de l’Assemblée met en avant le compromis parlementaire et une participation citoyenne mieux articulée à la décision. Les médias politiques décrivent la portée des propositions dans un Parlement fragmenté. Les nouvelles prises de parole précisent ce plaidoyer ; elles ne suffisent pas à établir un affrontement constitué sur chacune des mesures.",
     "id": 296,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-06T21:29:42.183Z",
+    "updatedAt": "2026-12-13T21:17:11.015Z",
     "review_import_id": "review-2026-12-05-braunpivet-institutions"
   },
   {
@@ -4332,14 +4332,14 @@
     "startAt": "2026-12-06T00:00:00.000Z",
     "category": "politique",
     "editorialStatus": "published",
-    "title": "David Lisnard : percée dans les sondages, ralliements et critiques du programme",
+    "title": "À Lyon, David Lisnard lance son meeting de campagne et durcit son programme",
     "slug": "lisnard-campagne-decembre-2026",
-    "summary": "À la veille de son meeting lyonnais du 13 décembre, David Lisnard bénéficie de nouveaux sondages et réactions à son programme. Édouard Philippe l’appelle à débattre. Le média Vert affirme que ses demandes d’accréditation ont été refusées par l’équipe de campagne. Intentions de vote, fréquentation attendue et accès de la presse restent des enjeux distincts, sans résultat électoral acquis.",
-    "angleNote": "Les soutiens libéraux valorisent la rupture réformatrice ; des critiques contestent ses propositions sociales et sécuritaires. La presse interroge aussi les réseaux militants et les rapports de force à droite. Une rédaction écologique dénonce un refus d’accès au meeting. Ces axes se superposent, sans que toute critique du candidat implique une même préférence électorale.",
+    "summary": "Le 13 décembre à Lyon, David Lisnard tient un grand meeting de campagne et défend une rupture économique et sécuritaire. Ses propositions concernent notamment la durée du travail, les retraites et les fonctions de l’État. L’événement suscite des réactions de ses adversaires sur le programme et ses références. Les chiffres d’affluence revendiqués ou contestés ne sont pas un résultat électoral.",
+    "angleNote": "Les soutiens libéraux valorisent la réduction des contraintes et la rupture réformatrice. Des responsables de gauche et du centre contestent les conséquences sociales et le rôle attribué au droit ; des voix écologistes et insoumises critiquent aussi les références du discours. Le clivage est marqué sur le modèle de société, sans réduire les critiques à une seule coalition.",
     "id": 311,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-12T21:19:11.039Z",
+    "updatedAt": "2026-12-13T21:17:11.015Z",
     "review_import_id": "review-2026-12-06-lisnard-campagne"
   },
   {
@@ -4549,7 +4549,7 @@
     "id": 326,
     "endAt": null,
     "created_at": "2026-12-07T21:19:11.991Z",
-    "updatedAt": "2026-12-12T21:19:11.039Z",
+    "updatedAt": "2026-12-13T21:17:11.015Z",
     "review_import_id": "review-2026-12-07-saxe-anhalt"
   },
   {
@@ -4612,14 +4612,14 @@
     "startAt": "2026-12-06T00:00:00.000Z",
     "category": "justice",
     "editorialStatus": "published",
-    "title": "Mort de Valentin à Nîmes : enquête judiciaire et réactions politiques",
+    "title": "Mort de Valentin à Nîmes : une marche interdite se tient, l’enquête se poursuit",
     "slug": "valentin-nimes-decembre-2026",
-    "summary": "Le 12 décembre, le parquet de Nîmes indique que les investigations ne permettent pas, à ce stade, de retenir un mobile raciste dans la mort de Valentin. Deux personnes restent mises en examen et détenues. La préfecture interdit un rassemblement annoncé en hommage à la victime. L’état actuel de l’enquête doit être distingué des affirmations politiques sur les causes du meurtre.",
-    "angleNote": "Les hommages et prises de parole politiques relient le drame à la violence et à la sécurité. Certaines interprétations lui prêtent un mobile raciste, que le parquet ne retient pas au vu des investigations actuelles. Le contraste oppose donc récit militant et état judiciaire du dossier ; il ne permet ni de clore toutes les hypothèses, ni de généraliser la culpabilité à un groupe.",
+    "summary": "Le 13 décembre, plusieurs centaines de personnes participent à Nîmes à un rassemblement interdit en hommage à Valentin, tué au couteau une semaine plus tôt. Le maire indique que sa famille ne cautionnait pas cette manifestation. Le parquet a précisé la veille que les investigations ne permettaient pas de retenir un mobile raciste à ce stade ; deux personnes restent mises en examen.",
+    "angleNote": "Les groupes d’ultradroite mobilisés présentent le rassemblement comme un hommage et une dénonciation de la violence. Les autorités et les récits généralistes insistent sur l’interdiction, le souhait de la famille et l’état de l’enquête. Le désaccord porte sur l’appropriation politique du drame ; les interprétations militantes ne remplacent pas les constatations judiciaires.",
     "id": 331,
     "endAt": null,
     "created_at": "2026-12-07T21:19:11.991Z",
-    "updatedAt": "2026-12-12T21:19:11.039Z",
+    "updatedAt": "2026-12-13T21:17:11.015Z",
     "review_import_id": "review-2026-12-07-valentin-nimes"
   },
   {
@@ -4745,7 +4745,7 @@
     "id": 340,
     "endAt": null,
     "created_at": "2026-12-08T23:27:36.749Z",
-    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-13T21:17:11.015Z",
     "review_import_id": "review-2026-12-08-droits-ligue1"
   },
   {
@@ -4913,7 +4913,7 @@
     "startAt": "2026-12-08T09:55:32.000Z",
     "endAt": null,
     "created_at": "2026-12-08T23:27:36.749Z",
-    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-13T21:17:11.015Z",
     "review_import_id": "review-2026-12-08-liang-newyork"
   },
   {
@@ -4969,7 +4969,7 @@
     "id": 356,
     "endAt": null,
     "created_at": "2026-12-09T21:16:29.042Z",
-    "updatedAt": "2026-12-12T21:19:11.039Z",
+    "updatedAt": "2026-12-13T21:17:11.015Z",
     "review_import_id": "review-2026-12-09-ginette-kolinka"
   },
   {
@@ -5095,7 +5095,7 @@
     "id": 365,
     "endAt": null,
     "created_at": "2026-12-09T21:16:29.042Z",
-    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-13T21:17:11.015Z",
     "review_import_id": "review-2026-12-09-maprimerenov-2027"
   },
   {
@@ -5347,7 +5347,7 @@
     "id": 383,
     "endAt": null,
     "created_at": "2026-12-10T21:17:17.020Z",
-    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-13T21:17:11.015Z",
     "review_import_id": "review-2026-12-10-tf1-m6"
   },
   {
@@ -5368,14 +5368,14 @@
     "startAt": "2026-12-10",
     "category": "politique",
     "editorialStatus": "published",
-    "title": "Macron appelle les armées à accélérer leur transformation par l’IA",
+    "title": "Les armées françaises accélèrent leurs projets d’intelligence artificielle et de robotisation",
     "slug": "armee-intelligence-artificielle-decembre-2026",
-    "summary": "Le 10 décembre, à l’École de guerre, Emmanuel Macron présente l’intelligence artificielle et la robotisation comme une transformation majeure des conflits. Il appelle à accélérer les investissements et la coopération européenne, notamment autour des capacités souveraines. Il promet un contrôle humain approprié ; le discours ne vaut pas adoption d’un nouveau budget.",
-    "angleNote": "Les médias généralistes et les chaînes d’information rapprochent l’urgence technologique de la souveraineté européenne. Certains privilégient les drones et les armes autonomes, d’autres les capacités industrielles et le contrôle humain. Le corpus reprend surtout le cadrage présidentiel : il ne documente pas encore un débat contradictoire assez large sur ces choix.",
+    "summary": "Après le discours d’Emmanuel Macron à l’École de guerre le 10 décembre, le chef d’état-major de l’armée de Terre détaille ses priorités en matière d’IA et de robots. Il évoque notamment l’interopérabilité des systèmes français et alliés. Cette orientation concerne la transformation des capacités militaires ; elle ne constitue pas à elle seule une nouvelle programmation budgétaire adoptée.",
+    "angleNote": "Les récits généralistes et spécialisés rapprochent urgence technologique, souveraineté et coopération avec les alliés. Les responsables militaires présentent l’interopérabilité comme un enjeu opérationnel, tandis que le discours présidentiel promet un contrôle humain approprié. Le corpus expose surtout ces orientations institutionnelles, sans débat contradictoire assez large sur leurs limites.",
     "id": 385,
     "endAt": null,
     "created_at": "2026-12-10T21:17:17.020Z",
-    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-13T21:17:11.015Z",
     "review_import_id": "review-2026-12-10-armee-intelligence-artificielle"
   },
   {
@@ -5389,7 +5389,7 @@
     "id": 386,
     "endAt": null,
     "created_at": "2026-12-10T21:17:17.020Z",
-    "updatedAt": "2026-12-12T21:19:11.039Z",
+    "updatedAt": "2026-12-13T21:17:11.015Z",
     "review_import_id": "review-2026-12-10-sans-domicile-insee"
   },
   {
@@ -5445,7 +5445,7 @@
     "id": 390,
     "endAt": null,
     "created_at": "2026-12-10T21:17:17.020Z",
-    "updatedAt": "2026-12-12T21:19:11.039Z",
+    "updatedAt": "2026-12-13T21:17:11.015Z",
     "review_import_id": "review-2026-12-10-euro-numerique"
   },
   {
@@ -5578,14 +5578,14 @@
     "startAt": "2026-12-11",
     "category": "politique",
     "editorialStatus": "published",
-    "title": "Macron aux Antilles : bilan contesté et nouvelles annonces sur les services publics",
+    "title": "Aux Antilles, bilan présidentiel et propositions de campagne sur les services et l’autonomie",
     "slug": "macron-antilles-decembre-2026",
-    "summary": "Le 12 décembre, Emmanuel Macron inaugure le nouveau CHU de Guadeloupe et annonce une réunion à la mi-janvier sur l’eau potable, au cours de sa tournée antillaise. Il défend ses engagements sur les services publics et la sécurité. Présent en Martinique, Jean-Luc Mélenchon critique son bilan. Les annonces et inaugurations restent à distinguer de leurs effets durables sur le quotidien.",
-    "angleNote": "Le président met en avant les équipements livrés et les engagements à poursuivre. La gauche insoumise dénonce un bilan insuffisant et insiste sur les urgences sociales et le narcotrafic. Les reportages donnent aussi accès aux attentes et à la lassitude locale. Le clivage entre bilan et promesses est documenté, sans unanimité des habitants ni équivalence entre annonce et résultat.",
+    "summary": "Le 13 décembre, Emmanuel Macron termine sa tournée aux Antilles à Saint-Martin, neuf ans après Irma. Il met en avant la reconstruction et les investissements, tout en reconnaissant des insuffisances. En Martinique, des responsables de gauche défendent l’action contre la vie chère et une autonomie économique accrue. Bilan du mandat et propositions de campagne se croisent sans se confondre.",
+    "angleNote": "Le discours présidentiel valorise les réalisations et l’engagement de l’État. Les publications de gauche insistent sur la vie chère, l’autonomie et les attentes sociales ; les reportages confrontent ces promesses aux situations locales. Le contraste concerne les réponses publiques et le degré d’autonomie, sans permettre d’attribuer une préférence commune à tous les habitants des Antilles.",
     "id": 400,
     "endAt": null,
     "created_at": "2026-12-11T21:12:21.445Z",
-    "updatedAt": "2026-12-12T21:19:11.039Z",
+    "updatedAt": "2026-12-13T21:17:11.015Z",
     "review_import_id": "review-2026-12-11-macron-antilles"
   },
   {
@@ -5641,7 +5641,7 @@
     "id": 404,
     "endAt": null,
     "created_at": "2026-12-11T21:12:21.445Z",
-    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-13T21:17:11.015Z",
     "review_import_id": "review-2026-12-11-onu-nusseibeh"
   },
   {
@@ -5683,7 +5683,7 @@
     "id": 407,
     "endAt": null,
     "created_at": "2026-12-11T21:12:21.445Z",
-    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-13T21:17:11.015Z",
     "review_import_id": "review-2026-12-11-taxes-tabac-ue"
   },
   {
@@ -5788,28 +5788,28 @@
     "startAt": "2026-12-12",
     "category": "politique",
     "editorialStatus": "published",
-    "title": "À Mayotte, Marine Le Pen met l’immigration au centre d’un accueil contrasté",
+    "title": "À Mayotte, Marine Le Pen met en avant identité et immigration, l’accueil fait débat",
     "slug": "le-pen-mayotte-decembre-2026",
-    "summary": "Marine Le Pen entame le 12 décembre un déplacement de campagne à Mayotte, deux ans après le cyclone Chido. Elle lie développement, sécurité et lutte contre l’immigration irrégulière, tout en critiquant les Comores. Des soutiens l’accueillent à l’aéroport, mais des opposants dénoncent aussi sa présence. Ses précédents scores ne permettent pas de présenter l’île comme unanimement acquise.",
-    "angleNote": "La candidate et ses soutiens font de la sécurité et de l’immigration des conditions du redressement. Des opposants dénoncent la xénophobie ; les reportages soulignent aussi la reconstruction et les services publics. Le clivage est documenté sur les causes des difficultés et les réponses proposées, tandis que les récits médiatiques diffèrent dans la place donnée aux contestataires.",
+    "summary": "En déplacement à Mayotte les 12 et 13 décembre, Marine Le Pen défend la lutte contre l’immigration irrégulière, la sécurité et son projet pour l’île. Ses messages et les reportages mettent aussi en avant la jeunesse et les traditions locales. Des soutiens l’accueillent, mais des opposants contestent sa venue. La place donnée à cette contestation dans les récits médiatiques suscite des réactions.",
+    "angleNote": "La candidate et ses soutiens placent l’identité, la sécurité et l’immigration au centre du redressement. Des opposants dénoncent la xénophobie ; les reportages soulignent aussi les besoins de reconstruction et de services publics. Le désaccord porte sur les causes des difficultés et sur le récit de l’accueil, sans présenter Mayotte comme un bloc politique unanime.",
     "id": 415,
     "endAt": null,
     "created_at": "2026-12-12T21:19:11.039Z",
-    "updatedAt": "2026-12-12T21:19:11.039Z",
+    "updatedAt": "2026-12-13T21:17:11.015Z",
     "review_import_id": "review-2026-12-12-le-pen-mayotte"
   },
   {
     "startAt": "2026-12-12",
     "category": "international",
     "editorialStatus": "published",
-    "title": "Explosions à Barič : lourd bilan humain et questions sur la sécurité industrielle",
+    "title": "Barič : le bilan des explosions passe à quatorze morts, les causes restent à établir",
     "slug": "serbie-explosions-decembre-2026",
-    "summary": "Dans la nuit du 11 au 12 décembre, des explosions ravagent l’usine Prva Iskra à Barič, près de Belgrade. Les autorités serbes annoncent au moins onze morts et plus de 1 600 blessés, un bilan provisoire, ainsi que des évacuations et trois jours de deuil national. Les causes restent à établir ; l’hypothèse de sabotage évoquée par un ministre ne constitue pas une conclusion d’enquête.",
-    "angleNote": "Les médias généralistes privilégient le bilan, les dégâts et les secours ; les récits de fond interrogent l’industrie de défense et la proximité des habitations. Des responsables politiques français expriment leur solidarité. Le corpus converge sur la gravité du drame, avec des différences de cadrage sur la prévention ; il ne documente pas de responsabilité déjà établie.",
+    "summary": "Le 13 décembre, le bilan des explosions de l’usine Prva Iskra à Barič, près de Belgrade, atteint au moins quatorze morts et environ 1 800 blessés, selon les publications recoupées. Les recherches et l’aide aux habitants se poursuivent pendant le deuil national. Les causes demeurent à établir ; les soupçons de sabotage relayés dans certains médias ne constituent pas une conclusion d’enquête.",
+    "angleNote": "Les médias généralistes et audiovisuels se concentrent sur les victimes, les dégâts et les secours. Des analyses interrogent la proximité des habitations, l’industrie d’armement et les implications diplomatiques d’un éventuel sabotage. Les messages politiques français expriment leur solidarité. Le corpus converge sur la gravité du drame, tout en laissant ses causes ouvertes.",
     "id": 416,
     "endAt": null,
     "created_at": "2026-12-12T21:19:11.039Z",
-    "updatedAt": "2026-12-12T21:19:11.039Z",
+    "updatedAt": "2026-12-13T21:17:11.015Z",
     "review_import_id": "review-2026-12-12-serbie-explosions"
   },
   {
@@ -5879,7 +5879,7 @@
     "id": 421,
     "endAt": null,
     "created_at": "2026-12-12T21:19:11.039Z",
-    "updatedAt": "2026-12-12T21:19:11.039Z",
+    "updatedAt": "2026-12-13T21:17:11.015Z",
     "review_import_id": "review-2026-12-12-milwaukee-mosquee"
   },
   {
@@ -5893,7 +5893,7 @@
     "id": 422,
     "endAt": null,
     "created_at": "2026-12-12T21:19:11.039Z",
-    "updatedAt": "2026-12-12T21:19:11.039Z",
+    "updatedAt": "2026-12-13T21:17:11.015Z",
     "review_import_id": "review-2026-12-12-dpe-reclassements"
   },
   {
@@ -5909,5 +5909,173 @@
     "created_at": "2026-12-12T21:19:11.039Z",
     "updatedAt": "2026-12-12T21:19:11.039Z",
     "review_import_id": "review-2026-12-12-budget-americain-accord"
+  },
+  {
+    "startAt": "2026-12-13",
+    "category": "economie",
+    "editorialStatus": "published",
+    "title": "Budget : le prélèvement envisagé sur les avoirs non réclamés suscite des critiques",
+    "slug": "avoirs-inactifs-decembre-2026",
+    "summary": "Le projet de budget 2027 prévoit un prélèvement exceptionnel sur des avoirs non réclamés conservés par la Caisse des dépôts. Les publications du 13 décembre décrivent un taux initial de 17 %, porté à 35 % dans un amendement sénatorial, avec remboursement prévu si un ayant droit se manifeste. Le dispositif reste lié au parcours budgétaire ; il ne concerne pas tous les comptes courants.",
+    "angleNote": "La télévision explique les comptes concernés et l’objectif de recettes ; la presse indépendante libérale dénonce une ponction qui évite de réduire les dépenses publiques. Le désaccord porte sur la légitimité de mobiliser temporairement cet argent et sur la protection des ayants droit. Ces publications ne suffisent pas à représenter les réactions de tous les épargnants.",
+    "id": 424,
+    "endAt": null,
+    "created_at": "2026-12-13T21:17:11.015Z",
+    "updatedAt": "2026-12-13T21:17:11.015Z",
+    "review_import_id": "review-2026-12-13-avoirs-inactifs"
+  },
+  {
+    "startAt": "2026-12-08",
+    "category": "economie",
+    "editorialStatus": "published",
+    "title": "Pierre Cazeneuve propose une 36e heure de travail pour financer la retraite par capitalisation",
+    "slug": "36-heures-capitalisation-decembre-2026",
+    "summary": "Une proposition de Pierre Cazeneuve vise à porter la durée légale du travail à 36 heures, avec rémunération et constitution d’une épargne retraite par capitalisation. Le député met en avant une hausse de salaire et une pension future complémentaire. Les montants annoncés reposent sur ses projections ; le texte n’est pas une réforme adoptée et ne garantit pas ces revenus.",
+    "angleNote": "La radio et la télévision détaillent la promesse de travailler davantage pour améliorer salaire et pension. La presse indépendante libérale approuve l’idée de capitalisation, mais critique le caractère obligatoire de l’heure et du placement. Le désaccord porte donc aussi sur le choix individuel et le mode de financement, au-delà d’un simple affrontement pour ou contre l’épargne retraite.",
+    "id": 425,
+    "endAt": null,
+    "created_at": "2026-12-13T21:17:11.015Z",
+    "updatedAt": "2026-12-13T21:17:11.015Z",
+    "review_import_id": "review-2026-12-13-36-heures-capitalisation"
+  },
+  {
+    "startAt": "2026-12-14",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "Riaumont : six religieux attendus au procès pour violences sur mineurs",
+    "slug": "riaumont-proces-decembre-2026",
+    "summary": "Six religieux de la communauté traditionaliste de Riaumont doivent comparaître les 14 et 15 décembre au tribunal correctionnel de Béthune pour des violences sur des enfants accueillis dans l’établissement. Après une longue instruction, le procès doit examiner les accusations et les arguments de la défense. Aucune condamnation dans cette procédure n’est acquise à ce stade.",
+    "angleNote": "La presse éditoriale et confessionnelle examine le fonctionnement d’une institution fermée et la protection des enfants. Le contraste oppose les récits de sévices et de traitements dégradants à la défense d’une éducation stricte. Les cadrages se rejoignent sur la nécessité d’examiner les responsabilités, sans substituer les récits du dossier au jugement à venir.",
+    "id": 426,
+    "endAt": null,
+    "created_at": "2026-12-13T21:17:11.015Z",
+    "updatedAt": "2026-12-13T21:17:11.015Z",
+    "review_import_id": "review-2026-12-13-riaumont-proces"
+  },
+  {
+    "startAt": "2026-12-13",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "Marion Wagon : un appel à débloquer le décret sur l’identification génétique des victimes",
+    "slug": "marion-wagon-adn-decembre-2026",
+    "summary": "Le 13 décembre, le père de Marion Wagon, disparue à Agen en 1996, demande à Emmanuel Macron de débloquer un décret permettant des comparaisons d’ADN dans les enquêtes non élucidées. Le président réclame aux ministères un point sur sa situation. Cette démarche porte sur un outil d’enquête ; elle ne signifie ni que le décret est publié ni que la disparition est résolue.",
+    "angleNote": "La télévision, la radio et la presse éditoriale convergent autour de l’attente de la famille et du blocage réglementaire invoqué. Les récits passent du témoignage individuel à la question des moyens publics consacrés aux affaires non élucidées. Le corpus ne documente pas de clivage partisan établi, ni de réponse juridique complète sur les motifs du délai.",
+    "id": 427,
+    "endAt": null,
+    "created_at": "2026-12-13T21:17:11.015Z",
+    "updatedAt": "2026-12-13T21:17:11.015Z",
+    "review_import_id": "review-2026-12-13-marion-wagon-adn"
+  },
+  {
+    "startAt": "2026-12-13",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "G20 à Miami : préparatifs sous tension autour de Trump, Poutine et de l’Ukraine",
+    "slug": "g20-miami-preparatifs-decembre-2026",
+    "summary": "Le 13 décembre, les dirigeants arrivent à Miami avant le G20 des 14 et 15 décembre, organisé sur le golf de Donald Trump. Le président américain annonce une participation de Vladimir Poutine par visioconférence. Volodymyr Zelensky, non invité, rappelle que la Russie a déclenché la guerre. Les différends commerciaux et la place de l’Ukraine dominent les préparatifs.",
+    "angleNote": "Les médias économiques détaillent les enjeux commerciaux ; une partie de la presse éditoriale critique le mélange entre diplomatie et intérêts privés. Les responsables ukrainiens contestent la réintégration de Moscou sans leur présence. Le clivage porte sur les règles de la négociation internationale, plutôt que sur un bilan du sommet encore à venir.",
+    "id": 428,
+    "endAt": null,
+    "created_at": "2026-12-13T21:17:11.015Z",
+    "updatedAt": "2026-12-13T21:17:11.015Z",
+    "review_import_id": "review-2026-12-13-g20-miami-preparatifs"
+  },
+  {
+    "startAt": "2026-12-13",
+    "category": "societe",
+    "editorialStatus": "published",
+    "title": "Plus de 170 écrivains demandent de distinguer les livres des productions générées par IA",
+    "slug": "ecrivains-ia-decembre-2026",
+    "summary": "Dans une tribune publiée le 13 décembre, plus de 170 écrivains et traducteurs demandent que les textes générés par intelligence artificielle soient identifiés et ne soient plus commercialisés sous l’appellation de livres. Leur appel concerne la création, le droit d’auteur et l’information du lecteur. Il s’agit d’une revendication collective, sans nouvelle interdiction légale acquise.",
+    "angleNote": "Les reprises généralistes insistent sur la transparence envers les lecteurs et la défense de la création humaine. La presse sociale développe aussi l’enjeu de la captation du patrimoine culturel par les entreprises numériques. Ces cadrages convergent ; les publications retenues ne documentent pas encore une réponse collective des plateformes ou des partisans de ces usages.",
+    "id": 429,
+    "endAt": null,
+    "created_at": "2026-12-13T21:17:11.015Z",
+    "updatedAt": "2026-12-13T21:17:11.015Z",
+    "review_import_id": "review-2026-12-13-ecrivains-ia"
+  },
+  {
+    "startAt": "2026-12-12",
+    "category": "politique",
+    "editorialStatus": "published",
+    "title": "Mort de Gérard Filoche : hommages à une figure de la gauche sociale",
+    "slug": "gerard-filoche-decembre-2026",
+    "summary": "Gérard Filoche, ancien inspecteur du travail, syndicaliste et figure de l’aile gauche du Parti socialiste, est mort le 12 décembre à 80 ans, selon sa famille. Des responsables de gauche et un média indépendant lui rendent hommage. Les publications reviennent sur ses engagements sociaux, ses combats politiques et son parcours après son départ du PS.",
+    "angleNote": "Dans les hommages politiques de gauche, la défense du monde du travail et la ténacité militante dominent. Les récits de presse replacent ces engagements dans un parcours partisan plus long ; une source indépendante relaie également le décès. Le corpus documente une convergence d’hommages, sans permettre d’en déduire une unanimité sur l’ensemble de son héritage politique.",
+    "id": 430,
+    "endAt": null,
+    "created_at": "2026-12-13T21:17:11.015Z",
+    "updatedAt": "2026-12-13T21:17:11.015Z",
+    "review_import_id": "review-2026-12-13-gerard-filoche"
+  },
+  {
+    "startAt": "2026-12-13",
+    "category": "politique",
+    "editorialStatus": "published",
+    "title": "Mont-Saint-Michel : le transfert de gestion acté, les syndicats inquiets",
+    "slug": "mont-saint-michel-gouvernance-decembre-2026",
+    "summary": "Un décret publié le 13 décembre transfère la gestion de l’abbaye et des remparts du Mont-Saint-Michel du Centre des monuments nationaux à l’établissement public dédié au site. La réforme met fin à une gestion partagée et est saluée par les élus normands et la direction. Les syndicats critiquent ce changement et s’inquiètent de ses conséquences pour le service public patrimonial.",
+    "angleNote": "Les récits généralistes et radiophoniques reprennent les arguments d’efficacité d’une gestion unifiée et les réserves syndicales. Le désaccord oppose les bénéfices organisationnels annoncés aux craintes pour les personnels et le patrimoine. Il s’agit d’un conflit documenté sur la gouvernance publique, sans preuve que tous les effets redoutés ou promis soient déjà réalisés.",
+    "id": 431,
+    "endAt": null,
+    "created_at": "2026-12-13T21:17:11.015Z",
+    "updatedAt": "2026-12-13T21:17:11.015Z",
+    "review_import_id": "review-2026-12-13-mont-saint-michel-gouvernance"
+  },
+  {
+    "startAt": "2026-12-13",
+    "category": "economie",
+    "editorialStatus": "published",
+    "title": "Duralex : un prêt public de quatre millions d’euros pour la relance de la verrerie",
+    "slug": "duralex-pret-decembre-2026",
+    "summary": "Un arrêté publié le 13 décembre prévoit un prêt de quatre millions d’euros de l’État à Duralex, via Bpifrance. La verrerie, reprise en octobre après un redressement judiciaire, prévoit de conserver 155 emplois sur son site du Loiret. Ce prêt s’inscrit dans un financement plus large de seize millions d’euros ; il ne s’agit pas d’une subvention ni d’une garantie de réussite industrielle.",
+    "angleNote": "La presse économique et les médias audiovisuels présentent surtout les moyens de la relance et les emplois conservés. Leurs récits convergent sur l’importance du soutien public à cette activité industrielle. Le corpus contient principalement des reprises d’annonce et d’agence : il ne permet pas de décrire un affrontement politique constitué sur le coût ou les conditions du prêt.",
+    "id": 432,
+    "endAt": null,
+    "created_at": "2026-12-13T21:17:11.015Z",
+    "updatedAt": "2026-12-13T21:17:11.015Z",
+    "review_import_id": "review-2026-12-13-duralex-pret"
+  },
+  {
+    "startAt": "2026-12-12",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Le Canada et l’Inde annoncent un accord de libre-échange après leur crise diplomatique",
+    "slug": "inde-canada-accord-decembre-2026",
+    "summary": "Le 12 décembre à Ottawa, Mark Carney et Narendra Modi annoncent la conclusion de négociations de libre-échange entre le Canada et l’Inde. Ils visent un doublement des échanges d’ici à 2030 et un rapprochement sécuritaire. L’annonce intervient après une grave crise diplomatique et des accusations d’ingérence ; elle ne signifie pas que toutes les nouvelles règles sont déjà applicables.",
+    "angleNote": "Les médias économiques soulignent la diversification canadienne face aux tensions avec Washington. Les reportages internationaux mettent aussi en regard la réconciliation et les accusations d’ingérence indienne. Les cadrages sont complémentaires : les publications consultées documentent davantage les promesses des gouvernements que les objections détaillées des secteurs concernés.",
+    "id": 433,
+    "endAt": null,
+    "created_at": "2026-12-13T21:17:11.015Z",
+    "updatedAt": "2026-12-13T21:17:11.015Z",
+    "review_import_id": "review-2026-12-13-inde-canada-accord"
+  },
+  {
+    "startAt": "2026-12-11",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "Juan Branco obtient un non-lieu ; les trois plaignantes font appel",
+    "slug": "branco-non-lieu-decembre-2026",
+    "summary": "Le 11 décembre, un juge d’instruction ordonne un non-lieu pour Juan Branco, poursuivi pour viols et agression sexuelle. Les trois plaignantes font appel. L’avocat et candidat déclaré à la présidentielle conteste les accusations depuis le début de la procédure. Cette décision n’est donc pas présentée comme une clôture définitive du dossier ; l’appel doit encore être examiné.",
+    "angleNote": "La presse indépendante et l’audiovisuel exposent la décision et la poursuite du contentieux en appel. La défense présente le non-lieu comme une restauration de l’honneur, tandis que les plaignantes le contestent par la voie judiciaire. Le contraste documenté est procédural et narratif ; le corpus ne permet pas d’attribuer une position collective aux milieux politiques ou féministes.",
+    "id": 434,
+    "endAt": null,
+    "created_at": "2026-12-13T21:17:11.015Z",
+    "updatedAt": "2026-12-13T21:17:11.015Z",
+    "review_import_id": "review-2026-12-13-branco-non-lieu"
+  },
+  {
+    "startAt": "2026-12-13",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Présidentielle en Transnistrie : un scrutin non reconnu dans une région séparatiste fragilisée",
+    "slug": "transnistrie-election-decembre-2026",
+    "summary": "Les habitants de Transnistrie sont appelés à élire leur président le 13 décembre. Cette région séparatiste de Moldavie, où stationnent des soldats russes, n’est pas reconnue comme État par la communauté internationale. Le scrutin intervient dans un contexte de dépendance envers Moscou et de fragilité régionale. Les publications retenues ne permettent pas encore d’en présenter un résultat définitif.",
+    "angleNote": "La radio internationale examine le poids concret d’une élection sans reconnaissance extérieure ; la presse éditoriale souligne son issue attendue et les fragilités du lien à Moscou. Les approches convergent sur le paradoxe institutionnel. Elles ne suffisent pas à comparer les positions de toute la population ni à transformer ce scrutin en reconnaissance de souveraineté.",
+    "id": 435,
+    "endAt": null,
+    "created_at": "2026-12-13T21:17:11.015Z",
+    "updatedAt": "2026-12-13T21:17:11.015Z",
+    "review_import_id": "review-2026-12-13-transnistrie-election"
   }
 ]
