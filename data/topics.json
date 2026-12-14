@@ -111,15 +111,15 @@
     "editorialStatus": "published"
   },
   {
-    "title": "CNews : manifestations pour « débrancher » la chaîne et controverse sur la censure",
+    "title": "CNews : 650 000 euros d’amendes et un communiqué imposés par l’Arcom",
     "slug": "petition-cnews-classee-assemblee-novembre-2026",
-    "summary": "Le 12 décembre, des manifestants demandent à l’Arcom de mettre fin à l’autorisation d’émettre de CNews, en dénonçant des discours racistes. Des rassemblements ont lieu à Paris et dans d’autres villes. Des responsables de droite y voient une demande de censure. Ces mobilisations et prises de position ne constituent pas une décision du régulateur de retirer la fréquence.",
-    "angleNote": "Les collectifs antiracistes et antifascistes invoquent la responsabilité des médias dans la diffusion de la haine. Des voix de droite défendent la liberté de la presse et dénoncent une logique de fermeture. Le clivage est marqué sur le rôle du régulateur et les limites du pluralisme ; les accusations de contribution à des violences restent à attribuer à leurs auteurs.",
+    "summary": "Le 14 décembre, l’Arcom inflige à CNews deux amendes totalisant 650 000 euros pour des séquences sur l’Ukraine et la Palestine, et impose un communiqué après une séquence sur Bally Bagayoko. La chaîne annonce un recours. Ces sanctions prolongent les débats sur son traitement de l’information et les mobilisations récentes ; elles ne constituent pas un retrait de sa fréquence.",
+    "angleNote": "Les médias généralistes détaillent les manquements sanctionnés ; des publications indépendantes relient ces décisions aux critiques sur la haine et la désinformation. La chaîne conteste les sanctions, dans un débat où ses soutiens invoquent aussi la liberté d’expression. Le désaccord concerne les obligations d’une fréquence publique et les limites de la régulation, sans assimiler sanction et fermeture.",
     "id": 10,
     "startAt": "2026-11-08T00:00:00.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-13T21:17:11.015Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
     "review_import_id": "review-2026-11-15-cnews-petition",
     "category": "medias",
     "editorialStatus": "published"
@@ -161,7 +161,7 @@
     "startAt": "2026-11-10T12:55:17.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-11-30T21:01:03.910Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
     "review_import_id": "review-2026-11-15-mortiers",
     "category": "justice",
     "editorialStatus": "published"
@@ -217,21 +217,21 @@
     "startAt": "2026-11-08T08:37:24.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-13T21:17:11.015Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
     "review_import_id": "review-2026-11-15-mobilisation-novembre",
     "category": "social",
     "editorialStatus": "published"
   },
   {
-    "title": "Présidentielle à droite et au centre : primaire ou débat, les stratégies divergent",
+    "title": "Gabriel Attal maintient sa candidature et acte l’impossibilité d’une primaire à droite et au centre",
     "slug": "presidentielle-2027-primaire-droite-centre-larcher",
-    "summary": "Le 8 décembre, Édouard Philippe évoque la fin février pour décider qui doit rester dans la course présidentielle à droite et au centre. Bruno Retailleau demande des débats, tandis que Gabriel Attal juge l’organisation d’une primaire difficile. Les stratégies restent divergentes : un calendrier de discussion ne vaut ni retrait d’un candidat ni accord sur une candidature unique.",
-    "angleNote": "Les partisans d’une primaire défendent la légitimité du vote, tandis que d’autres candidats veulent conserver leur autonomie. Les sondages renforcent la compétition et les débats sur le candidat le mieux placé. Le clivage porte sur le départage et le leadership, sans permettre de déduire le futur choix de tous les électeurs de droite et du centre.",
+    "summary": "Le 14 décembre, Gabriel Attal prend acte que la primaire de la droite et du centre n’aura pas lieu et annonce maintenir sa candidature présidentielle. Il estime qu’il n’existe plus d’outil de sélection avant le premier tour. Les autres candidatures et les choix du MoDem restent en débat. Cette déclaration ne signifie ni accord de coalition ni retrait acquis de ses concurrents.",
+    "angleNote": "Les partisans du maintien défendent la singularité du projet et le choix final des électeurs. Les récits de presse soulignent la fragmentation des candidatures et les tentatives de construire une alternative à la percée de Lisnard. Le clivage porte sur la méthode et les rapports de force, sans qu’un camp de droite et du centre ait arrêté une stratégie collective.",
     "id": 18,
     "startAt": "2026-11-08T11:50:37.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
     "review_import_id": "review-2026-11-15-primaire-droite-centre",
     "category": "politique",
     "editorialStatus": "published"
@@ -1252,14 +1252,14 @@
     "startAt": "2026-11-18T00:00:00.000Z",
     "category": "politique",
     "editorialStatus": "published",
-    "title": "Les écologistes valident à 67 % leur ralliement à Mélenchon, malgré des départs",
+    "title": "Après le ralliement écologiste à Mélenchon, Tondelier précise ses exigences sur l’antisémitisme",
     "slug": "alliance-gauche-novembre-2026",
-    "summary": "Le 13 décembre, les adhérents écologistes approuvent à 67 % l’accord avec LFI pour soutenir Jean-Luc Mélenchon à la présidentielle, avec une participation annoncée de 75 %. Marine Tondelier renonce à sa candidature et défend l’union. Des opposants internes maintiennent leurs réserves ; Pierre Hurmic annonce son départ du parti. Le vote majoritaire ne signifie pas une adhésion unanime.",
-    "angleNote": "Les soutiens écologistes et insoumis valorisent l’union face à la droite et à l’extrême droite. Des écologistes dissidents craignent l’effacement de leur autonomie et contestent les divergences de fond ; à droite, le ralliement est décrit comme un reniement. Le clivage traverse donc aussi le parti écologiste, au-delà de l’opposition entre familles politiques.",
+    "summary": "Après le vote favorable à l’accord avec LFI, Marine Tondelier demande le 14 décembre à Jean-Luc Mélenchon des paroles fortes et sincères contre l’antisémitisme. Elle présente cette exigence comme une ligne rouge personnelle et politique. Les soutiens défendent la coalition, tandis que départs et critiques persistent. L’accord majoritaire ne résout donc pas toutes les divergences internes.",
+    "angleNote": "Les soutiens écologistes et insoumis valorisent les perspectives de rassemblement. Des dissidents contestent l’autonomie et la cohérence du choix ; à droite, des critiques portent notamment sur l’énergie et le nucléaire. L’exigence exprimée sur l’antisémitisme documente aussi une tension entre alliés, sans permettre d’assimiler chaque désaccord à un rejet de la coalition.",
     "id": 91,
     "endAt": null,
     "created_at": "2026-11-20T01:43:56.246Z",
-    "updatedAt": "2026-12-13T21:17:11.015Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
     "review_import_id": "review-2026-11-20-alliance-gauche"
   },
   {
@@ -1322,14 +1322,14 @@
     "startAt": "2026-10-17T00:00:00.000Z",
     "category": "economie",
     "editorialStatus": "published",
-    "title": "Violences des 17 et 18 octobre : les assureurs évaluent les dommages à 207 millions",
+    "title": "Violences du 17 octobre : un coup de filet après l’évaluation des dommages",
     "slug": "cout-violences-octobre-novembre-2026",
-    "summary": "France Assureurs estime le 19 novembre à 207 millions d’euros les dommages liés aux violences des 17 et 18 octobre, survenues en marge des manifestations contre la vie chère. La fédération recense plus de 5 000 sinistres, presque tous concernant des biens professionnels. Cette évaluation assurantielle ne représente pas à elle seule tous les coûts sociaux de ces événements.",
-    "angleNote": "L’Opinion et CNews mettent en avant le montant et sa concentration sur deux jours ; Libération, Europe 1, LCI et La Croix reprennent les données de France Assureurs. Convergence sur une estimation issue du même organisme, plutôt que six évaluations indépendantes. Les chiffres ne permettent pas d’attribuer ces dégâts à tous les manifestants ni de trancher les responsabilités individuelles.",
+    "summary": "Le 14 décembre, une opération vise des suspects identifiés après les pillages du 17 octobre à Paris. Plusieurs personnes sont placées en garde à vue ; les enquêteurs ont exploité empreintes et vidéos. Ces suites judiciaires interviennent après les évaluations des dommages aux commerces. L’identification de suspects et leur garde à vue ne constituent pas des déclarations de culpabilité.",
+    "angleNote": "Les récits économiques avaient surtout documenté les dégâts et l’indemnisation ; les nouvelles publications privilégient les méthodes d’enquête et les suites judiciaires. Ces cadrages se complètent plutôt qu’ils ne s’opposent. Le corpus ne permet pas d’attribuer une responsabilité collective à tous les manifestants ni de confondre mobilisation sociale et auteurs présumés de pillages.",
     "id": 96,
     "endAt": null,
     "created_at": "2026-11-20T01:43:56.246Z",
-    "updatedAt": "2026-11-25T02:17:44.297Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
     "review_import_id": "review-2026-11-20-cout-violences-octobre"
   },
   {
@@ -1371,7 +1371,7 @@
     "id": 99,
     "endAt": null,
     "created_at": "2026-11-20T01:43:56.246Z",
-    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
     "review_import_id": "review-2026-11-20-fuites-rn"
   },
   {
@@ -1539,7 +1539,7 @@
     "startAt": "2026-11-18T17:00:25.000Z",
     "endAt": null,
     "created_at": "2026-11-20T01:43:56.246Z",
-    "updatedAt": "2026-11-25T02:17:44.297Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
     "review_import_id": "review-2026-11-20-zucman-democratie"
   },
   {
@@ -1595,7 +1595,7 @@
     "id": 115,
     "endAt": null,
     "created_at": "2026-11-25T02:17:44.297Z",
-    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
     "review_import_id": "review-2026-11-25-regle-or"
   },
   {
@@ -1987,7 +1987,7 @@
     "startAt": "2026-11-22T09:31:44.000Z",
     "endAt": null,
     "created_at": "2026-11-25T02:17:44.297Z",
-    "updatedAt": "2026-12-13T21:17:11.015Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
     "review_import_id": "review-2026-11-25-calendrier-presidentielle"
   },
   {
@@ -2203,15 +2203,15 @@
   {
     "category": "international",
     "editorialStatus": "published",
-    "title": "Israël : le gouvernement Eisenkot affiche une ouverture diplomatique, sous contestation",
+    "title": "Israël : le gouvernement Eisenkot approuve une enquête indépendante sur le 7-Octobre",
     "slug": "coalition-israel-novembre-2026",
-    "summary": "Le 13 décembre, le nouveau gouvernement de Gadi Eisenkot multiplie les signaux diplomatiques et reconnaît la gravité des souffrances à Gaza. Ursula von der Leyen se dit prête à relancer les relations entre l’Union européenne et Israël. Des manifestations de soutien et d’opposition ont lieu. L’alternance ne signifie pas que les combats ont cessé ni que la coalition dispose d’une majorité stable.",
-    "angleNote": "Les récits diplomatiques soulignent la possibilité d’un nouveau départ avec les partenaires européens. Une partie de la presse insiste sur l’écart entre les déclarations d’ouverture et la poursuite des violences à Gaza ; les opposants israéliens contestent la coalition. Le clivage porte sur la portée réelle de l’alternance, davantage que sur une rupture déjà accomplie.",
+    "summary": "Le 14 décembre, le gouvernement de Gadi Eisenkot approuve la création d’une commission d’enquête indépendante sur les défaillances ayant précédé les attaques du 7 octobre 2023. Cette décision répond à une promesse de campagne et rompt avec le refus de son prédécesseur. Les relations diplomatiques évoluent également ; la commission n’a pas encore établi ses conclusions.",
+    "angleNote": "Les récits généralistes soulignent la demande de responsabilités et la rupture institutionnelle affichée. La presse indépendante et les analyses régionales interrogent aussi les limites de l’alternance pour les Palestiniens et les voisins arabes. Le contraste porte sur l’ampleur réelle du changement, sans confondre création d’une commission et conclusions déjà acquises.",
     "id": 159,
     "startAt": "2026-11-26T17:02:09.000Z",
     "endAt": null,
     "created_at": "2026-11-27T02:28:50.757Z",
-    "updatedAt": "2026-12-13T21:17:11.015Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
     "review_import_id": "review-2026-11-27-coalition-israel"
   },
   {
@@ -2351,7 +2351,7 @@
     "id": 169,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
     "review_import_id": "review-2026-11-30-canon-biarritz"
   },
   {
@@ -2428,14 +2428,14 @@
     "startAt": "2026-11-29T00:00:00.000Z",
     "category": "politique",
     "editorialStatus": "published",
-    "title": "Budgets 2027 : arbitrages sur les économies et défense du recours au 49.3",
+    "title": "Budgets 2027 : quatre censures rejetées, nouveaux 49.3 sur les dépenses",
     "slug": "budget-etat-2027-novembre-2026",
-    "summary": "Le 13 décembre, le gouvernement défend ses arbitrages budgétaires et le recours au 49.3. Plus de la moitié des quatre milliards d’euros d’économies supplémentaires annoncées doivent reposer sur l’État et ses opérateurs. Des suppressions de postes sont détaillées dans les publications. L’adoption de certains textes ne signifie pas que l’ensemble du parcours budgétaire soit définitivement achevé.",
-    "angleNote": "L’exécutif présente la stabilisation financière et la continuité budgétaire comme des conditions d’une campagne sereine. Les critiques parlementaires et les analyses économiques interrogent la répartition des coupes, les concessions et la crédibilité des prévisions. Le désaccord porte sur l’équité de l’effort et la méthode de gouvernement, sans opposition homogène sur chaque mesure.",
+    "summary": "Le 14 décembre, le gouvernement échappe à quatre motions de censure et les parties recettes des budgets de l’État et de la Sécurité sociale sont considérées comme adoptées. Sébastien Lecornu engage de nouveaux 49.3 sur les dépenses. Les débats portent sur les impôts, les prestations et les économies. Ces étapes ne valent pas adoption définitive de l’ensemble des textes budgétaires.",
+    "angleNote": "L’exécutif défend la continuité financière et un effort partagé. Les oppositions et les analyses économiques contestent la répartition des hausses d’impôts et des coupes, notamment pour les plus précaires et les retraités. Le désaccord est marqué sur l’équité et la méthode ; l’échec des censures ne démontre pas une adhésion parlementaire commune à toutes les mesures.",
     "id": 175,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-12-13T21:17:11.015Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
     "review_import_id": "review-2026-11-30-budget-etat-2027"
   },
   {
@@ -2715,7 +2715,7 @@
     "id": 195,
     "endAt": null,
     "created_at": "2026-12-03T21:01:04.554Z",
-    "updatedAt": "2026-12-03T21:01:04.554Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
     "review_import_id": "review-2026-12-03-hassan-extradition"
   },
   {
@@ -3303,7 +3303,7 @@
     "startAt": "2026-12-03T08:47:18.000Z",
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-13T21:17:11.015Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
     "review_import_id": "review-2026-12-04-peages"
   },
   {
@@ -3527,7 +3527,7 @@
     "id": 253,
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-12T21:19:11.039Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
     "review_import_id": "review-2026-12-04-indemnisation-essais-nucleaires"
   },
   {
@@ -3625,7 +3625,7 @@
     "id": 260,
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
     "review_import_id": "review-2026-12-04-taxe-zucman-hongrie"
   },
   {
@@ -3681,7 +3681,7 @@
     "startAt": "2026-12-02T18:54:17.000Z",
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
     "review_import_id": "review-2026-12-04-principe-precaution"
   },
   {
@@ -3877,7 +3877,7 @@
     "id": 278,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-12T21:19:11.039Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
     "review_import_id": "review-2026-12-05-reparations-resilientes"
   },
   {
@@ -4269,7 +4269,7 @@
     "id": 306,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
     "review_import_id": "review-2026-12-06-lepen-candidature"
   },
   {
@@ -4297,7 +4297,7 @@
     "id": 308,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
     "review_import_id": "review-2026-12-06-bollore-proces"
   },
   {
@@ -4332,14 +4332,14 @@
     "startAt": "2026-12-06T00:00:00.000Z",
     "category": "politique",
     "editorialStatus": "published",
-    "title": "À Lyon, David Lisnard lance son meeting de campagne et durcit son programme",
+    "title": "David Lisnard : son projet de santé et son positionnement contestés après le meeting lyonnais",
     "slug": "lisnard-campagne-decembre-2026",
-    "summary": "Le 13 décembre à Lyon, David Lisnard tient un grand meeting de campagne et défend une rupture économique et sécuritaire. Ses propositions concernent notamment la durée du travail, les retraites et les fonctions de l’État. L’événement suscite des réactions de ses adversaires sur le programme et ses références. Les chiffres d’affluence revendiqués ou contestés ne sont pas un résultat électoral.",
-    "angleNote": "Les soutiens libéraux valorisent la réduction des contraintes et la rupture réformatrice. Des responsables de gauche et du centre contestent les conséquences sociales et le rôle attribué au droit ; des voix écologistes et insoumises critiquent aussi les références du discours. Le clivage est marqué sur le modèle de société, sans réduire les critiques à une seule coalition.",
+    "summary": "Après son meeting du 13 décembre à Lyon, David Lisnard fait face à des critiques sur son programme, notamment l’ouverture de l’Assurance maladie à la concurrence privée. Les publications du 14 décembre examinent aussi ses propositions scolaires, environnementales et ses références politiques. La progression dans les sondages reste distincte d’un résultat électoral et d’une réforme adoptée.",
+    "angleNote": "Les soutiens libéraux valorisent la rupture et l’exécution des réformes. Des responsables de gauche et du centre contestent les effets sur l’égalité et les protections ; des concurrents à droite critiquent aussi ses alliances. La presse écologique et indépendante examine les normes et l’accès des journalistes. Le clivage est marqué sur le modèle social, avec des critiques issues de plusieurs camps.",
     "id": 311,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-13T21:17:11.015Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
     "review_import_id": "review-2026-12-06-lisnard-campagne"
   },
   {
@@ -4395,7 +4395,7 @@
     "id": 315,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-06T21:29:42.183Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
     "review_import_id": "review-2026-12-06-sydney-hommage"
   },
   {
@@ -4612,14 +4612,14 @@
     "startAt": "2026-12-06T00:00:00.000Z",
     "category": "justice",
     "editorialStatus": "published",
-    "title": "Mort de Valentin à Nîmes : une marche interdite se tient, l’enquête se poursuit",
+    "title": "À Nîmes, la procureure menacée après ses déclarations sur l’enquête concernant Valentin",
     "slug": "valentin-nimes-decembre-2026",
-    "summary": "Le 13 décembre, plusieurs centaines de personnes participent à Nîmes à un rassemblement interdit en hommage à Valentin, tué au couteau une semaine plus tôt. Le maire indique que sa famille ne cautionnait pas cette manifestation. Le parquet a précisé la veille que les investigations ne permettaient pas de retenir un mobile raciste à ce stade ; deux personnes restent mises en examen.",
-    "angleNote": "Les groupes d’ultradroite mobilisés présentent le rassemblement comme un hommage et une dénonciation de la violence. Les autorités et les récits généralistes insistent sur l’interdiction, le souhait de la famille et l’état de l’enquête. Le désaccord porte sur l’appropriation politique du drame ; les interprétations militantes ne remplacent pas les constatations judiciaires.",
+    "summary": "Le 14 décembre, le procureur général de Nîmes condamne les injures et menaces de mort visant la procureure après ses déclarations sur l’enquête concernant Valentin. Le pôle national de lutte contre la haine en ligne est saisi. Le meurtre et ses suites politiques restent distincts de cette nouvelle procédure ; les auteurs présumés des menaces doivent encore être identifiés et poursuivis.",
+    "angleNote": "Les récits généralistes mettent en avant les menaces et les précisions judiciaires ; le ministre de la Justice soutient la magistrate. Des publications critiques interrogent l’appropriation du drame par l’extrême droite. Le contraste oppose l’état de l’enquête aux pressions et interprétations politiques, sans attribuer les menaces à chaque participant des hommages.",
     "id": 331,
     "endAt": null,
     "created_at": "2026-12-07T21:19:11.991Z",
-    "updatedAt": "2026-12-13T21:17:11.015Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
     "review_import_id": "review-2026-12-07-valentin-nimes"
   },
   {
@@ -4745,7 +4745,7 @@
     "id": 340,
     "endAt": null,
     "created_at": "2026-12-08T23:27:36.749Z",
-    "updatedAt": "2026-12-13T21:17:11.015Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
     "review_import_id": "review-2026-12-08-droits-ligue1"
   },
   {
@@ -4913,7 +4913,7 @@
     "startAt": "2026-12-08T09:55:32.000Z",
     "endAt": null,
     "created_at": "2026-12-08T23:27:36.749Z",
-    "updatedAt": "2026-12-13T21:17:11.015Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
     "review_import_id": "review-2026-12-08-liang-newyork"
   },
   {
@@ -4955,21 +4955,21 @@
     "startAt": "2026-12-08T08:16:00.000Z",
     "endAt": null,
     "created_at": "2026-12-09T21:16:29.042Z",
-    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
     "review_import_id": "review-2026-12-09-cyber-ia-chiffrement"
   },
   {
     "startAt": "2026-12-09T00:00:00.000Z",
     "category": "societe",
     "editorialStatus": "published",
-    "title": "Mort de Ginette Kolinka : hommages à une passeuse de mémoire de la Shoah",
+    "title": "Hommage national à Ginette Kolinka : sa famille s’oppose à la présence du RN",
     "slug": "ginette-kolinka-decembre-2026",
-    "summary": "Après la mort de Ginette Kolinka le 9 décembre, l’Élysée précise qu’un hommage national aura lieu jeudi 17 décembre au matin aux Invalides, sous la présidence d’Emmanuel Macron. Les publications reviennent sur la transmission de la mémoire de la Shoah. La cérémonie reste à venir ; les controverses sur les participants ne doivent pas être confondues avec son déroulement effectif.",
-    "angleNote": "Les hommages convergent sur la mémoire et la lutte contre l’antisémitisme. Une partie de la presse conteste toutefois la participation annoncée du RN, en rappelant les avertissements de la rescapée contre l’extrême droite. La convergence mémorielle n’efface donc pas un conflit sur la légitimité politique de certains participants, sans remettre en cause tous les hommages.",
+    "summary": "Avant l’hommage national prévu le 17 décembre aux Invalides, la famille de Ginette Kolinka s’oppose le 14 décembre à la présence de représentants du RN. Ses proches envisagent de ne pas participer si le parti maintient sa venue. Le RN confirme son intention d’être représenté. La controverse intervient après la mort de la rescapée d’Auschwitz et porte sur les conditions de l’hommage.",
+    "angleNote": "Les proches invoquent les convictions de la disparue et le respect de sa mémoire ; le RN maintient sa participation à une cérémonie nationale. La presse met en regard ce désaccord et l’héritage de la transmission de la Shoah. Le clivage est explicite sur la légitimité de cette présence, sans autoriser à attribuer aux survivants ou aux familles une opinion collective unique.",
     "id": 356,
     "endAt": null,
     "created_at": "2026-12-09T21:16:29.042Z",
-    "updatedAt": "2026-12-13T21:17:11.015Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
     "review_import_id": "review-2026-12-09-ginette-kolinka"
   },
   {
@@ -5585,7 +5585,7 @@
     "id": 400,
     "endAt": null,
     "created_at": "2026-12-11T21:12:21.445Z",
-    "updatedAt": "2026-12-13T21:17:11.015Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
     "review_import_id": "review-2026-12-11-macron-antilles"
   },
   {
@@ -5641,7 +5641,7 @@
     "id": 404,
     "endAt": null,
     "created_at": "2026-12-11T21:12:21.445Z",
-    "updatedAt": "2026-12-13T21:17:11.015Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
     "review_import_id": "review-2026-12-11-onu-nusseibeh"
   },
   {
@@ -5795,7 +5795,7 @@
     "id": 415,
     "endAt": null,
     "created_at": "2026-12-12T21:19:11.039Z",
-    "updatedAt": "2026-12-13T21:17:11.015Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
     "review_import_id": "review-2026-12-12-le-pen-mayotte"
   },
   {
@@ -5809,7 +5809,7 @@
     "id": 416,
     "endAt": null,
     "created_at": "2026-12-12T21:19:11.039Z",
-    "updatedAt": "2026-12-13T21:17:11.015Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
     "review_import_id": "review-2026-12-12-serbie-explosions"
   },
   {
@@ -5823,7 +5823,7 @@
     "id": 417,
     "endAt": null,
     "created_at": "2026-12-12T21:19:11.039Z",
-    "updatedAt": "2026-12-12T21:19:11.039Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
     "review_import_id": "review-2026-12-12-belgique-budget-demission"
   },
   {
@@ -5907,7 +5907,7 @@
     "id": 423,
     "endAt": null,
     "created_at": "2026-12-12T21:19:11.039Z",
-    "updatedAt": "2026-12-12T21:19:11.039Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
     "review_import_id": "review-2026-12-12-budget-americain-accord"
   },
   {
@@ -5942,42 +5942,42 @@
     "startAt": "2026-12-14",
     "category": "justice",
     "editorialStatus": "published",
-    "title": "Riaumont : six religieux attendus au procès pour violences sur mineurs",
+    "title": "Riaumont : le procès des six religieux renvoyé pour des irrégularités de procédure",
     "slug": "riaumont-proces-decembre-2026",
-    "summary": "Six religieux de la communauté traditionaliste de Riaumont doivent comparaître les 14 et 15 décembre au tribunal correctionnel de Béthune pour des violences sur des enfants accueillis dans l’établissement. Après une longue instruction, le procès doit examiner les accusations et les arguments de la défense. Aucune condamnation dans cette procédure n’est acquise à ce stade.",
-    "angleNote": "La presse éditoriale et confessionnelle examine le fonctionnement d’une institution fermée et la protection des enfants. Le contraste oppose les récits de sévices et de traitements dégradants à la défense d’une éducation stricte. Les cadrages se rejoignent sur la nécessité d’examiner les responsabilités, sans substituer les récits du dossier au jugement à venir.",
+    "summary": "Ouvert le 14 décembre à Béthune, le procès de six religieux de Riaumont pour des violences aggravées sur des mineurs est renvoyé en raison d’irrégularités de procédure. La défense a soulevé plusieurs difficultés liées aux pièces et aux notifications. Ce renvoi ne tranche pas les accusations et ne constitue ni une relaxe ni une condamnation sur le fond.",
+    "angleNote": "La presse éditoriale, confessionnelle et la radio rapportent le contraste entre l’attente des victimes et les garanties procédurales invoquées par la défense. Le cadrage se déplace du fonctionnement de l’institution aux conditions du procès. Les publications documentent ce report sans permettre de déduire une opposition collective entre protection des enfants et respect des droits de la défense.",
     "id": 426,
     "endAt": null,
     "created_at": "2026-12-13T21:17:11.015Z",
-    "updatedAt": "2026-12-13T21:17:11.015Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
     "review_import_id": "review-2026-12-13-riaumont-proces"
   },
   {
     "startAt": "2026-12-13",
     "category": "justice",
     "editorialStatus": "published",
-    "title": "Marion Wagon : un appel à débloquer le décret sur l’identification génétique des victimes",
+    "title": "Marion Wagon : le gouvernement annonce le décret sur l’identification génétique dans les prochains jours",
     "slug": "marion-wagon-adn-decembre-2026",
-    "summary": "Le 13 décembre, le père de Marion Wagon, disparue à Agen en 1996, demande à Emmanuel Macron de débloquer un décret permettant des comparaisons d’ADN dans les enquêtes non élucidées. Le président réclame aux ministères un point sur sa situation. Cette démarche porte sur un outil d’enquête ; elle ne signifie ni que le décret est publié ni que la disparition est résolue.",
-    "angleNote": "La télévision, la radio et la presse éditoriale convergent autour de l’attente de la famille et du blocage réglementaire invoqué. Les récits passent du témoignage individuel à la question des moyens publics consacrés aux affaires non élucidées. Le corpus ne documente pas de clivage partisan établi, ni de réponse juridique complète sur les motifs du délai.",
+    "summary": "Le 14 décembre, l’Élysée annonce que le décret permettant des comparaisons d’ADN dans les affaires non élucidées doit être publié dans les prochains jours. Cette réponse intervient après l’appel du père de Marion Wagon, disparue en 1996. L’annonce porte sur les moyens de l’enquête ; elle ne prouve ni publication déjà effective du décret ni résolution de la disparition.",
+    "angleNote": "La télévision, la radio et la presse éditoriale relaient le passage de l’appel familial à une réponse de l’exécutif. Les récits convergent sur l’attente et l’intérêt des moyens d’identification, avec des explications variables du blocage réglementaire. Le corpus ne documente pas de clivage partisan établi et ne permet pas d’évaluer à l’avance les résultats de ce nouvel outil.",
     "id": 427,
     "endAt": null,
     "created_at": "2026-12-13T21:17:11.015Z",
-    "updatedAt": "2026-12-13T21:17:11.015Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
     "review_import_id": "review-2026-12-13-marion-wagon-adn"
   },
   {
     "startAt": "2026-12-13",
     "category": "international",
     "editorialStatus": "published",
-    "title": "G20 à Miami : préparatifs sous tension autour de Trump, Poutine et de l’Ukraine",
+    "title": "Au G20 de Miami, les Européens contestent le discours de Poutine sur l’Ukraine",
     "slug": "g20-miami-preparatifs-decembre-2026",
-    "summary": "Le 13 décembre, les dirigeants arrivent à Miami avant le G20 des 14 et 15 décembre, organisé sur le golf de Donald Trump. Le président américain annonce une participation de Vladimir Poutine par visioconférence. Volodymyr Zelensky, non invité, rappelle que la Russie a déclenché la guerre. Les différends commerciaux et la place de l’Ukraine dominent les préparatifs.",
-    "angleNote": "Les médias économiques détaillent les enjeux commerciaux ; une partie de la presse éditoriale critique le mélange entre diplomatie et intérêts privés. Les responsables ukrainiens contestent la réintégration de Moscou sans leur présence. Le clivage porte sur les règles de la négociation internationale, plutôt que sur un bilan du sommet encore à venir.",
+    "summary": "Le G20 s’ouvre le 14 décembre à Miami, sur le golf de Donald Trump. Vladimir Poutine intervient par visioconférence et défend l’offensive russe ; les dirigeants européens lui demandent de mettre fin à la guerre. Emmanuel Macron lie une levée des sanctions à cet arrêt. Le sommet aborde aussi les échanges et l’IA ; ces déclarations ne constituent pas un accord de paix conclu.",
+    "angleNote": "Les récits diplomatiques insistent sur les tensions entre Moscou et les Européens. Les médias économiques suivent les échanges et les matières premières ; une partie de la presse critique la personnalisation du sommet et les intérêts privés de son hôte. Ces axes se superposent, sans transformer les appels à négocier en convergence sur les conditions d’une paix.",
     "id": 428,
     "endAt": null,
     "created_at": "2026-12-13T21:17:11.015Z",
-    "updatedAt": "2026-12-13T21:17:11.015Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
     "review_import_id": "review-2026-12-13-g20-miami-preparatifs"
   },
   {
@@ -5991,7 +5991,7 @@
     "id": 429,
     "endAt": null,
     "created_at": "2026-12-13T21:17:11.015Z",
-    "updatedAt": "2026-12-13T21:17:11.015Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
     "review_import_id": "review-2026-12-13-ecrivains-ia"
   },
   {
@@ -6005,7 +6005,7 @@
     "id": 430,
     "endAt": null,
     "created_at": "2026-12-13T21:17:11.015Z",
-    "updatedAt": "2026-12-13T21:17:11.015Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
     "review_import_id": "review-2026-12-13-gerard-filoche"
   },
   {
@@ -6033,7 +6033,7 @@
     "id": 432,
     "endAt": null,
     "created_at": "2026-12-13T21:17:11.015Z",
-    "updatedAt": "2026-12-13T21:17:11.015Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
     "review_import_id": "review-2026-12-13-duralex-pret"
   },
   {
@@ -6068,14 +6068,182 @@
     "startAt": "2026-12-13",
     "category": "international",
     "editorialStatus": "published",
-    "title": "Présidentielle en Transnistrie : un scrutin non reconnu dans une région séparatiste fragilisée",
+    "title": "Transnistrie : l’élection de Vitali Neagu annoncée, un scrutin toujours non reconnu",
     "slug": "transnistrie-election-decembre-2026",
-    "summary": "Les habitants de Transnistrie sont appelés à élire leur président le 13 décembre. Cette région séparatiste de Moldavie, où stationnent des soldats russes, n’est pas reconnue comme État par la communauté internationale. Le scrutin intervient dans un contexte de dépendance envers Moscou et de fragilité régionale. Les publications retenues ne permettent pas encore d’en présenter un résultat définitif.",
-    "angleNote": "La radio internationale examine le poids concret d’une élection sans reconnaissance extérieure ; la presse éditoriale souligne son issue attendue et les fragilités du lien à Moscou. Les approches convergent sur le paradoxe institutionnel. Elles ne suffisent pas à comparer les positions de toute la population ni à transformer ce scrutin en reconnaissance de souveraineté.",
+    "summary": "Le 14 décembre, la commission électorale de Tiraspol annonce la victoire de Vitali Neagu à la présidentielle de Transnistrie, avec 73 % des voix et une participation de 50 %. Le scrutin du 13 décembre n’est reconnu ni par la Moldavie ni par l’Union européenne. Le nouveau dirigeant promet la continuité prorusse ; ces résultats annoncés ne valent pas reconnaissance internationale du territoire.",
+    "angleNote": "La radio internationale décrit la continuité politique et la dépendance envers Moscou. Les analyses de presse soulignent le paradoxe d’un scrutin déterminant localement mais dépourvu de reconnaissance extérieure. Les cadrages convergent sur cette fragilité institutionnelle, sans permettre d’interpréter le résultat annoncé comme l’avis librement établi de toute la population.",
     "id": 435,
     "endAt": null,
     "created_at": "2026-12-13T21:17:11.015Z",
-    "updatedAt": "2026-12-13T21:17:11.015Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
     "review_import_id": "review-2026-12-13-transnistrie-election"
+  },
+  {
+    "startAt": "2026-12-14",
+    "category": "social",
+    "editorialStatus": "published",
+    "title": "Le Parlement pérennise l’utilisation des titres-restaurant pour les courses alimentaires",
+    "slug": "titres-restaurant-decembre-2026",
+    "summary": "Le Parlement adopte définitivement le 14 décembre une réforme des titres-restaurant. Leur usage pour les courses alimentaires au supermarché, y compris les produits non directement consommables, est prolongé en 2027 puis pérennisé à partir de 2028. Le dispositif conserve une place privilégiée pour la restauration. Le vote concerne les conditions d’usage, sans rendre tous les achats éligibles.",
+    "angleNote": "La presse généraliste et l’audiovisuel privilégient les effets pratiques pour les salariés et la prévisibilité du dispositif. Les arguments rapportés mettent en balance liberté d’achat et soutien aux restaurants. Le vote est présenté comme consensuel ; le corpus ne permet pas de déduire une satisfaction identique de tous les salariés, employeurs ou restaurateurs.",
+    "id": 436,
+    "endAt": null,
+    "created_at": "2026-12-14T21:09:34.861Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
+    "review_import_id": "review-2026-12-14-titres-restaurant"
+  },
+  {
+    "startAt": "2026-12-14",
+    "category": "environnement",
+    "editorialStatus": "published",
+    "title": "Mort de Raoni : hommages à une figure de la défense de l’Amazonie et des peuples autochtones",
+    "slug": "raoni-hommages-decembre-2026",
+    "summary": "Raoni Metuktire, chef kayapo et défenseur de l’Amazonie et des peuples autochtones, est mort le 14 décembre à 94 ans, selon son entourage. Le Brésil annonce trois jours de deuil officiel. Des responsables politiques français lui rendent hommage et promettent de poursuivre ses combats. Son parcours est indissociable de la protection des terres et de la lutte contre la déforestation.",
+    "angleNote": "Les médias généralistes retracent une trajectoire devenue emblématique ; la presse écologique insiste sur les terres autochtones et la résistance à la déforestation. Les hommages politiques consultés convergent sur cet héritage. Cette convergence mémorielle ne démontre pas que tous leurs auteurs défendent les mêmes politiques environnementales concrètes.",
+    "id": 437,
+    "endAt": null,
+    "created_at": "2026-12-14T21:09:34.861Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
+    "review_import_id": "review-2026-12-14-raoni-hommages"
+  },
+  {
+    "startAt": "2026-12-14",
+    "category": "societe",
+    "editorialStatus": "published",
+    "title": "Joël Pommerat annonce la fin de sa compagnie, dans un secteur culturel en difficulté",
+    "slug": "pommerat-compagnie-decembre-2026",
+    "summary": "Le 14 décembre, Joël Pommerat annonce la fin de la compagnie Louis Brouillard, créée en 1990, à l’issue de la prochaine saison. Le metteur en scène évoque des raisons personnelles et conjoncturelles, dont les difficultés politiques et économiques du secteur culturel. L’annonce ne signifie pas une fermeture immédiate, ni que sa décision puisse être attribuée à une cause unique.",
+    "angleNote": "La presse culturelle souligne le choc pour le théâtre ; la presse sociale replace aussi la décision dans les difficultés économiques et politiques du secteur. Les cadrages se complètent davantage qu’ils ne s’opposent. Le corpus contient surtout l’annonce et ses explications : il ne permet pas de mesurer un désaccord collectif sur la responsabilité des pouvoirs publics.",
+    "id": 438,
+    "endAt": null,
+    "created_at": "2026-12-14T21:09:34.861Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
+    "review_import_id": "review-2026-12-14-pommerat-compagnie"
+  },
+  {
+    "startAt": "2026-12-14",
+    "category": "politique",
+    "editorialStatus": "published",
+    "title": "Rima Hassan annonce des sanctions du Parlement européen et les conteste",
+    "slug": "rima-hassan-sanction-decembre-2026",
+    "summary": "Le 14 décembre, Rima Hassan annonce être privée de son indemnité parlementaire pendant quinze jours et de représentation interinstitutionnelle pendant deux mois. Le Parlement européen lui reproche d’avoir perturbé une exposition sur le 7-Octobre. L’eurodéputée reconnaît avoir décroché un drapeau israélien et conteste la sanction. Cette mesure disciplinaire est distincte d’une condamnation pénale.",
+    "angleNote": "Les récits généralistes et audiovisuels opposent le respect des règles invoqué par l’institution à la dénonciation de sanctions à géométrie variable par l’élue. Les désaccords portent aussi sur les gestes effectivement commis et leur sens politique. Les publications consultées documentent ce conflit, sans permettre d’attribuer une position commune à tout le Parlement ou à toute la gauche.",
+    "id": 439,
+    "endAt": null,
+    "created_at": "2026-12-14T21:09:34.861Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
+    "review_import_id": "review-2026-12-14-rima-hassan-sanction"
+  },
+  {
+    "startAt": "2026-12-14",
+    "category": "economie",
+    "editorialStatus": "published",
+    "title": "Les futurs billets en euros relancent le débat sur les symboles de l’Europe",
+    "slug": "billets-euros-decembre-2026",
+    "summary": "La Banque centrale européenne présente le 14 décembre les motifs retenus pour les futurs billets : oiseaux et cours d’eau, avec des institutions européennes au verso. Leur mise en circulation est envisagée au début des années 2030. Le choix, effectué après consultations, écarte les grandes personnalités historiques. Les nouvelles coupures ne remplacent pas immédiatement les billets actuels.",
+    "angleNote": "Les médias d’information détaillent le processus de choix et le calendrier. Des voix conservatrices et du RN regrettent l’absence de personnalités et d’œuvres du patrimoine, en critiquant une représentation institutionnelle jugée désincarnée. Le clivage documenté concerne l’identité symbolique de l’Europe ; il ne constitue pas un rejet collectif de la monnaie par les Européens.",
+    "id": 440,
+    "endAt": null,
+    "created_at": "2026-12-14T21:09:34.861Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
+    "review_import_id": "review-2026-12-14-billets-euros"
+  },
+  {
+    "startAt": "2026-12-14",
+    "category": "environnement",
+    "editorialStatus": "published",
+    "title": "Le changement climatique pousse à adapter les règles des produits alimentaires protégés",
+    "slug": "aop-climat-decembre-2026",
+    "summary": "Une analyse publiée le 14 décembre relève une multiplication des adaptations aux cahiers des charges de produits alimentaires protégés, en raison de la chaleur et de la sécheresse. Champagne, fromages et autres productions sont concernés. Les dérogations visent à maintenir des filières sous contrainte ; elles ne signifient ni disparition générale des labels ni modification identique de tous les produits.",
+    "angleNote": "Les reportages audiovisuels rendent le sujet concret par les aliments des fêtes ; la presse généraliste et écologique développe les contraintes de production et les règles des appellations. Les cadrages convergent sur l’adaptation au climat. Le corpus ne documente pas un affrontement collectif établi sur le niveau acceptable de modification des traditions et des cahiers des charges.",
+    "id": 441,
+    "endAt": null,
+    "created_at": "2026-12-14T21:09:34.861Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
+    "review_import_id": "review-2026-12-14-aop-climat"
+  },
+  {
+    "startAt": "2026-12-14",
+    "category": "medias",
+    "editorialStatus": "published",
+    "title": "Les republications anti-RN de Miss France suscitent une polémique sur la neutralité du concours",
+    "slug": "miss-france-politique-decembre-2026",
+    "summary": "Après son élection, des internautes relèvent des republications TikTok anti-RN de Shana Mendes, nouvelle Miss France. Le 14 décembre, plusieurs médias reviennent sur cette polémique, tandis qu’elle présente son rôle comme apolitique. Les contenus évoqués incluent une infographie sur les votes du parti. Ces republications ne valent ni programme de la gagnante ni position officielle du concours.",
+    "angleNote": "Une partie de la presse traite l’écart entre neutralité du rôle et opinions personnelles. Des cadrages conservateurs dénoncent une mise en procès politique ; une voix écologique critique plutôt l’attention portée à ces opinions au détriment des votes du RN. Le désaccord porte sur la légitimité de cette politisation et le traitement médiatique, sans unanimité documentée du public.",
+    "id": 442,
+    "endAt": null,
+    "created_at": "2026-12-14T21:09:34.861Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
+    "review_import_id": "review-2026-12-14-miss-france-politique"
+  },
+  {
+    "startAt": "2026-12-14",
+    "category": "politique",
+    "editorialStatus": "published",
+    "title": "À La Réunion, Marine Le Pen défend son programme et rencontre des critiques sur le modèle de développement",
+    "slug": "le-pen-reunion-decembre-2026",
+    "summary": "Marine Le Pen arrive le 14 décembre à La Réunion après sa visite à Mayotte, pour trois jours de campagne autour du pouvoir d’achat, du logement et de l’agriculture. Des publications examinent aussi ses propositions pour le territoire. Une interpellation en marge de la visite est rapportée par une source policière ; elle ne permet pas de conclure à une tentative d’attentat.",
+    "angleNote": "Les récits de campagne mettent en avant l’ancrage électoral et les priorités sociales de la candidate. La presse écologique confronte son projet aux questions de souveraineté alimentaire, de foncier et d’héritage colonial. Le contraste porte sur le modèle de développement proposé, sans présenter les Réunionnais comme un bloc ni réduire leur débat aux seuls incidents de la visite.",
+    "id": 443,
+    "endAt": null,
+    "created_at": "2026-12-14T21:09:34.861Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
+    "review_import_id": "review-2026-12-14-le-pen-reunion"
+  },
+  {
+    "startAt": "2026-12-14",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "Kevin Escoffier condamné pour agressions sexuelles, sa défense annonce un appel",
+    "slug": "escoffier-condamnation-decembre-2026",
+    "summary": "Le 14 décembre à Lorient, Kevin Escoffier est condamné à deux ans de prison avec sursis pour des agressions sexuelles sur deux femmes, ainsi qu’à une interdiction de compétitions nautiques pendant deux ans. D’autres faits poursuivis n’aboutissent pas à une condamnation. Le navigateur conteste les accusations et sa défense annonce un appel ; la décision n’est donc pas définitive.",
+    "angleNote": "La presse généraliste et l’audiovisuel décrivent la peine, les faits retenus et les suites de la procédure. Les récits mettent aussi en regard la parole des victimes et la contestation de la défense. Le corpus documente une affaire de violences sexuelles dans le milieu sportif, sans permettre de déduire les positions de toutes les navigatrices ou des institutions de la voile.",
+    "id": 444,
+    "endAt": null,
+    "created_at": "2026-12-14T21:09:34.861Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
+    "review_import_id": "review-2026-12-14-escoffier-condamnation"
+  },
+  {
+    "startAt": "2026-12-14",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Londres accuse une unité russe d’une cyberattaque contre son secteur énergétique",
+    "slug": "cyberattaque-energie-royaume-uni-decembre-2026",
+    "summary": "Le 14 décembre, Londres accuse une unité du FSB russe d’une cyberattaque ayant visé son secteur énergétique en juin et annonce des sanctions. Les autorités britanniques décrivent un impact limité, sans rupture de l’approvisionnement. Moscou rejette ces accusations. La révélation et les sanctions sont nouvelles ; l’attaque rapportée ne date pas de ce jour.",
+    "angleNote": "La radio et la presse internationale insistent sur la sécurité des infrastructures et l’attribution britannique. Les médias spécialisés replacent l’annonce dans les tensions numériques européennes. Le désaccord oppose officiellement Londres et Moscou ; les reprises d’une même attribution ne constituent pas autant de démonstrations techniques indépendantes de la responsabilité.",
+    "id": 445,
+    "endAt": null,
+    "created_at": "2026-12-14T21:09:34.861Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
+    "review_import_id": "review-2026-12-14-cyberattaque-energie-royaume-uni"
+  },
+  {
+    "startAt": "2026-12-14",
+    "category": "politique",
+    "editorialStatus": "published",
+    "title": "Réseaux sociaux et moins de quinze ans : Bruxelles laisse avancer le projet français",
+    "slug": "reseaux-sociaux-mineurs-france-decembre-2026",
+    "summary": "Le 14 décembre, la Commission européenne indique que la France peut poursuivre son dispositif de restriction des réseaux sociaux pour les moins de quinze ans. Paris avait transmis son texte avant le moratoire européen sur de nouvelles mesures nationales. L’exécutif salue cette étape. La position de Bruxelles ne signifie pas que tous les réseaux soient déjà bloqués pour les mineurs.",
+    "angleNote": "Les responsables de l’exécutif et du centre mettent en avant la protection des jeunes. La presse explique surtout l’articulation entre calendrier français et règles européennes. Les publications retenues documentent une convergence autour de cette étape institutionnelle, sans fournir encore un débat assez large sur l’efficacité, le contrôle d’âge et les libertés numériques.",
+    "id": 446,
+    "endAt": null,
+    "created_at": "2026-12-14T21:09:34.861Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
+    "review_import_id": "review-2026-12-14-reseaux-sociaux-mineurs-france"
+  },
+  {
+    "startAt": "2026-12-14",
+    "category": "environnement",
+    "editorialStatus": "published",
+    "title": "Lithium en Alsace : des enquêtes interrogent le passage en force dénoncé par les opposants",
+    "slug": "lithium-alsace-decembre-2026",
+    "summary": "Des enquêtes publiées le 14 décembre décrivent les projets de Lithium de France en Alsace et les oppositions aux forages de géothermie profonde. Elles interrogent les procédures facilitant des projets considérés comme stratégiques et la communication de l’industriel. Des opposants dénoncent un déni de démocratie ; ces critiques ne constituent pas à elles seules une décision judiciaire.",
+    "angleNote": "La presse indépendante privilégie les conflits locaux, les stratégies de communication et les garanties démocratiques. Les objectifs industriels de transition énergétique sont confrontés aux réserves de collectivités et de collectifs. Le clivage porte sur les méthodes et les risques du développement minier ; les articles partagent des éléments d’enquête et ne représentent pas des preuves toutes indépendantes.",
+    "id": 447,
+    "endAt": null,
+    "created_at": "2026-12-14T21:09:34.861Z",
+    "updatedAt": "2026-12-14T21:09:34.861Z",
+    "review_import_id": "review-2026-12-14-lithium-alsace"
   }
 ]
