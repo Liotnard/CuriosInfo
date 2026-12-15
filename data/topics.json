@@ -119,7 +119,7 @@
     "startAt": "2026-11-08T00:00:00.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-14T21:09:34.861Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
     "review_import_id": "review-2026-11-15-cnews-petition",
     "category": "medias",
     "editorialStatus": "published"
@@ -209,15 +209,15 @@
     "editorialStatus": "published"
   },
   {
-    "title": "Mobilisation lycéenne : nouvelle interdiction des rassemblements près de seize lycées parisiens",
+    "title": "Mobilisation lycéenne : la justice suspend l’interdiction des rassemblements à Paris",
     "slug": "mobilisations-vie-chere-14-17-novembre-2026",
-    "summary": "Un arrêté interdit les rassemblements non déclarés à proximité de seize lycées parisiens du 14 au 18 décembre. La préfecture invoque des troubles à l’ordre public ; l’Unef annonce sa contestation. Le mouvement lycéen, notamment contre Parcoursup et le tri social, se poursuit après les annonces gouvernementales. Cette mesure est distincte d’une interdiction générale de manifester dans Paris.",
-    "angleNote": "Les autorités et les cadrages sécuritaires défendent la prévention des violences et les sanctions. Les organisations mobilisées et la presse sociale mettent en avant la liberté de manifester et les revendications scolaires. Le clivage est marqué sur l’ordre public et les droits des jeunes, sans assimiler tous les élèves aux actes violents rapportés autour de certains établissements.",
+    "summary": "Le 15 décembre, le tribunal administratif de Paris suspend en urgence l’interdiction de rassemblement devant seize lycées, estimant l’atteinte aux libertés insuffisamment justifiée. Des mobilisations et contestations de sanctions se poursuivent aussi dans d’autres établissements. L’ordonnance concerne cet arrêté ; elle ne tranche pas chaque incident ni toutes les procédures disciplinaires.",
+    "angleNote": "Les organisations mobilisées invoquent les libertés de réunion et de manifestation ; les autorités avaient justifié l’arrêté par l’ordre public. La presse sociale et indépendante insiste sur les sanctions et la répression, tandis que d’autres récits privilégient blocages et violences. Le clivage est marqué sur les moyens de maintien de l’ordre, sans confondre tous les élèves avec les auteurs de dégradations.",
     "id": 17,
     "startAt": "2026-11-08T08:37:24.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-14T21:09:34.861Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
     "review_import_id": "review-2026-11-15-mobilisation-novembre",
     "category": "social",
     "editorialStatus": "published"
@@ -231,7 +231,7 @@
     "startAt": "2026-11-08T11:50:37.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-14T21:09:34.861Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
     "review_import_id": "review-2026-11-15-primaire-droite-centre",
     "category": "politique",
     "editorialStatus": "published"
@@ -1259,7 +1259,7 @@
     "id": 91,
     "endAt": null,
     "created_at": "2026-11-20T01:43:56.246Z",
-    "updatedAt": "2026-12-14T21:09:34.861Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
     "review_import_id": "review-2026-11-20-alliance-gauche"
   },
   {
@@ -1287,7 +1287,7 @@
     "startAt": "2026-11-19T16:51:06.000Z",
     "endAt": null,
     "created_at": "2026-11-20T01:43:56.246Z",
-    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
     "review_import_id": "review-2026-11-20-arcom-createurs"
   },
   {
@@ -1329,7 +1329,7 @@
     "id": 96,
     "endAt": null,
     "created_at": "2026-11-20T01:43:56.246Z",
-    "updatedAt": "2026-12-14T21:09:34.861Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
     "review_import_id": "review-2026-11-20-cout-violences-octobre"
   },
   {
@@ -1979,15 +1979,15 @@
   {
     "category": "politique",
     "editorialStatus": "published",
-    "title": "Présidentielle 2027 : nouvelle réunion de consultation sur les dates le 15 décembre",
+    "title": "Présidentielle 2027 : pas de consensus sur les dates, une décision de Macron attendue",
     "slug": "calendrier-presidentielle-novembre-2026",
-    "summary": "Laurent Nuñez doit réunir le 15 décembre les équipes de campagne pour une nouvelle consultation sur les dates de la présidentielle de 2027. Le calendrier des 18 avril et 2 mai est contesté, notamment en raison du 1er-Mai ; une option aux 11 et 25 avril est discutée. La réunion annoncée le 13 décembre ne vaut pas changement adopté des dates du scrutin.",
-    "angleNote": "Les contestataires du calendrier mettent en avant la participation et la sincérité du scrutin. Les médias généralistes et les chaînes d’information décrivent la reprise des consultations et les contraintes du calendrier. Le corpus documente surtout ce débat d’organisation électorale ; il ne permet pas de présenter tous les candidats comme unis derrière une même solution.",
+    "summary": "Les consultations du 15 décembre au ministère de l’Intérieur ne dégagent pas de consensus sur les dates de la présidentielle de 2027. Les options des 18 avril et 2 mai ou des 11 et 25 avril restent discutées ; Emmanuel Macron doit trancher. La réunion ne constitue donc pas l’adoption d’un nouveau calendrier ni une modification de la durée du mandat présidentiel.",
+    "angleNote": "Les candidats et partis confrontent contraintes de campagne, vacances scolaires et proximité du 1er-Mai. Certains dénoncent un calendrier défavorable à la participation ou à la sincérité du scrutin ; les récits généralistes détaillent les arguments pratiques. Le désaccord concerne l’organisation électorale, sans accord collectif établi sur une solution de remplacement.",
     "id": 143,
     "startAt": "2026-11-22T09:31:44.000Z",
     "endAt": null,
     "created_at": "2026-11-25T02:17:44.297Z",
-    "updatedAt": "2026-12-14T21:09:34.861Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
     "review_import_id": "review-2026-11-25-calendrier-presidentielle"
   },
   {
@@ -2211,7 +2211,7 @@
     "startAt": "2026-11-26T17:02:09.000Z",
     "endAt": null,
     "created_at": "2026-11-27T02:28:50.757Z",
-    "updatedAt": "2026-12-14T21:09:34.861Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
     "review_import_id": "review-2026-11-27-coalition-israel"
   },
   {
@@ -2245,15 +2245,15 @@
   {
     "category": "justice",
     "editorialStatus": "published",
-    "title": "Airbags Takata : des perquisitions révélées chez Stellantis et un équipementier",
+    "title": "Airbags Takata : un accord prévoit l’indemnisation de certains automobilistes immobilisés",
     "slug": "airbags-takata-novembre-2026",
-    "summary": "Le parquet de Paris confirme le 26 novembre des perquisitions chez Stellantis et Joyson Safety Systems France dans l’enquête sur les airbags Takata défectueux. Ces opérations, menées à des dates différentes, doivent éclairer la gestion d’un risque à l’origine d’accidents mortels, notamment outre-mer. Les investigations ne valent pas condamnation des entreprises.",
-    "angleNote": "Les récits convergent sur la gravité du risque et l’attente d’explications. Les représentants de victimes demandent d’établir quand les industriels connaissaient les défauts et pourquoi les rappels ont tardé ; les entreprises mettent en avant leur coopération. Le désaccord porte sur les responsabilités et la diligence des mesures, encore examinées par la justice.",
+    "summary": "Stellantis et Que Choisir Ensemble annoncent un accord d’indemnisation pour des automobilistes concernés par les airbags Takata et une immobilisation de leur véhicule. Les publications du 15 décembre détaillent des critères d’éligibilité et une procédure de demande à venir. Cet accord ne couvre pas automatiquement tous les propriétaires et ne tranche pas les responsabilités des enquêtes judiciaires.",
+    "angleNote": "Les médias de consommation et l’audiovisuel expliquent les conditions et le montant variable des indemnisations. La presse économique replace l’accord dans les conséquences des rappels pour le groupe. Les cadrages convergent sur la réparation annoncée, sans permettre de conclure à la satisfaction de tous les usagers ni à une clôture des procédures liées au scandale.",
     "id": 162,
     "startAt": "2026-11-26T11:11:34.000Z",
     "endAt": null,
     "created_at": "2026-11-27T02:28:50.757Z",
-    "updatedAt": "2026-11-27T02:28:50.757Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
     "review_import_id": "review-2026-11-27-airbags-takata"
   },
   {
@@ -2351,7 +2351,7 @@
     "id": 169,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-12-14T21:09:34.861Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
     "review_import_id": "review-2026-11-30-canon-biarritz"
   },
   {
@@ -2428,14 +2428,14 @@
     "startAt": "2026-11-29T00:00:00.000Z",
     "category": "politique",
     "editorialStatus": "published",
-    "title": "Budgets 2027 : quatre censures rejetées, nouveaux 49.3 sur les dépenses",
+    "title": "Budget 2027 : nouvelles censures et fronde de Renaissance sur des mesures fiscales rétroactives",
     "slug": "budget-etat-2027-novembre-2026",
-    "summary": "Le 14 décembre, le gouvernement échappe à quatre motions de censure et les parties recettes des budgets de l’État et de la Sécurité sociale sont considérées comme adoptées. Sébastien Lecornu engage de nouveaux 49.3 sur les dépenses. Les débats portent sur les impôts, les prestations et les économies. Ces étapes ne valent pas adoption définitive de l’ensemble des textes budgétaires.",
-    "angleNote": "L’exécutif défend la continuité financière et un effort partagé. Les oppositions et les analyses économiques contestent la répartition des hausses d’impôts et des coupes, notamment pour les plus précaires et les retraités. Le désaccord est marqué sur l’équité et la méthode ; l’échec des censures ne démontre pas une adhésion parlementaire commune à toutes les mesures.",
+    "summary": "Le 15 décembre, quatre motions de censure sont déposées après de nouveaux 49.3 sur les budgets de l’État et de la Sécurité sociale. Des députés Renaissance annoncent aussi vouloir saisir le Conseil constitutionnel contre des dispositions fiscales qu’ils jugent rétroactives. Le gouvernement défend ses arbitrages. Ces annonces ne préjugent ni du vote des censures ni d’une décision des Sages.",
+    "angleNote": "L’exécutif invoque la nécessité d’aboutir et la responsabilité financière. Des oppositions contestent les coupes, les impôts et leurs effets sociaux ; une partie du camp gouvernemental critique aussi la méthode fiscale. Le clivage traverse donc les soutiens habituels du pouvoir, sans que le désaccord sur une mesure équivaille à une volonté commune de censurer le gouvernement.",
     "id": 175,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-12-14T21:09:34.861Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
     "review_import_id": "review-2026-11-30-budget-etat-2027"
   },
   {
@@ -3303,7 +3303,7 @@
     "startAt": "2026-12-03T08:47:18.000Z",
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-14T21:09:34.861Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
     "review_import_id": "review-2026-12-04-peages"
   },
   {
@@ -3365,15 +3365,15 @@
   {
     "category": "international",
     "editorialStatus": "published",
-    "title": "Haïti : les opérations soutenues par les soldats salvadoriens suscitent espoirs et critiques",
+    "title": "Haïti : l’ONU recense près de 300 morts dans une offensive contre les gangs",
     "slug": "intervention-haiti-decembre-2026",
-    "summary": "Le déploiement de soldats salvadoriens en Haïti accompagne de nouvelles opérations contre les gangs de Port-au-Prince. Des saisies d’armes et des progrès sont rapportés par les autorités et les reportages. L’intervention pose aussi la question de sa durée et de ses effets politiques. Des succès locaux annoncés ne signifient pas une pacification du pays.",
-    "angleNote": "Les reportages télévisés privilégient les résultats visibles et l’espoir des habitants, tandis qu’une analyse de chercheur met en garde contre les limites des interventions étrangères. La radio décrit les opérations de police. Le désaccord porte sur la portée durable de la réponse militaire, avec une convergence sur la gravité des violences subies par la population.",
+    "summary": "Le 15 décembre, l’ONU annonce avoir recensé 297 morts et 150 blessés à Carrefour, près de Port-au-Prince, entre le 2 et le 10 décembre, pendant une offensive contre les gangs. Elle estime le bilan réel probablement plus élevé. Ces constats relancent les questions sur les opérations de sécurité et la protection des civils ; ils ne permettent pas d’attribuer indistinctement chaque mort au même auteur.",
+    "angleNote": "Les récits internationaux mettent au premier plan le bilan humain et les alertes sur les droits. La presse sociale insiste davantage sur les conséquences des opérations soutenues de l’extérieur. Le contraste avec les promesses de rétablissement de la sécurité est net ; le corpus ne permet pas de confondre tous les morts avec des membres de gangs ni de clore les responsabilités.",
     "id": 242,
     "startAt": "2026-12-01T05:39:31.000Z",
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-12T21:19:11.039Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
     "review_import_id": "review-2026-12-04-intervention-haiti"
   },
   {
@@ -3597,7 +3597,7 @@
     "startAt": "2026-12-01T21:07:50.000Z",
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
     "review_import_id": "review-2026-12-04-salaires-nao"
   },
   {
@@ -3695,7 +3695,7 @@
     "startAt": "2026-12-03T07:53:11.000Z",
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
     "review_import_id": "review-2026-12-04-datacenters"
   },
   {
@@ -3827,15 +3827,15 @@
   {
     "category": "economie",
     "editorialStatus": "published",
-    "title": "Conduite supervisée de Tesla : la France soutient une autorisation européenne",
+    "title": "Tesla : les États membres ouvrent la voie au système supervisé, une confirmation reste attendue",
     "slug": "tesla-conduite-decembre-2026",
-    "summary": "La France prévoit de soutenir, lors d’un vote européen annoncé le 15 décembre, l’autorisation du système de conduite supervisée de Tesla. La décision dépend encore d’une majorité d’États représentant une part suffisante de la population de l’Union. Il ne s’agit ni d’une autorisation française déjà applicable ni d’un véhicule dispensé de surveillance humaine.",
-    "angleNote": "La presse automobile et généraliste met en avant l’arrivée possible de la technologie et les conditions du vote européen. La distinction entre assistance supervisée et conduite autonome est centrale pour comprendre les enjeux de sécurité. Dans ce corpus, les publications convergent surtout sur le calendrier ; aucune opposition politique collective suffisamment étayée n’apparaît.",
+    "summary": "Le 15 décembre, les États membres donnent leur feu vert au déploiement européen d’un système de conduite supervisée de Tesla. Une confirmation de la Commission et des étapes de mise en service restent attendues ; la France est annoncée dans le calendrier de 2027. Il s’agit d’une assistance sous responsabilité du conducteur, et non d’une autorisation générale de rouler sans surveillance.",
+    "angleNote": "Les médias technologiques et économiques mettent en avant l’ouverture du marché et les étapes d’autorisation. Des témoignages radiophoniques soulignent aussi les limites et les comportements inattendus des aides à la conduite. Le contraste porte sur les bénéfices et la sécurité d’usage, sans assimiler un système supervisé à un véhicule entièrement autonome.",
     "id": 275,
     "startAt": "2026-12-04T15:29:44.000Z",
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
     "review_import_id": "review-2026-12-05-tesla-conduite"
   },
   {
@@ -3897,15 +3897,15 @@
   {
     "category": "politique",
     "editorialStatus": "published",
-    "title": "Mort de Quentin Deranque : controverse sur des messages attribués à Raphaël Arnault",
+    "title": "Mort de Quentin Deranque : Raphaël Arnault porte plainte en diffamation contre deux responsables du RN et de la droite",
     "slug": "deranque-messages-decembre-2026",
-    "summary": "Le 8 décembre, Raphaël Arnault conteste toute responsabilité dans la mort de Quentin Deranque, tandis que les appels à sa démission persistent après les révélations sur ses messages et ses liens militants. Le RN critique aussi les publications issues du dossier d’enquête. Les accusations, les réponses du député et l’état de la procédure doivent rester distingués.",
-    "angleNote": "Du centre à l’extrême droite, des responsables invoquent la responsabilité politique et demandent un retrait ; LFI conteste les accusations et maintient son soutien. Une autre tension concerne les révélations de presse, leur contenu et le respect de la vie privée. Le clivage est vif, mais les accusations de complicité ou d’illégalité des publications ne constituent pas des décisions judiciaires.",
+    "summary": "Le 15 décembre, l’avocate de Raphaël Arnault annonce deux plaintes en diffamation déposées contre Jordan Bardella et Marion Maréchal après leurs mises en cause liées à la mort de Quentin Deranque. Marion Maréchal conteste cette démarche et réitère ses accusations politiques. Ces plaintes ne constituent ni un jugement sur les propos ni une conclusion sur l’enquête relative au meurtre.",
+    "angleNote": "Les responsables qui mettent en cause l’élu invoquent une responsabilité politique ; sa défense conteste ces accusations par la voie judiciaire. Les récits généralistes distinguent les propos, les plaintes et l’enquête principale. Le clivage est fort sur l’interprétation des liens et des responsabilités, sans autoriser à transformer une proximité politique en culpabilité pénale établie.",
     "id": 280,
     "startAt": "2026-12-04T08:40:05.000Z",
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
     "review_import_id": "review-2026-12-05-deranque-messages"
   },
   {
@@ -4017,7 +4017,7 @@
     "id": 288,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
     "review_import_id": "review-2026-12-05-periscolaire-paris"
   },
   {
@@ -4143,7 +4143,7 @@
     "id": 297,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-06T21:29:42.183Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
     "review_import_id": "review-2026-12-05-visas-russes"
   },
   {
@@ -4199,7 +4199,7 @@
     "id": 301,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
     "review_import_id": "review-2026-12-05-martinez-agression"
   },
   {
@@ -4269,7 +4269,7 @@
     "id": 306,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-14T21:09:34.861Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
     "review_import_id": "review-2026-12-06-lepen-candidature"
   },
   {
@@ -4283,7 +4283,7 @@
     "id": 307,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-07T21:19:11.991Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
     "review_import_id": "review-2026-12-06-fifa-campagne"
   },
   {
@@ -4297,7 +4297,7 @@
     "id": 308,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-14T21:09:34.861Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
     "review_import_id": "review-2026-12-06-bollore-proces"
   },
   {
@@ -4339,7 +4339,7 @@
     "id": 311,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-14T21:09:34.861Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
     "review_import_id": "review-2026-12-06-lisnard-campagne"
   },
   {
@@ -4437,7 +4437,7 @@
     "id": 318,
     "endAt": null,
     "created_at": "2026-12-07T21:19:11.991Z",
-    "updatedAt": "2026-12-11T21:12:21.445Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
     "review_import_id": "review-2026-12-07-notredame-vitraux"
   },
   {
@@ -4521,7 +4521,7 @@
     "id": 324,
     "endAt": null,
     "created_at": "2026-12-07T21:19:11.991Z",
-    "updatedAt": "2026-12-07T21:19:11.991Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
     "review_import_id": "review-2026-12-07-jo2030-environnement"
   },
   {
@@ -4542,14 +4542,14 @@
     "startAt": "2026-12-07T00:00:00.000Z",
     "category": "international",
     "editorialStatus": "published",
-    "title": "Saxe-Anhalt : Ulrich Siegmund élu, l’AfD prend la tête du gouvernement régional",
+    "title": "En Saxe-Anhalt, l’AfD annonce un service de remigration et des changements dans l’audiovisuel",
     "slug": "saxe-anhalt-decembre-2026",
-    "summary": "Le 12 décembre, des dizaines de milliers de personnes manifestent en Allemagne contre l’arrivée de l’AfD à la tête de la Saxe-Anhalt. Ulrich Siegmund, élu ministre-président le 8, défend son programme et cherche à se normaliser auprès de ses homologues. Les appels à interdire le parti et ses projets régionaux restent distincts de décisions judiciaires ou de réformes déjà appliquées.",
-    "angleNote": "Les opposants mobilisés dénoncent une rupture démocratique et certains réclament l’interdiction du parti. Les dirigeants de l’AfD revendiquent leur légitimité électorale ; d’autres responsables maintiennent leurs distances tout en discutant les moyens juridiques. Le clivage porte sur la normalisation et la réponse institutionnelle, sans opinion uniforme de toute l’Allemagne.",
+    "summary": "Le 15 décembre, le gouvernement AfD de Saxe-Anhalt annonce une cellule chargée de la remigration, une semaine après l’élection d’Ulrich Siegmund à sa tête. Des publications décrivent aussi ses orientations sur l’audiovisuel public. Les critiques dénoncent les conséquences de ce programme ; les annonces ne constituent pas la réalisation déjà vérifiée de toutes les mesures envisagées.",
+    "angleNote": "L’exécutif régional invoque la lutte contre l’immigration illégale et la légitimité électorale. Les récits internationaux et des réactions de gauche dénoncent une rupture avec les droits et les garanties démocratiques. Le clivage est marqué sur la définition de la remigration et les moyens du pouvoir régional, sans attribuer le programme à l’ensemble des habitants du Land.",
     "id": 326,
     "endAt": null,
     "created_at": "2026-12-07T21:19:11.991Z",
-    "updatedAt": "2026-12-13T21:17:11.015Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
     "review_import_id": "review-2026-12-07-saxe-anhalt"
   },
   {
@@ -4619,7 +4619,7 @@
     "id": 331,
     "endAt": null,
     "created_at": "2026-12-07T21:19:11.991Z",
-    "updatedAt": "2026-12-14T21:09:34.861Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
     "review_import_id": "review-2026-12-07-valentin-nimes"
   },
   {
@@ -4731,7 +4731,7 @@
     "id": 339,
     "endAt": null,
     "created_at": "2026-12-07T21:19:11.991Z",
-    "updatedAt": "2026-12-12T21:19:11.039Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
     "review_import_id": "review-2026-12-07-nice-proces-appel"
   },
   {
@@ -4955,7 +4955,7 @@
     "startAt": "2026-12-08T08:16:00.000Z",
     "endAt": null,
     "created_at": "2026-12-09T21:16:29.042Z",
-    "updatedAt": "2026-12-14T21:09:34.861Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
     "review_import_id": "review-2026-12-09-cyber-ia-chiffrement"
   },
   {
@@ -4969,7 +4969,7 @@
     "id": 356,
     "endAt": null,
     "created_at": "2026-12-09T21:16:29.042Z",
-    "updatedAt": "2026-12-14T21:09:34.861Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
     "review_import_id": "review-2026-12-09-ginette-kolinka"
   },
   {
@@ -5319,7 +5319,7 @@
     "id": 381,
     "endAt": null,
     "created_at": "2026-12-10T21:17:17.020Z",
-    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
     "review_import_id": "review-2026-12-10-eustache-garde-vue"
   },
   {
@@ -5557,7 +5557,7 @@
     "id": 398,
     "endAt": null,
     "created_at": "2026-12-11T21:12:21.445Z",
-    "updatedAt": "2026-12-12T21:19:11.039Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
     "review_import_id": "review-2026-12-11-cessez-feu-ukraine"
   },
   {
@@ -5585,7 +5585,7 @@
     "id": 400,
     "endAt": null,
     "created_at": "2026-12-11T21:12:21.445Z",
-    "updatedAt": "2026-12-14T21:09:34.861Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
     "review_import_id": "review-2026-12-11-macron-antilles"
   },
   {
@@ -5641,7 +5641,7 @@
     "id": 404,
     "endAt": null,
     "created_at": "2026-12-11T21:12:21.445Z",
-    "updatedAt": "2026-12-14T21:09:34.861Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
     "review_import_id": "review-2026-12-11-onu-nusseibeh"
   },
   {
@@ -5809,7 +5809,7 @@
     "id": 416,
     "endAt": null,
     "created_at": "2026-12-12T21:19:11.039Z",
-    "updatedAt": "2026-12-14T21:09:34.861Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
     "review_import_id": "review-2026-12-12-serbie-explosions"
   },
   {
@@ -5963,21 +5963,21 @@
     "id": 427,
     "endAt": null,
     "created_at": "2026-12-13T21:17:11.015Z",
-    "updatedAt": "2026-12-14T21:09:34.861Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
     "review_import_id": "review-2026-12-13-marion-wagon-adn"
   },
   {
     "startAt": "2026-12-13",
     "category": "international",
     "editorialStatus": "published",
-    "title": "Au G20 de Miami, les Européens contestent le discours de Poutine sur l’Ukraine",
+    "title": "Au G20, tensions sur l’Ukraine et désaccords sur la régulation de l’intelligence artificielle",
     "slug": "g20-miami-preparatifs-decembre-2026",
-    "summary": "Le G20 s’ouvre le 14 décembre à Miami, sur le golf de Donald Trump. Vladimir Poutine intervient par visioconférence et défend l’offensive russe ; les dirigeants européens lui demandent de mettre fin à la guerre. Emmanuel Macron lie une levée des sanctions à cet arrêt. Le sommet aborde aussi les échanges et l’IA ; ces déclarations ne constituent pas un accord de paix conclu.",
-    "angleNote": "Les récits diplomatiques insistent sur les tensions entre Moscou et les Européens. Les médias économiques suivent les échanges et les matières premières ; une partie de la presse critique la personnalisation du sommet et les intérêts privés de son hôte. Ces axes se superposent, sans transformer les appels à négocier en convergence sur les conditions d’une paix.",
+    "summary": "Le 15 décembre, le G20 de Miami se conclut après de nouveaux désaccords sur l’Ukraine et l’IA. Les Européens contestent les propos de Sergueï Lavrov sur Kiev ; Donald Trump rejette une régulation internationale de l’intelligence artificielle. Des dirigeants alertent sur ses risques et ses effets économiques. Les déclarations du sommet ne constituent pas un accord de paix ni un cadre commun de régulation.",
+    "angleNote": "Les récits diplomatiques soulignent la confrontation entre la Russie et les Européens. Les cadrages économiques et technologiques opposent liberté d’innovation, partage des gains et maîtrise des risques. Une partie de la presse critique la personnalisation du sommet. Ces divergences se croisent, sans réduire tous les participants à deux blocs homogènes sur l’ensemble des dossiers.",
     "id": 428,
     "endAt": null,
     "created_at": "2026-12-13T21:17:11.015Z",
-    "updatedAt": "2026-12-14T21:09:34.861Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
     "review_import_id": "review-2026-12-13-g20-miami-preparatifs"
   },
   {
@@ -6103,7 +6103,7 @@
     "id": 437,
     "endAt": null,
     "created_at": "2026-12-14T21:09:34.861Z",
-    "updatedAt": "2026-12-14T21:09:34.861Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
     "review_import_id": "review-2026-12-14-raoni-hommages"
   },
   {
@@ -6131,7 +6131,7 @@
     "id": 439,
     "endAt": null,
     "created_at": "2026-12-14T21:09:34.861Z",
-    "updatedAt": "2026-12-14T21:09:34.861Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
     "review_import_id": "review-2026-12-14-rima-hassan-sanction"
   },
   {
@@ -6145,7 +6145,7 @@
     "id": 440,
     "endAt": null,
     "created_at": "2026-12-14T21:09:34.861Z",
-    "updatedAt": "2026-12-14T21:09:34.861Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
     "review_import_id": "review-2026-12-14-billets-euros"
   },
   {
@@ -6173,7 +6173,7 @@
     "id": 442,
     "endAt": null,
     "created_at": "2026-12-14T21:09:34.861Z",
-    "updatedAt": "2026-12-14T21:09:34.861Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
     "review_import_id": "review-2026-12-14-miss-france-politique"
   },
   {
@@ -6187,7 +6187,7 @@
     "id": 443,
     "endAt": null,
     "created_at": "2026-12-14T21:09:34.861Z",
-    "updatedAt": "2026-12-14T21:09:34.861Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
     "review_import_id": "review-2026-12-14-le-pen-reunion"
   },
   {
@@ -6245,5 +6245,271 @@
     "created_at": "2026-12-14T21:09:34.861Z",
     "updatedAt": "2026-12-14T21:09:34.861Z",
     "review_import_id": "review-2026-12-14-lithium-alsace"
+  },
+  {
+    "startAt": "2026-12-15",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Récompensée à Strasbourg, la CPI demande une protection concrète contre les sanctions américaines",
+    "slug": "sanctions-cpi-decembre-2026",
+    "summary": "Le 15 décembre, la Cour pénale internationale reçoit le prix Sakharov au Parlement européen et demande des mesures concrètes face aux sanctions américaines. Ses représentants décrivent leurs difficultés bancaires et matérielles et appellent les Européens à protéger son fonctionnement. La distinction ne lève pas les sanctions et ne règle pas à elle seule les obstacles dénoncés.",
+    "angleNote": "Les récits internationaux et indépendants privilégient les conséquences concrètes des sanctions et la défense de la justice internationale. Des responsables européens invoquent aussi la souveraineté face aux pressions américaines. Le clivage oppose le soutien à la Cour à la politique de Washington ; le corpus ne permet pas de mesurer un accord européen sur les moyens de protection.",
+    "id": 448,
+    "endAt": null,
+    "created_at": "2026-12-15T21:08:21.078Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
+    "review_import_id": "review-2026-12-15-sanctions-cpi"
+  },
+  {
+    "startAt": "2026-12-15",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Un rapport maritime alerte sur l’ampleur du trafic de cocaïne vers l’Europe",
+    "slug": "cocaine-europe-rapport-decembre-2026",
+    "summary": "Le 15 décembre, le Centre d’analyse et d’opérations maritimes contre les stupéfiants rend public un rapport sur le trafic de cocaïne vers l’Europe. Il décrit un marché en expansion et des moyens de transport difficiles à intercepter, dont des semi-submersibles. L’agence appelle à renforcer la réponse collective ; les publications reprennent son diagnostic, sans en faire des données toutes indépendantes.",
+    "angleNote": "La presse éditoriale et l’audiovisuel privilégient l’ampleur du marché et les difficultés de la lutte maritime. Les cadrages convergent sur l’alerte institutionnelle et la coordination entre États. Le corpus contient surtout la présentation du rapport : il ne suffit pas à comparer les positions sur la prévention, la répression ou d’autres politiques des drogues.",
+    "id": 449,
+    "endAt": null,
+    "created_at": "2026-12-15T21:08:21.078Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
+    "review_import_id": "review-2026-12-15-cocaine-europe-rapport"
+  },
+  {
+    "startAt": "2026-12-15",
+    "category": "medias",
+    "editorialStatus": "published",
+    "title": "Sarah Knafo annonce une action en justice après une chronique de Radio Nova",
+    "slug": "knafo-radio-nova-decembre-2026",
+    "summary": "Le 15 décembre, Sarah Knafo annonce vouloir attaquer Radio Nova en justice après une chronique de Pierre-Emmanuel Barré, diffusée le 13 décembre et comportant des propos sexuels à son sujet. L’eurodéputée dénonce leur caractère obscène et reçoit des soutiens. L’annonce d’une action ne constitue pas un jugement sur les propos ni une condamnation de la station.",
+    "angleNote": "Les soutiens conservateurs de l’élue dénoncent une insulte sexiste et ce qu’ils estiment être une différence de traitement politique. Les récits généralistes replacent les propos dans une chronique visant ses positions sur l’immigration. Le désaccord porte sur les limites de la satire et l’égalité de traitement ; les réponses de tous les groupes féministes ne sont pas documentées.",
+    "id": 450,
+    "endAt": null,
+    "created_at": "2026-12-15T21:08:21.078Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
+    "review_import_id": "review-2026-12-15-knafo-radio-nova"
+  },
+  {
+    "startAt": "2026-12-11",
+    "category": "politique",
+    "editorialStatus": "published",
+    "title": "L’Eure conteste une pénalité de 90 000 euros liée à la parité dans sa direction",
+    "slug": "eure-parite-decembre-2026",
+    "summary": "Le président du département de l’Eure dénonce une pénalité annuelle de 90 000 euros pour non-respect des règles de représentation des sexes dans sa direction générale, majoritairement féminine. Son message du 11 décembre est repris par plusieurs médias le 15. Le litige porte sur des postes dirigeants et les règles qui leur sont applicables, et non sur la part de femmes dans tous les effectifs.",
+    "angleNote": "L’audiovisuel et un commentaire conservateur soulignent le paradoxe dénoncé par le département : une règle d’équilibre peut aussi sanctionner une majorité féminine. Le débat porte sur le recrutement et l’application des quotas. Les publications retenues documentent surtout cette contestation ; elles ne donnent pas une réponse administrative assez complète pour conclure à l’illégalité de la pénalité.",
+    "id": 451,
+    "endAt": null,
+    "created_at": "2026-12-15T21:08:21.078Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
+    "review_import_id": "review-2026-12-15-eure-parite"
+  },
+  {
+    "startAt": "2026-12-15",
+    "category": "social",
+    "editorialStatus": "published",
+    "title": "Le bilan démographique relance les débats sur le vieillissement, les naissances et l’immigration",
+    "slug": "demographie-france-decembre-2026",
+    "summary": "Dans son rapport publié le 15 décembre, l’Ined décrit une France vieillissante : en 2025, les décès ont dépassé les naissances et le solde migratoire a soutenu la croissance de la population. La baisse des naissances semble toutefois ralentir en 2026. Ces indicateurs portent sur des périodes et des mesures différentes ; ils alimentent les débats sur les services publics et les politiques familiales.",
+    "angleNote": "Les médias généralistes expliquent les évolutions d’âge et le rôle du solde migratoire. Les récits politiques confrontent réponses familiales, services publics, retraites et immigration ; la presse sociale souligne les enjeux d’accompagnement plutôt qu’une seule injonction à avoir des enfants. Le clivage concerne les réponses au vieillissement, sans consensus sur leurs causes ni leurs effets.",
+    "id": 452,
+    "endAt": null,
+    "created_at": "2026-12-15T21:08:21.078Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
+    "review_import_id": "review-2026-12-15-demographie-france"
+  },
+  {
+    "startAt": "2026-12-14",
+    "category": "environnement",
+    "editorialStatus": "published",
+    "title": "Une commission du Parlement européen ouvre la voie au retour d’aides aux navires de pêche",
+    "slug": "peche-subventions-europe-decembre-2026",
+    "summary": "Le 14 décembre au soir, la commission de la pêche du Parlement européen adopte une position budgétaire ouvrant la voie au rétablissement d’aides à la construction de navires. Des organisations écologiques dénoncent un risque de surpêche. Ce vote préparatoire concerne les négociations du budget 2028-2034 ; il ne constitue pas un versement immédiat ni l’adoption définitive de toutes ces aides.",
+    "angleNote": "La presse écologique et sociale relaie les critiques d’ONG sur les capacités de pêche et l’état des océans. Elle souligne une coalition dépassant la seule droite dans le vote en commission. Le désaccord documenté oppose les aides envisagées aux craintes de surexploitation ; les arguments complets des bénéficiaires potentiels et de tous les élus favorables ne sont pas présents.",
+    "id": 453,
+    "endAt": null,
+    "created_at": "2026-12-15T21:08:21.078Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
+    "review_import_id": "review-2026-12-15-peche-subventions-europe"
+  },
+  {
+    "startAt": "2026-12-15",
+    "category": "environnement",
+    "editorialStatus": "published",
+    "title": "Le Parlement européen vote un assouplissement de l’objectif automobile pour 2035",
+    "slug": "thermiques-2035-decembre-2026",
+    "summary": "Le 15 décembre, le Parlement européen vote un assouplissement des objectifs d’émissions automobiles pour 2035, ouvrant une place à certains véhicules thermiques ou hybrides sous conditions. Les États membres doivent encore valider le dispositif. Cette étape ne signifie ni suppression de toutes les exigences climatiques ni autorisation immédiate et générale de vendre n’importe quel véhicule.",
+    "angleNote": "Les soutiens à droite mettent en avant l’industrie, le prix des véhicules et la concurrence chinoise. Des récits critiques présentent l’assouplissement comme un recul écologique, tandis que les médias économiques détaillent les conditions. Le clivage est marqué sur le rythme de transition et la protection industrielle, sans assimiler toutes les technologies aux mêmes émissions.",
+    "id": 454,
+    "endAt": null,
+    "created_at": "2026-12-15T21:08:21.078Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
+    "review_import_id": "review-2026-12-15-thermiques-2035"
+  },
+  {
+    "startAt": "2026-12-15",
+    "category": "politique",
+    "editorialStatus": "published",
+    "title": "Le Parlement adopte définitivement le texte renforçant les obligations de cybersécurité",
+    "slug": "cybersecurite-parlement-decembre-2026",
+    "summary": "Le 15 décembre, le Parlement adopte définitivement le projet de loi sur la cybersécurité, destiné notamment à transposer des directives européennes. Il renforce les obligations de milliers d’entités publiques et privées et les pouvoirs de l’Anssi. Le vote ouvre une nouvelle étape de mise en œuvre ; il ne signifie pas que toutes les organisations sont déjà conformes ou protégées contre toute attaque.",
+    "angleNote": "La presse généraliste insiste sur le retard de transposition et la multiplication des attaques. Le gouvernement présente le texte comme un renforcement de la résilience ; les publications signalent aussi l’opposition de LFI au vote. Le corpus explique davantage les objectifs institutionnels que les motifs détaillés de chaque groupe ou les difficultés d’application concrète.",
+    "id": 455,
+    "endAt": null,
+    "created_at": "2026-12-15T21:08:21.078Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
+    "review_import_id": "review-2026-12-15-cybersecurite-parlement"
+  },
+  {
+    "startAt": "2026-12-14",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Au Venezuela, une grâce annoncée pour environ 1 200 personnes liées au conflit politique",
+    "slug": "prisonniers-venezuela-decembre-2026",
+    "summary": "Les autorités vénézuéliennes annoncent le 14 décembre une grâce concernant environ 1 200 personnes poursuivies ou condamnées dans des affaires politiques. Les publications décrivent des libérations et des scènes de joie, tout en précisant que tous les bénéficiaires n’étaient pas détenus. La mesure ne signifie donc pas la libération de 1 200 prisonniers ni la fin de toutes les poursuites politiques.",
+    "angleNote": "La presse internationale met en avant la joie des proches et la portée du geste des autorités. Les explications soulignent aussi les limites du décompte et la situation politique du pays. Les cadrages convergent sur une ouverture, sans permettre de conclure à une réconciliation accomplie ou à la disparition des désaccords sur les droits et les libertés.",
+    "id": 456,
+    "endAt": null,
+    "created_at": "2026-12-15T21:08:21.078Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
+    "review_import_id": "review-2026-12-15-prisonniers-venezuela"
+  },
+  {
+    "startAt": "2026-12-15",
+    "category": "societe",
+    "editorialStatus": "published",
+    "title": "L’extinction de la 2G met sous pression téléalarmes, téléassistance et anciens équipements",
+    "slug": "metiers-fin-2g-decembre-2026",
+    "summary": "Les publications du 15 décembre décrivent la fin des réseaux 2G dans l’Hexagone et ses conséquences pour des équipements encore dépendants de cette technologie. Des téléalarmes d’ascenseurs, dispositifs de téléassistance et anciens téléphones doivent être adaptés. Le calendrier et les solutions dépendent des opérateurs et des appareils ; cela ne signifie pas que tous ces services cessent de fonctionner.",
+    "angleNote": "Les récits généralistes détaillent les usages touchés et la modernisation des réseaux. La presse conservatrice et l’audiovisuel insistent aussi sur les coûts et les risques pour des équipements encore utilisables. Le contraste oppose bénéfices de la transition technique et continuité des services, sans démontrer que tous les ascenseurs ou tous les usagers sont exposés de la même façon.",
+    "id": 457,
+    "endAt": null,
+    "created_at": "2026-12-15T21:08:21.078Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
+    "review_import_id": "review-2026-12-15-metiers-fin-2g"
+  },
+  {
+    "startAt": "2026-12-14",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "À Fleury-Mérogis, une surveillante tuée à son domicile ; une enquête pour meurtre sur conjoint ouverte",
+    "slug": "fleury-feminicide-decembre-2026",
+    "summary": "Une surveillante pénitentiaire est tuée le 14 décembre au soir dans son logement de fonction à Fleury-Mérogis. Son compagnon est interpellé et placé en garde à vue ; le parquet ouvre une enquête pour meurtre sur conjoint. Le ministère de la Justice exprime son soutien aux proches et collègues. Les investigations se poursuivent et la garde à vue ne constitue pas une déclaration de culpabilité.",
+    "angleNote": "Les médias généralistes et audiovisuels rapportent les circonstances et la piste conjugale, tandis que le discours ministériel met en avant le soutien aux proches et aux personnels. Le corpus converge sur la gravité des faits, sans affrontement politique constitué. Il ne permet pas de transformer les premières constatations en conclusions définitives sur les responsabilités.",
+    "id": 458,
+    "endAt": null,
+    "created_at": "2026-12-15T21:08:21.078Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
+    "review_import_id": "review-2026-12-15-fleury-feminicide"
+  },
+  {
+    "startAt": "2026-12-15",
+    "category": "social",
+    "editorialStatus": "published",
+    "title": "Arrêts de travail : syndicats et patronat demandent de prolonger les négociations",
+    "slug": "arrets-travail-negociations-decembre-2026",
+    "summary": "Le 15 décembre, syndicats et patronat demandent au gouvernement plus de temps pour négocier une réforme des arrêts de travail, à laquelle est associé un objectif d’un milliard d’euros d’économies. Le ministre du Travail se dit ouvert à un délai supplémentaire. Cette convergence sur le calendrier ne signifie pas qu’un accord soit trouvé sur les mesures ou leur répartition.",
+    "angleNote": "La presse sociale et économique souligne le manque de temps, de données et d’études d’impact invoqué par les partenaires. L’exécutif met en avant la nécessité d’une réforme et l’objectif budgétaire. Le contraste concerne le rythme et les garanties de la négociation ; une demande commune de délai ne prouve pas une convergence entre syndicats et employeurs sur le fond.",
+    "id": 459,
+    "endAt": null,
+    "created_at": "2026-12-15T21:08:21.078Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
+    "review_import_id": "review-2026-12-15-arrets-travail-negociations"
+  },
+  {
+    "startAt": "2026-12-14",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "La Colombie annonce rompre ses relations diplomatiques avec Cuba et le Nicaragua",
+    "slug": "colombie-rupture-diplomatique-decembre-2026",
+    "summary": "Le 14 décembre, le président colombien annonce la rupture des relations diplomatiques avec Cuba et le Nicaragua et donne vingt-quatre heures à leurs personnels diplomatiques pour partir. Il invoque des violations des droits humains ; Cuba dénonce l’alignement de Bogota sur Washington. Il s’agit d’une décision diplomatique, sans annonce dans ce corpus d’une rupture de tous les échanges entre les populations.",
+    "angleNote": "La radio et les récits internationaux replacent cette décision dans le virage du pouvoir colombien et ses liens avec les États-Unis. Les arguments de défense des droits sont opposés à l’accusation cubaine de subordination à Washington. Le clivage est diplomatique et idéologique ; les reprises ne permettent pas d’attribuer une opinion collective aux habitants des pays concernés.",
+    "id": 460,
+    "endAt": null,
+    "created_at": "2026-12-15T21:08:21.078Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
+    "review_import_id": "review-2026-12-15-colombie-rupture-diplomatique"
+  },
+  {
+    "startAt": "2026-12-15",
+    "category": "environnement",
+    "editorialStatus": "published",
+    "title": "Un rapport critique la surveillance et la transparence sur les pesticides dans l’eau potable",
+    "slug": "eau-pesticides-surveillance-decembre-2026",
+    "summary": "Le 15 décembre, Générations Futures publie un rapport critiquant la surveillance des pesticides dans l’eau potable et l’accès aux informations. L’association estime que les bilans sous-évaluent une partie de la contamination et demande une réponse publique renforcée. Ces accusations sont attribuées à l’ONG ; elles ne constituent pas une mesure unique de la qualité de l’eau dans chaque commune.",
+    "angleNote": "La presse écologique et généraliste met en avant la transparence, la protection des captages et les limites des contrôles. Les cadrages convergent vers une critique de la réponse publique à partir du même rapport. Le corpus ne documente pas encore une confrontation complète avec les autorités ; les nitrates et les études sur d’autres contaminants restent distingués de ce dossier.",
+    "id": 461,
+    "endAt": null,
+    "created_at": "2026-12-15T21:08:21.078Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
+    "review_import_id": "review-2026-12-15-eau-pesticides-surveillance"
+  },
+  {
+    "startAt": "2026-12-15",
+    "category": "economie",
+    "editorialStatus": "published",
+    "title": "Meta sanctionné de 275 millions d’euros pour ses pratiques de vérification publicitaire",
+    "slug": "meta-publicite-amende-decembre-2026",
+    "summary": "Le 15 décembre, l’Autorité de la concurrence inflige à Meta une amende de 275 millions d’euros pour abus de position dominante dans l’accès à ses partenariats de vérification publicitaire. Elle juge discriminatoires certaines conditions imposées aux prestataires indépendants. Cette décision porte sur le marché publicitaire ; elle ne concerne pas une panne de ses réseaux ni une fermeture des plateformes.",
+    "angleNote": "Les médias économiques décrivent les conditions d’accès aux données et les effets sur les prestataires indépendants. La presse généraliste souligne le montant de la sanction et la régulation des grandes plateformes. Les cadrages convergent sur la décision ; le corpus n’offre pas une confrontation assez détaillée des arguments du régulateur, du groupe et de tous ses concurrents.",
+    "id": 462,
+    "endAt": null,
+    "created_at": "2026-12-15T21:08:21.078Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
+    "review_import_id": "review-2026-12-15-meta-publicite-amende"
+  },
+  {
+    "startAt": "2026-12-10",
+    "category": "social",
+    "editorialStatus": "published",
+    "title": "La grève des techniciens d’OVHcloud s’étend à plusieurs centres de données",
+    "slug": "ovh-greve-decembre-2026",
+    "summary": "Commencée le 10 décembre à Gravelines, la grève de techniciens d’OVHcloud s’étend à Strasbourg et Roubaix, selon les publications du 15 décembre. Les salariés réclament des effectifs, des hausses de salaire et une prime liée à la chaleur. Les témoignages décrivent leurs conditions de travail ; ils ne permettent pas d’affirmer que l’ensemble des services hébergés sont interrompus.",
+    "angleNote": "La presse locale indépendante décrit les conditions de travail et les solidarités entre sites ; les médias spécialisés rapprochent ces revendications de l’activité économique du groupe. Les récits convergent sur les demandes salariales et les moyens. Le corpus donne surtout la parole aux grévistes et ne permet pas de présenter la réponse complète de la direction ou l’avis de tous les salariés.",
+    "id": 463,
+    "endAt": null,
+    "created_at": "2026-12-15T21:08:21.078Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
+    "review_import_id": "review-2026-12-15-ovh-greve"
+  },
+  {
+    "startAt": "2026-12-15",
+    "category": "social",
+    "editorialStatus": "published",
+    "title": "Le déremboursement du Zoladex soulève la question du prix et de l’accès aux traitements",
+    "slug": "zoladex-remboursement-decembre-2026",
+    "summary": "Des publications du 15 décembre signalent le déremboursement du Zoladex, utilisé pour certains cancers, après un désaccord sur son prix et une demande du laboratoire. Le médicament reste disponible sur ordonnance. Les récits décrivent les inquiétudes de patients et le cadre de la décision ; ils ne permettent pas de déterminer la solution adaptée à une situation médicale individuelle.",
+    "angleNote": "La presse généraliste donne une place aux témoignages et aux difficultés d’accès. L’audiovisuel explique la décision tarifaire et ses conséquences pratiques. Le contraste porte sur l’accès aux soins et les conditions économiques de prise en charge ; les publications ne suffisent pas à comparer médicalement les alternatives ni à attribuer un avis commun à tous les patients.",
+    "id": 464,
+    "endAt": null,
+    "created_at": "2026-12-15T21:08:21.078Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
+    "review_import_id": "review-2026-12-15-zoladex-remboursement"
+  },
+  {
+    "startAt": "2026-12-14",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Washington et New Delhi annoncent un accord commercial au G20, des modalités restent à finaliser",
+    "slug": "g20-inde-usa-decembre-2026",
+    "summary": "En marge du G20 de Miami, les États-Unis et l’Inde annoncent le 14 décembre un accord commercial après des mois de négociations. Il concerne les barrières tarifaires et le développement des échanges, avec un objectif de 500 milliards de dollars d’ici à 2030. Les détails doivent encore être précisés ; ce montant ne correspond pas à des achats déjà réalisés ni à un versement immédiat.",
+    "angleNote": "La presse économique détaille les objectifs commerciaux ; la radio et les récits internationaux replacent l’annonce dans la diplomatie de Trump et les discussions sur les droits de douane. Les cadrages convergent sur un rapprochement, tout en laissant ouvertes les modalités. Le corpus ne permet pas de conclure à un soutien commun des agriculteurs, industriels ou salariés des deux pays.",
+    "id": 465,
+    "endAt": null,
+    "created_at": "2026-12-15T21:08:21.078Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
+    "review_import_id": "review-2026-12-15-g20-inde-usa"
+  },
+  {
+    "startAt": "2026-12-15",
+    "category": "environnement",
+    "editorialStatus": "published",
+    "title": "La baisse des émissions industrielles interrogée au regard des fermetures et de l’activité",
+    "slug": "industrie-emissions-decembre-2026",
+    "summary": "Un rapport du Réseau Action Climat et de France Nature Environnement, publié le 15 décembre, examine les émissions des grands sites industriels français. Il attribue une partie de leur recul à la baisse d’activité et aux fermetures, au-delà des efforts de décarbonation. L’analyse distingue donc résultat climatique et transformation des procédés ; ces facteurs ne se confondent pas.",
+    "angleNote": "La presse économique privilégie les coûts et les obstacles à l’investissement ; les récits écologiques questionnent le bilan valorisé par l’exécutif. Les publications convergent sur la nécessité de distinguer décarbonation et désindustrialisation. Le clivage porte sur l’interprétation du progrès et ses moyens, à partir de données largement communes plutôt que d’enquêtes toutes indépendantes.",
+    "id": 466,
+    "endAt": null,
+    "created_at": "2026-12-15T21:08:21.078Z",
+    "updatedAt": "2026-12-15T21:08:21.078Z",
+    "review_import_id": "review-2026-12-15-industrie-emissions"
   }
 ]
