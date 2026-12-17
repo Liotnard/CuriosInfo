@@ -217,7 +217,7 @@
     "startAt": "2026-11-08T08:37:24.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-16T21:13:27.446Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-11-15-mobilisation-novembre",
     "category": "social",
     "editorialStatus": "published"
@@ -459,7 +459,7 @@
     "startAt": "2026-11-09T08:12:23.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-09T21:26:40.475Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-11-15-nvidia-huang",
     "category": "economie",
     "editorialStatus": "published"
@@ -691,15 +691,15 @@
   {
     "category": "economie",
     "editorialStatus": "published",
-    "title": "L’Assemblée vote un texte permettant de débloquer une partie de l’épargne salariale",
+    "title": "Le Parlement adopte un déblocage exceptionnel de l’épargne salariale",
     "slug": "epargne-salariale-novembre-2026",
-    "summary": "L’Assemblée nationale adopte un texte autorisant un déblocage de l’épargne salariale dans la limite de 10 000 euros, par 95 voix contre 34. Déjà examiné au Sénat, le dispositif doit encore faire l’objet d’un compromis entre les deux chambres. Ce vote du 16 novembre ne signifie donc pas que les salariés peuvent déjà utiliser cette possibilité.",
-    "angleNote": "Le gouvernement présente le déblocage comme un soutien au pouvoir d’achat ; Libération rapporte que la gauche y voit une fausse solution. Le Figaro détaille les conditions envisagées et la suite du parcours parlementaire. Le désaccord porte sur l’efficacité d’un recours à l’épargne des salariés face aux difficultés de revenu, plutôt que sur un droit déjà entré en vigueur.",
+    "summary": "Le 17 décembre, le Parlement adopte définitivement un texte permettant un déblocage exceptionnel de l’épargne salariale jusqu’à 7 500 euros pendant un an. Il prévoit aussi un nouveau cas lié au premier enfant. La mesure concerne les salariés disposant de cette épargne ; elle ne constitue pas un versement de l’État à tous les ménages.",
+    "angleNote": "L’audiovisuel privilégie le gain de souplesse pour les salariés concernés, tandis que la presse financière détaille le dispositif. Le récit du vote relève une opposition à gauche, sans expliciter à lui seul tous ses arguments. La couverture converge sur le contenu adopté ; elle ne permet pas d’en déduire un accord général sur ses effets pour le pouvoir d’achat.",
     "id": 51,
     "startAt": "2026-11-16T19:51:42.000Z",
     "endAt": null,
     "created_at": "2026-11-17T00:29:05.272Z",
-    "updatedAt": "2026-11-18T21:09:06.095Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-11-17-epargne-salariale"
   },
   {
@@ -1252,14 +1252,14 @@
     "startAt": "2026-11-18T00:00:00.000Z",
     "category": "politique",
     "editorialStatus": "published",
-    "title": "Après le ralliement écologiste à Mélenchon, Tondelier précise ses exigences sur l’antisémitisme",
+    "title": "Après les écologistes, les adhérents de l’Après choisissent de soutenir la campagne Mélenchon",
     "slug": "alliance-gauche-novembre-2026",
-    "summary": "Après le vote favorable à l’accord avec LFI, Marine Tondelier demande le 14 décembre à Jean-Luc Mélenchon des paroles fortes et sincères contre l’antisémitisme. Elle présente cette exigence comme une ligne rouge personnelle et politique. Les soutiens défendent la coalition, tandis que départs et critiques persistent. L’accord majoritaire ne résout donc pas toutes les divergences internes.",
-    "angleNote": "Les soutiens écologistes et insoumis valorisent les perspectives de rassemblement. Des dissidents contestent l’autonomie et la cohérence du choix ; à droite, des critiques portent notamment sur l’énergie et le nucléaire. L’exigence exprimée sur l’antisémitisme documente aussi une tension entre alliés, sans permettre d’assimiler chaque désaccord à un rejet de la coalition.",
+    "summary": "Le 17 décembre, le mouvement l’Après annonce que 67,2 % de ses adhérents consultés ont choisi de participer à la campagne de Jean-Luc Mélenchon, tout en maintenant leurs critiques. Ce ralliement suit l’accord écologiste-LFI et les réserves exprimées sur l’antisémitisme. Il n’équivaut ni à une fusion des organisations ni à l’unanimité de la gauche.",
+    "angleNote": "Les partisans du rassemblement mettent en avant l’accès au second tour et l’action commune. Les récits politiques soulignent les tensions persistantes, les critiques maintenues et les désaccords locaux. Le débat reste marqué sur les conditions de l’union, sans réduire les soutiens à un alignement intégral ni les réserves à un refus de toute campagne commune.",
     "id": 91,
     "endAt": null,
     "created_at": "2026-11-20T01:43:56.246Z",
-    "updatedAt": "2026-12-16T21:13:27.446Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-11-20-alliance-gauche"
   },
   {
@@ -1329,7 +1329,7 @@
     "id": 96,
     "endAt": null,
     "created_at": "2026-11-20T01:43:56.246Z",
-    "updatedAt": "2026-12-16T21:13:27.446Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-11-20-cout-violences-octobre"
   },
   {
@@ -1574,14 +1574,14 @@
     "startAt": "2026-11-20T00:00:00.000Z",
     "category": "justice",
     "editorialStatus": "published",
-    "title": "Usage des armes : la présomption votée au Parlement suscite une forte opposition",
+    "title": "Usage des armes par la police : le Conseil constitutionnel valide la loi avec des réserves",
     "slug": "usage-armes-police-novembre-2026",
-    "summary": "Le Parlement adopte définitivement le 20 novembre un texte instaurant une présomption de respect du cadre légal d’usage des armes pour policiers et gendarmes. La gauche annonce une saisine constitutionnelle. Le vote ne supprime pas les exigences de nécessité et de proportionnalité ; une vidéo de jeunes dénonçant ce texte à l’Assemblée provoque aussi une polémique.",
-    "angleNote": "Le gouvernement, la droite et le RN défendent la protection des agents ; Panot et Roussel dénoncent un recul des garanties pour les citoyens. Le Monde et Mediapart soulignent les critiques, tandis que les autres médias suivent le vote et la polémique dans l’hémicycle. Clivage fort sur l’équilibre entre sécurité policière, preuve et contrôle de la force.",
+    "summary": "Le 17 décembre, le Conseil constitutionnel valide avec des réserves la loi instaurant une présomption d’usage légal des armes par les forces de l’ordre. Les soutiens invoquent une sécurisation de l’action policière, les opposants redoutent une réduction du contrôle. La décision n’efface ni l’examen des circonstances d’un tir ni les droits des personnes concernées.",
+    "angleNote": "La droite parlementaire défend une protection de ceux qui interviennent. La presse de gauche et indépendante critique un risque d’impunité, tandis que les récits juridiques détaillent les réserves du Conseil. Le clivage est fort sur l’équilibre entre sécurité et contrôle de la force publique, sans que la loi puisse être assimilée à une autorisation générale de tirer.",
     "id": 114,
     "endAt": null,
     "created_at": "2026-11-25T02:17:44.297Z",
-    "updatedAt": "2026-12-07T21:19:11.991Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-11-25-usage-armes-police"
   },
   {
@@ -1595,7 +1595,7 @@
     "id": 115,
     "endAt": null,
     "created_at": "2026-11-25T02:17:44.297Z",
-    "updatedAt": "2026-12-14T21:09:34.861Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-11-25-regle-or"
   },
   {
@@ -1917,7 +1917,7 @@
     "id": 138,
     "endAt": null,
     "created_at": "2026-11-25T02:17:44.297Z",
-    "updatedAt": "2026-11-25T02:17:44.297Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-11-25-decouvert-bancaire"
   },
   {
@@ -2211,7 +2211,7 @@
     "startAt": "2026-11-26T17:02:09.000Z",
     "endAt": null,
     "created_at": "2026-11-27T02:28:50.757Z",
-    "updatedAt": "2026-12-16T21:13:27.446Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-11-27-coalition-israel"
   },
   {
@@ -2435,7 +2435,7 @@
     "id": 175,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-12-16T21:13:27.446Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-11-30-budget-etat-2027"
   },
   {
@@ -2750,14 +2750,14 @@
     "startAt": "2026-12-02T00:00:00.000Z",
     "category": "politique",
     "editorialStatus": "published",
-    "title": "Affaire Epstein : le Congrès vote un nouveau texte pour renforcer la publication des documents",
+    "title": "Affaire Epstein : le Congrès surmonte le veto de Trump à une nouvelle loi de transparence",
     "slug": "epstein-transparence-decembre-2026",
-    "summary": "Le Congrès américain adopte le 2 décembre un texte renforçant les obligations de publication de documents sur l’affaire Epstein, après une première loi en 2025. Les parlementaires veulent contraindre davantage le ministère de la Justice. Au stade rapporté, Donald Trump peut encore promulguer le texte ou y opposer son veto ; tous les documents ne sont pas déjà publics.",
-    "angleNote": "Les promoteurs du texte défendent la transparence et les moyens d’action des victimes, tandis que la couverture politique examine la pression sur l’exécutif. Le vote large ne tranche pas les questions de mise en œuvre. Une personne citée dans des documents ne doit pas être présentée comme coupable en l’absence d’éléments et de décisions établissant sa responsabilité.",
+    "summary": "Le 17 décembre, les deux chambres du Congrès américain votent pour surmonter le veto de Donald Trump à une loi renforçant la transparence sur les dossiers Epstein. Le président invoquait la protection des victimes et contestait la constitutionnalité du texte. Le vote permet son adoption malgré le veto, sans signifier que tous les documents soient déjà publiés.",
+    "angleNote": "Les médias généralistes et internationaux insistent sur le revers présidentiel et la forte majorité parlementaire. Les explications détaillent les documents concernés et les arguments opposés de transparence et de protection des victimes. La convergence porte sur le conflit institutionnel ; elle ne prouve ni le contenu des pièces non publiées ni la culpabilité des personnes citées.",
     "id": 198,
     "endAt": null,
     "created_at": "2026-12-03T21:01:04.554Z",
-    "updatedAt": "2026-12-16T21:13:27.446Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-12-03-epstein-transparence"
   },
   {
@@ -2904,14 +2904,14 @@
     "startAt": "2026-12-01T00:00:00.000Z",
     "category": "politique",
     "editorialStatus": "published",
-    "title": "Vote et repas de famille : polémique sur les propos de Mathilde Panot",
+    "title": "Repas de famille et vote : LFI propose un jeu pour convaincre les aînés à Noël",
     "slug": "lfi-noel-decembre-2026",
-    "summary": "Une intervention de Mathilde Panot à Besançon sur la manière de convaincre ses proches de voter pour Jean-Luc Mélenchon suscite une polémique. Elle évoque une anecdote liée au vote sur l’IVG. La députée précise ensuite qu’elle n’appelle pas à cesser de voir ses grands-parents. Ses adversaires dénoncent un chantage affectif.",
-    "angleNote": "Les commentaires conservateurs et plusieurs adversaires de LFI dénoncent une pression sur les familles et la liberté du vote. Les défenseurs insoumis invoquent une anecdote déformée et le travail de conviction. Une partie de la presse replace la séquence dans une stratégie générationnelle : le clivage est vif sur la limite entre persuasion et intimidation.",
+    "summary": "Après la polémique sur les propos de Mathilde Panot liant vote et repas familiaux, LFI diffuse le 17 décembre un jeu d’arguments pour convaincre notamment les plus de 65 ans pendant Noël. Des médias et responsables y voient une nouvelle intrusion de la campagne dans les familles. Le livret relève d’une stratégie de persuasion électorale, sans obligation imposée aux proches.",
+    "angleNote": "La communication insoumise présente les échanges familiaux comme un moyen de mobilisation. Une partie de la presse de droite y voit une pression affective ou une politisation des fêtes ; les récits audiovisuels expliquent la cible électorale. Le clivage porte sur la frontière entre discussion, persuasion et injonction, sans supposer que toutes les familles vivent le même conflit.",
     "id": 209,
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-07T21:19:11.991Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-12-04-lfi-noel"
   },
   {
@@ -3163,7 +3163,7 @@
     "id": 227,
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-12-04-attal-programme"
   },
   {
@@ -3359,7 +3359,7 @@
     "startAt": "2026-12-01T12:01:40.000Z",
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-13T21:17:11.015Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-12-04-vote-16-ans"
   },
   {
@@ -3401,7 +3401,7 @@
     "id": 244,
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-12-04-eau-guadeloupe"
   },
   {
@@ -3527,7 +3527,7 @@
     "id": 253,
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-16T21:13:27.446Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-12-04-indemnisation-essais-nucleaires"
   },
   {
@@ -3695,7 +3695,7 @@
     "startAt": "2026-12-03T07:53:11.000Z",
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-16T21:13:27.446Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-12-04-datacenters"
   },
   {
@@ -3765,7 +3765,7 @@
     "id": 270,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-12-05-bardella-guadeloupe"
   },
   {
@@ -3905,7 +3905,7 @@
     "startAt": "2026-12-04T08:40:05.000Z",
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-15T21:08:21.078Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-12-05-deranque-messages"
   },
   {
@@ -4199,7 +4199,7 @@
     "id": 301,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-16T21:13:27.446Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-12-05-martinez-agression"
   },
   {
@@ -4262,14 +4262,14 @@
     "startAt": "2026-12-05T00:00:00.000Z",
     "category": "politique",
     "editorialStatus": "published",
-    "title": "Marine Le Pen réaffirme sa candidature et entretient le débat sur l’avenir de son pourvoi",
+    "title": "Marine Le Pen : le refus de transmettre une QPC maintient l’enjeu du calendrier de cassation",
     "slug": "lepen-candidature-decembre-2026",
-    "summary": "Le 16 décembre, Marine Le Pen affirme vouloir poursuivre sa campagne même sous les contraintes d’une peine, tout en exprimant des positions différentes sur un éventuel renoncement à son pourvoi. Les analyses détaillent les scénarios liés à la cassation et aux questions constitutionnelles. Aucune déclaration de candidature ne vaut décision judiciaire ni preuve qu’un désistement a été déposé.",
-    "angleNote": "Les soutiens du RN présentent le calendrier judiciaire comme une contrainte politique et défendent la poursuite de la campagne. Les récits juridiques distinguent recours, exécution de la peine et effets électoraux. Le contraste porte sur le récit de l’injustice et les règles de procédure, sans présenter un report ou une issue favorable comme déjà obtenus.",
+    "summary": "La Cour de cassation refuse de transmettre une QPC de Marine Le Pen au Conseil constitutionnel dans l’affaire des assistants d’eurodéputés du FN. L’examen du pourvoi reste annoncé le 4 mars 2027, près de la présidentielle. Plusieurs scénarios sont discutés, dont un éventuel désistement ; les publications ne démontrent pas qu’il ait été déposé.",
+    "angleNote": "La droite nationaliste dénonce une contrainte judiciaire sur le choix électoral ; des voix de gauche critiquent aussi le calendrier sans soutenir la candidate. D’autres réactions rappellent la portée politique de sa condamnation. Le désaccord est marqué sur l’articulation justice-élection, en distinguant critiques du calendrier, soutien électoral et décision de justice.",
     "id": 306,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-16T21:13:27.446Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-12-06-lepen-candidature"
   },
   {
@@ -4290,14 +4290,14 @@
     "startAt": "2026-12-06T00:00:00.000Z",
     "category": "justice",
     "editorialStatus": "published",
-    "title": "Procès Bolloré : quatre ans de prison avec sursis et cinq ans d’interdiction de gérer requis",
+    "title": "Au procès Bolloré, les réquisitions sont contestées ; le délibéré est attendu le 25 mars",
     "slug": "bollore-proces-decembre-2026",
-    "summary": "Le 16 décembre, le Parquet national financier requiert quatre ans de prison avec sursis et cinq ans d’interdiction de gérer des sociétés contre Vincent Bolloré, jugé pour corruption dans l’affaire des ports africains. Il conteste les accusations. Ces demandes du parquet ne constituent pas le jugement du tribunal ; l’agression survenue en marge du procès reste une procédure distincte.",
-    "angleNote": "Les récits judiciaires détaillent le pacte de corruption allégué et les sanctions demandées. La presse économique replace l’affaire dans le fonctionnement des concessions, tandis que la défense conteste les accusations. Le contraste oppose les lectures des faits et des responsabilités ; l’intensité des réquisitions ne vaut pas culpabilité définitivement établie.",
+    "summary": "Le procès de Vincent Bolloré pour corruption au Togo se termine après les réquisitions du parquet national financier : quatre ans de prison avec sursis et cinq ans d’interdiction de gérer. La défense conteste la procédure et les éléments retenus. Le tribunal annonce son délibéré pour le 25 mars 2027 ; aucune condamnation n’est prononcée à ce stade.",
+    "angleNote": "Les récits judiciaires confrontent les accusations du parquet et les contestations de la défense. Une partie de la presse insiste sur la menace pour la direction de l’empire industriel ; d’autres cadrages détaillent les garanties et la portée de la procédure. Le désaccord est celui des parties au procès, sans transformer les peines requises en verdict.",
     "id": 308,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-16T21:13:27.446Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-12-06-bollore-proces"
   },
   {
@@ -4339,7 +4339,7 @@
     "id": 311,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-16T21:13:27.446Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-12-06-lisnard-campagne"
   },
   {
@@ -4437,7 +4437,7 @@
     "id": 318,
     "endAt": null,
     "created_at": "2026-12-07T21:19:11.991Z",
-    "updatedAt": "2026-12-15T21:08:21.078Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-12-07-notredame-vitraux"
   },
   {
@@ -4549,7 +4549,7 @@
     "id": 326,
     "endAt": null,
     "created_at": "2026-12-07T21:19:11.991Z",
-    "updatedAt": "2026-12-16T21:13:27.446Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-12-07-saxe-anhalt"
   },
   {
@@ -4745,7 +4745,7 @@
     "id": 340,
     "endAt": null,
     "created_at": "2026-12-08T23:27:36.749Z",
-    "updatedAt": "2026-12-14T21:09:34.861Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-12-08-droits-ligue1"
   },
   {
@@ -4962,14 +4962,14 @@
     "startAt": "2026-12-09T00:00:00.000Z",
     "category": "societe",
     "editorialStatus": "published",
-    "title": "Hommage à Ginette Kolinka : sa famille confirme sa venue malgré la présence annoncée du RN",
+    "title": "Hommage à Ginette Kolinka : transmission de la mémoire et polémique sur la présence du RN",
     "slug": "ginette-kolinka-decembre-2026",
-    "summary": "Le 16 décembre, la famille de Ginette Kolinka confirme qu’elle assistera à l’hommage national prévu le lendemain aux Invalides, malgré son opposition à la venue du RN. Emmanuel Macron invoque le protocole tout en appelant à la décence ; le parti maintient sa présence. Cette confirmation de participation ne signifie pas que les proches approuvent la décision du RN.",
-    "angleNote": "Les proches et de nombreux responsables invoquent les convictions de la disparue et le respect de sa mémoire. Le RN défend sa légitimité parlementaire ; les récits de presse interrogent sa stratégie et son rapport à l’histoire. Le clivage reste marqué sur la signification de cette présence, tandis que protocole républicain et choix de retenue sont distingués.",
+    "summary": "Le 17 décembre, Emmanuel Macron préside l’hommage national à Ginette Kolinka, morte le 9 décembre à 101 ans. Le RN y est représenté malgré le souhait contraire de sa famille ; un petit-fils renonce à venir. Les discours honorent la transmission de la mémoire de la Shoah. La présence du parti et une action étudiante contre son siège suscitent des réactions opposées.",
+    "angleNote": "Une partie de la gauche et de la presse indépendante dénonce une offense à la famille et rappelle l’histoire du FN. Des éditorialistes de droite défendent la représentation de tous les électeurs. Les récits mémoriels soulignent la transmission aux jeunes. Le clivage est marqué sur la présence du RN, sans effacer la convergence autour de l’importance du témoignage.",
     "id": 356,
     "endAt": null,
     "created_at": "2026-12-09T21:16:29.042Z",
-    "updatedAt": "2026-12-16T21:13:27.446Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-12-09-ginette-kolinka"
   },
   {
@@ -5032,14 +5032,14 @@
     "startAt": "2026-12-09T00:00:00.000Z",
     "category": "justice",
     "editorialStatus": "published",
-    "title": "Protection des enfants : les députés votent l’imprescriptibilité des crimes sexuels",
+    "title": "Protection des enfants : le Parlement adopte définitivement l’imprescriptibilité des crimes sexuels",
     "slug": "protection-enfance-decembre-2026",
-    "summary": "Le 9 décembre, l’Assemblée nationale adopte le compromis sur le projet de loi de protection des enfants, qui prévoit notamment l’imprescriptibilité des crimes sexuels commis sur des mineurs. Un vote au Sénat est encore attendu le 17 décembre. Le vote des députés et les réactions qui le saluent ne signifient donc pas que toutes les dispositions soient déjà entrées en vigueur.",
-    "angleNote": "Les associations de victimes et les responsables politiques documentés saluent un progrès dans la possibilité de saisir la justice. Des voix gouvernementales et écologistes convergent sur la protection des enfants, avec des revendications de contribution au texte. Le corpus montre surtout un accord sur l’objectif ; il ne détaille pas toutes les réserves juridiques ni les moyens de mise en œuvre.",
+    "summary": "Le 17 décembre, le Sénat adopte définitivement le projet de loi sur la protection des enfants, après l’Assemblée nationale. Le texte rend imprescriptibles les crimes sexuels commis sur des mineurs et comporte d’autres dispositions pénales. L’adoption parlementaire ne doit pas être confondue avec la vérification de toutes les modalités d’application.",
+    "angleNote": "Les responsables gouvernementaux et centristes saluent une avancée pour les victimes. Les récits audiovisuels soulignent l’amnésie traumatique et le temps nécessaire à la parole, tout en rapportant des critiques de gauche sur l’ambition du texte. La convergence sur la protection de l’enfance n’efface pas le débat sur les moyens et les choix pénaux.",
     "id": 361,
     "endAt": null,
     "created_at": "2026-12-09T21:16:29.042Z",
-    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-12-09-protection-enfance"
   },
   {
@@ -5305,7 +5305,7 @@
     "startAt": "2026-12-08T21:47:47.000Z",
     "endAt": null,
     "created_at": "2026-12-09T21:16:29.042Z",
-    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-12-09-morancais-ess"
   },
   {
@@ -5543,7 +5543,7 @@
     "id": 397,
     "endAt": null,
     "created_at": "2026-12-10T21:17:17.020Z",
-    "updatedAt": "2026-12-10T21:17:17.020Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-12-10-cnil-fisc"
   },
   {
@@ -5613,7 +5613,7 @@
     "id": 402,
     "endAt": null,
     "created_at": "2026-12-11T21:12:21.445Z",
-    "updatedAt": "2026-12-12T21:19:11.039Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-12-11-aubagne-appel"
   },
   {
@@ -5641,7 +5641,7 @@
     "id": 404,
     "endAt": null,
     "created_at": "2026-12-11T21:12:21.445Z",
-    "updatedAt": "2026-12-16T21:13:27.446Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-12-11-onu-nusseibeh"
   },
   {
@@ -5893,7 +5893,7 @@
     "id": 422,
     "endAt": null,
     "created_at": "2026-12-12T21:19:11.039Z",
-    "updatedAt": "2026-12-13T21:17:11.015Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-12-12-dpe-reclassements"
   },
   {
@@ -5977,7 +5977,7 @@
     "id": 428,
     "endAt": null,
     "created_at": "2026-12-13T21:17:11.015Z",
-    "updatedAt": "2026-12-16T21:13:27.446Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-12-13-g20-miami-preparatifs"
   },
   {
@@ -6145,7 +6145,7 @@
     "id": 440,
     "endAt": null,
     "created_at": "2026-12-14T21:09:34.861Z",
-    "updatedAt": "2026-12-16T21:13:27.446Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-12-14-billets-euros"
   },
   {
@@ -6173,7 +6173,7 @@
     "id": 442,
     "endAt": null,
     "created_at": "2026-12-14T21:09:34.861Z",
-    "updatedAt": "2026-12-15T21:08:21.078Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-12-14-miss-france-politique"
   },
   {
@@ -6187,7 +6187,7 @@
     "id": 443,
     "endAt": null,
     "created_at": "2026-12-14T21:09:34.861Z",
-    "updatedAt": "2026-12-16T21:13:27.446Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-12-14-le-pen-reunion"
   },
   {
@@ -6222,14 +6222,14 @@
     "startAt": "2026-12-14",
     "category": "politique",
     "editorialStatus": "published",
-    "title": "Réseaux sociaux et moins de quinze ans : le gouvernement vise une application au 1er avril 2027",
+    "title": "Réseaux sociaux et moins de quinze ans : un projet remanié vise une application en 2027",
     "slug": "reseaux-sociaux-mineurs-france-decembre-2026",
-    "summary": "Le 16 décembre, le gouvernement annonce vouloir faire appliquer dès le 1er avril 2027 son nouveau dispositif de restriction des réseaux sociaux pour les moins de quinze ans. Le texte doit être présenté en Conseil des ministres puis examiné au Parlement à partir de janvier. Ce calendrier reste un objectif de l’exécutif, sans adoption définitive ni blocage déjà effectif de tous les réseaux.",
-    "angleNote": "Les récits généralistes détaillent le calendrier accéléré et la protection des jeunes invoquée par le pouvoir. Les explications rappellent aussi les étapes constitutionnelles et européennes précédentes. Le corpus documente surtout les objectifs institutionnels ; il n’offre pas encore un débat assez large sur le contrôle de l’âge, l’efficacité et les effets sur les libertés.",
+    "summary": "Le 17 décembre, le gouvernement présente un projet remanié visant l’accès des moins de quinze ans à certains réseaux sociaux jugés addictifs. Il vise le 1er avril 2027 pour les nouveaux comptes puis une généralisation en août. Le calendrier reste un objectif législatif ; le dispositif n’est pas encore une interdiction appliquée à tous les comptes.",
+    "angleNote": "L’exécutif défend la protection des enfants et la réduction des mécanismes addictifs. La presse spécialisée et les récits explicatifs interrogent le périmètre des plateformes, la vérification de l’âge et un calendrier serré. Le contraste concerne surtout la mise en œuvre ; il ne permet pas de déduire une opposition unanime des jeunes ou des familles.",
     "id": 446,
     "endAt": null,
     "created_at": "2026-12-14T21:09:34.861Z",
-    "updatedAt": "2026-12-16T21:13:27.446Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-12-14-reseaux-sociaux-mineurs-france"
   },
   {
@@ -6299,7 +6299,7 @@
     "id": 451,
     "endAt": null,
     "created_at": "2026-12-15T21:08:21.078Z",
-    "updatedAt": "2026-12-15T21:08:21.078Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-12-15-eure-parite"
   },
   {
@@ -6341,7 +6341,7 @@
     "id": 454,
     "endAt": null,
     "created_at": "2026-12-15T21:08:21.078Z",
-    "updatedAt": "2026-12-16T21:13:27.446Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-12-15-thermiques-2035"
   },
   {
@@ -6383,7 +6383,7 @@
     "id": 457,
     "endAt": null,
     "created_at": "2026-12-15T21:08:21.078Z",
-    "updatedAt": "2026-12-15T21:08:21.078Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-12-15-metiers-fin-2g"
   },
   {
@@ -6523,7 +6523,7 @@
     "id": 467,
     "endAt": null,
     "created_at": "2026-12-16T21:13:27.446Z",
-    "updatedAt": "2026-12-16T21:13:27.446Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-12-16-liberation-erreur-calendrier"
   },
   {
@@ -6537,21 +6537,21 @@
     "id": 468,
     "endAt": null,
     "created_at": "2026-12-16T21:13:27.446Z",
-    "updatedAt": "2026-12-16T21:13:27.446Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-12-16-mobilisation-19-decembre"
   },
   {
     "startAt": "2026-12-16",
     "category": "international",
     "editorialStatus": "published",
-    "title": "Des Casques bleus tués par un tir israélien en Syrie ; des enquêtes demandées",
+    "title": "Quatre Casques bleus tués en Syrie : Israël exprime ses regrets et annonce une enquête",
     "slug": "casques-bleus-syrie-decembre-2026",
-    "summary": "Le 16 décembre, un tir israélien touche une installation de l’ONU dans le sud de la Syrie. Plusieurs sources rapportent au moins deux Casques bleus népalais tués et des blessés. Israël reconnaît le tir, le présente comme accidentel et exprime ses regrets. La Syrie et le Népal condamnent l’attaque et demandent des investigations ; le caractère accidentel reste une déclaration des autorités israéliennes.",
-    "angleNote": "Les récits internationaux mettent en regard la reconnaissance du tir, les regrets israéliens et les demandes de protection du personnel de l’ONU. Ils convergent sur la gravité de l’attaque, mais certains bilans publiés divergent encore. Le désaccord porte sur les responsabilités et le respect du droit international ; une explication militaire ne remplace pas les conclusions d’une enquête.",
+    "summary": "Après le tir israélien du 16 décembre contre une installation de l’ONU dans le sud de la Syrie, plusieurs publications du 17 décembre font état de quatre Casques bleus népalais tués. Israël exprime ses regrets et annonce une enquête. L’armée présente le tir comme une erreur ; cette explication demeure une déclaration à confronter aux investigations.",
+    "angleNote": "Les médias internationaux soulignent la protection des soldats de l’ONU et replacent l’attaque dans le contrôle israélien du sud syrien. Les regrets officiels sont rapportés avec les condamnations et demandes d’enquête. Les cadrages convergent sur la gravité des faits ; ils n’établissent pas encore toutes les responsabilités ni le caractère accidentel invoqué.",
     "id": 469,
     "endAt": null,
     "created_at": "2026-12-16T21:13:27.446Z",
-    "updatedAt": "2026-12-16T21:13:27.446Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-12-16-casques-bleus-syrie"
   },
   {
@@ -6565,7 +6565,7 @@
     "id": 470,
     "endAt": null,
     "created_at": "2026-12-16T21:13:27.446Z",
-    "updatedAt": "2026-12-16T21:13:27.446Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-12-16-quotas-peche-2027"
   },
   {
@@ -6593,7 +6593,7 @@
     "id": 472,
     "endAt": null,
     "created_at": "2026-12-16T21:13:27.446Z",
-    "updatedAt": "2026-12-16T21:13:27.446Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-12-16-insee-conjoncture"
   },
   {
@@ -6621,7 +6621,7 @@
     "id": 474,
     "endAt": null,
     "created_at": "2026-12-16T21:13:27.446Z",
-    "updatedAt": "2026-12-16T21:13:27.446Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-12-16-freyja-defense-ukraine"
   },
   {
@@ -6663,7 +6663,7 @@
     "id": 477,
     "endAt": null,
     "created_at": "2026-12-16T21:13:27.446Z",
-    "updatedAt": "2026-12-16T21:13:27.446Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-12-16-ue-inde-commerce"
   },
   {
@@ -6763,5 +6763,271 @@
     "created_at": "2026-12-16T21:13:27.446Z",
     "updatedAt": "2026-12-16T21:13:27.446Z",
     "review_import_id": "review-2026-12-16-canada-resilience-cyber"
+  },
+  {
+    "startAt": "2026-12-17",
+    "category": "politique",
+    "editorialStatus": "published",
+    "title": "Édouard Philippe invoque le risque d’une crise financière pour défendre sa campagne",
+    "slug": "dette-philippe-campagne-decembre-2026",
+    "summary": "Le 17 décembre, Édouard Philippe avertit que la France pourrait connaître une crise financière et défend une remise en ordre des comptes pour préserver retraites et modèle social. Cette prise de parole s’inscrit dans une campagne présidentielle fragilisée par les sondages. Le scénario grec évoqué est un avertissement politique, pas une prévision certaine.",
+    "angleNote": "Le candidat centriste met en avant la responsabilité budgétaire et une image de stabilité. La presse politique rapproche ce discours des doutes sur sa campagne et de la progression d’une offre de rupture à droite. Le contraste concerne stratégie et crédibilité ; ces publications ne prouvent pas qu’une crise financière serait inévitable ni qu’une seule réponse s’impose.",
+    "id": 485,
+    "endAt": null,
+    "created_at": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "review_import_id": "review-2026-12-17-dette-philippe-campagne"
+  },
+  {
+    "startAt": "2026-12-17",
+    "category": "politique",
+    "editorialStatus": "published",
+    "title": "Un rendez-vous pour un stage à l’Élysée proposé à Hamza suscite une polémique",
+    "slug": "hamza-stage-elysee-decembre-2026",
+    "summary": "Le 17 décembre, l’Élysée confirme avoir contacté Hamza, adolescent connu pour des vidéos provocatrices, après sa rencontre avec le couple présidentiel. Il annonce un rendez-vous en vue d’un stage en cuisine. Des responsables du RN et de la droite nationaliste contestent ce geste. Le rendez-vous ne vaut pas encore réalisation du stage.",
+    "angleNote": "Les récits audiovisuels présentent la rencontre et le projet professionnel du jeune homme. Des responsables de la droite nationaliste y voient une récompense indue et mettent en cause la dignité présidentielle. Le clivage porte sur l’exemplarité du geste, sans que le corpus documente une position commune de tous les acteurs sur le parcours de l’adolescent.",
+    "id": 486,
+    "endAt": null,
+    "created_at": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "review_import_id": "review-2026-12-17-hamza-stage-elysee"
+  },
+  {
+    "startAt": "2026-12-17",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "À Alençon, une poursuite après un refus d’obtempérer se termine par une grave collision",
+    "slug": "alencon-refus-obtemperer-decembre-2026",
+    "summary": "Le 17 décembre à Alençon, une voiture poursuivie par la police après un refus d’obtempérer percute un autre véhicule. Plusieurs personnes sont grièvement blessées, dont une conductrice extérieure à la poursuite. Des armes sont signalées dans la voiture des fuyards. Une enquête doit préciser les circonstances et les responsabilités.",
+    "angleNote": "L’audiovisuel et la presse mettent l’accent sur la gravité des blessures et le danger de la fuite. Certains récits soulignent davantage les armes retrouvées et le profil des occupants. Il s’agit surtout de différences de cadrage sécuritaire : les éléments disponibles ne documentent pas encore de débat collectif spécifique sur les conditions de la poursuite.",
+    "id": 487,
+    "endAt": null,
+    "created_at": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "review_import_id": "review-2026-12-17-alencon-refus-obtemperer"
+  },
+  {
+    "startAt": "2026-12-17",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "L’Union européenne annonce l’ouverture des derniers chapitres d’adhésion de l’Ukraine",
+    "slug": "ukraine-adhesion-chapitres-decembre-2026",
+    "summary": "Le 17 décembre à Bruxelles, les dirigeants européens annoncent l’ouverture des derniers chapitres des négociations d’adhésion de l’Ukraine d’ici la fin de l’année. Le geste réaffirme leur soutien après le G20 de Miami. Il ne constitue ni une entrée immédiate dans l’Union ni la résolution de tous les désaccords financiers et institutionnels.",
+    "angleNote": "Les médias internationaux insistent sur le signal de soutien à Kiev et la réponse européenne aux divisions du G20. Des responsables souverainistes dénoncent au contraire les risques agricoles et stratégiques d’un élargissement à un pays en guerre. Le clivage est marqué sur le cap européen ; l’ouverture de négociations reste distinguée d’une adhésion déjà décidée.",
+    "id": 488,
+    "endAt": null,
+    "created_at": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "review_import_id": "review-2026-12-17-ukraine-adhesion-chapitres"
+  },
+  {
+    "startAt": "2026-12-17",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "Après l’affaire Lyhanna, un rapport sénatorial interroge la politique pénale",
+    "slug": "lyhanna-rapport-senat-decembre-2026",
+    "summary": "Le 17 décembre, une commission d’enquête du Sénat présente ses recommandations après les dysfonctionnements révélés par l’affaire Lyhanna. Elle examine le traitement des signalements et la coordination de la justice face aux violences sexuelles sur mineurs. Le rapport porte sur les pratiques et moyens institutionnels ; il ne remplace pas la procédure criminelle.",
+    "angleNote": "L’audiovisuel détaille les recommandations d’organisation et de moyens, tandis que la presse indépendante insiste sur la responsabilité politique du ministère. Les traitements convergent sur les défaillances à corriger. Leur contraste oppose surtout réforme administrative et mise en cause de l’action gouvernementale, sans réduire le dossier à des erreurs individuelles.",
+    "id": 489,
+    "endAt": null,
+    "created_at": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "review_import_id": "review-2026-12-17-lyhanna-rapport-senat"
+  },
+  {
+    "startAt": "2026-12-17",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "Le maire de Noisy-le-Sec entendu après un hommage à Georges Ibrahim Abdallah",
+    "slug": "noisy-le-sec-maire-garde-vue-decembre-2026",
+    "summary": "Le maire communiste de Noisy-le-Sec, Olivier Sarrabeyrouse, est placé en garde à vue le 17 décembre puis libéré après son audition. Une enquête pour apologie du terrorisme vise une plaque posée en 2025 en hommage à Georges Ibrahim Abdallah. Les investigations se poursuivent ; la levée de la mesure ne vaut ni classement ni condamnation.",
+    "angleNote": "Des responsables communistes et insoumis dénoncent une criminalisation de l’engagement politique. Les récits sécuritaires insistent sur la condamnation passée du militant honoré et le motif de l’enquête. Le clivage est marqué sur la légitimité de l’hommage et de la réponse pénale, sans préjuger de la qualification qui sera finalement retenue.",
+    "id": 490,
+    "endAt": null,
+    "created_at": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "review_import_id": "review-2026-12-17-noisy-le-sec-maire-garde-vue"
+  },
+  {
+    "startAt": "2026-12-17",
+    "category": "medias",
+    "editorialStatus": "published",
+    "title": "La mort de Serge Moati suscite des hommages à son travail sur la vie politique",
+    "slug": "serge-moati-hommages-decembre-2026",
+    "summary": "La famille de Serge Moati annonce sa mort le 17 décembre, à 80 ans. Le journaliste et documentariste était notamment connu pour l’émission politique Ripostes et ses films sur les campagnes électorales. Les hommages reviennent sur ses liens avec François Mitterrand, son rôle à la télévision et sa manière de raconter la politique française.",
+    "angleNote": "Presse, télévision et responsables politiques convergent dans les hommages à un témoin de la vie publique. Les récits privilégient tantôt ses documentaires de campagne, tantôt son parcours audiovisuel ou sa proximité avec la gauche. Le corpus révèle des accents biographiques différents, sans opposition collective établie sur son héritage.",
+    "id": 491,
+    "endAt": null,
+    "created_at": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "review_import_id": "review-2026-12-17-serge-moati-hommages"
+  },
+  {
+    "startAt": "2026-12-17",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Aux Philippines, Sara Duterte destituée et déclarée inéligible par le Sénat",
+    "slug": "duterte-destitution-decembre-2026",
+    "summary": "Le 17 décembre, le Sénat philippin vote la destitution et l’inéligibilité de la vice-présidente Sara Duterte, reconnue coupable d’enrichissement inexpliqué dans cette procédure. Elle dénonce un procès politique. Cette décision bouleverse la perspective de sa candidature présidentielle et s’inscrit dans le conflit entre les familles Marcos et Duterte.",
+    "angleNote": "Les médias internationaux détaillent les accusations financières et les conséquences électorales de la décision, tout en rapportant la contestation de l’intéressée. Ils rapprochent le verdict de la rivalité entre dynasties politiques. La convergence du récit ne vaut pas adhésion de toute la population ; le corpus ne mesure pas les réactions des différents camps philippins.",
+    "id": 492,
+    "endAt": null,
+    "created_at": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "review_import_id": "review-2026-12-17-duterte-destitution"
+  },
+  {
+    "startAt": "2026-12-17",
+    "category": "societe",
+    "editorialStatus": "published",
+    "title": "Le Parlement adopte un texte mettant fin au devoir conjugal",
+    "slug": "devoir-conjugal-loi-decembre-2026",
+    "summary": "Le 17 décembre, le Sénat adopte définitivement une proposition de loi précisant que le mariage n’implique aucune obligation de relations sexuelles. Le texte répond notamment à la condamnation de la France par la CEDH en 2025. Il vise à empêcher que le refus de rapports puisse, à lui seul, fonder un divorce pour faute.",
+    "angleNote": "Les récits généralistes et audiovisuels présentent une avancée pour le consentement et la liberté sexuelle dans le couple. Certains traitements insistent sur la persistance sociale d’une norme malgré son abandon juridique. La convergence est forte dans les publications consultées ; elles ne permettent pas d’établir une opposition organisée à la réforme.",
+    "id": 493,
+    "endAt": null,
+    "created_at": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "review_import_id": "review-2026-12-17-devoir-conjugal-loi"
+  },
+  {
+    "startAt": "2026-12-17",
+    "category": "environnement",
+    "editorialStatus": "published",
+    "title": "Eau potable : la justice européenne constate les manquements français sur les nitrates",
+    "slug": "nitrates-eau-condamnation-decembre-2026",
+    "summary": "Le 17 décembre, la Cour de justice de l’Union européenne condamne la France pour des concentrations excessives de nitrates dans l’eau potable. Elle constate des manquements dans 102 unités de distribution parmi les 107 visées par la procédure. Le dossier concerne le respect des normes sanitaires et la protection des ressources en eau.",
+    "angleNote": "La presse et l’audiovisuel convergent sur le constat judiciaire et l’enjeu sanitaire, en rappelant notamment le rôle des apports agricoles dans la pollution. Les différences portent surtout sur l’explication des responsabilités et des risques. Le corpus ne documente pas de désaccord collectif précis sur les mesures à prendre ni d’opposition générale des agriculteurs.",
+    "id": 494,
+    "endAt": null,
+    "created_at": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "review_import_id": "review-2026-12-17-nitrates-eau-condamnation"
+  },
+  {
+    "startAt": "2026-12-17",
+    "category": "environnement",
+    "editorialStatus": "published",
+    "title": "Une enquête alerte sur l’exposition radioactive près de mines de cobalt en RDC",
+    "slug": "radioactivite-cobalt-rdc-decembre-2026",
+    "summary": "Une enquête relayée le 17 décembre documente des niveaux élevés de radioactivité près de mines de cobalt et de cuivre dans le sud de la RDC. Des habitants seraient exposés sans information suffisante sur les risques. Les investigations s’appuient sur des documents de radioprotection et interrogent le contrôle des activités minières.",
+    "angleNote": "Les médias internationaux reprennent les alertes sur la santé des riverains et l’information qui leur est fournie. L’entretien journalistique détaille les liens entre minerais, uranium et traitements industriels. Ces reprises convergent autour d’une même enquête ; elles ne constituent pas autant d’investigations indépendantes ni un débat documenté entre tous les acteurs miniers.",
+    "id": 495,
+    "endAt": null,
+    "created_at": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "review_import_id": "review-2026-12-17-radioactivite-cobalt-rdc"
+  },
+  {
+    "startAt": "2026-12-17",
+    "category": "economie",
+    "editorialStatus": "published",
+    "title": "Ardian confirme un incident de cybersécurité après une revendication de vol de données",
+    "slug": "ardian-cyberattaque-decembre-2026",
+    "summary": "Le 17 décembre, Ardian confirme un incident majeur de cybersécurité après la publication d’une revendication de piratage. Des attaquants affirment détenir des données confidentielles d’investisseurs et réclament une rançon. L’existence de l’incident est confirmée, mais le volume et la nature de tous les fichiers revendiqués restent à vérifier.",
+    "angleNote": "La presse économique insiste sur les données sensibles et les conséquences pour les investisseurs ; le récit généraliste situe l’incident dans une série d’attaques financières. Les publications convergent sur le risque, sans prouver toutes les affirmations des pirates. Les incidents concernant d’autres établissements sont distingués de celui d’Ardian.",
+    "id": 496,
+    "endAt": null,
+    "created_at": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "review_import_id": "review-2026-12-17-ardian-cyberattaque"
+  },
+  {
+    "startAt": "2026-12-17",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "Près de Toulon, trois hommes blessés par des tirs policiers ; deux enquêtes ouvertes",
+    "slug": "toulon-tirs-policiers-decembre-2026",
+    "summary": "Dans la nuit du 16 au 17 décembre à La Garde, trois hommes sont blessés par des tirs policiers après une poursuite. Le parquet décrit un refus d’obtempérer et fait état du pronostic vital engagé de deux passagers. Deux enquêtes distinctes sont ouvertes, dont une confiée à l’IGPN sur l’usage des armes par les policiers.",
+    "angleNote": "Les médias audiovisuels rapportent les circonstances avancées par le parquet, avec des accents variables sur la fuite et les blessures. La présence d’une enquête de l’IGPN rappelle que la légalité des tirs reste à établir. Aucun clivage collectif spécifique n’est encore documenté ; ce cas ne suffit pas à valider ou invalider une doctrine générale d’intervention.",
+    "id": 497,
+    "endAt": null,
+    "created_at": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "review_import_id": "review-2026-12-17-toulon-tirs-policiers"
+  },
+  {
+    "startAt": "2026-12-17",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Andy Burnham propose de remplacer la Chambre des lords par un Sénat élu",
+    "slug": "burnham-chambre-lords-decembre-2026",
+    "summary": "Le 17 décembre, le gouvernement britannique présente une réforme pour remplacer la Chambre des lords, non élue, par un Sénat des nations et des régions. Andy Burnham inscrit cette transformation dans un programme à dix ans. La mise en place de la nouvelle chambre reste un projet à débattre, et non une abolition déjà effective.",
+    "angleNote": "Les médias internationaux rapprochent la promesse de démocratisation des critiques sur le calendrier et les priorités du gouvernement. Les soutiens défendent une représentation territoriale élue ; les opposants dénoncent une diversion ou une réforme mal préparée. Le désaccord institutionnel est net, sans effacer les autres mesures du programme présenté.",
+    "id": 498,
+    "endAt": null,
+    "created_at": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "review_import_id": "review-2026-12-17-burnham-chambre-lords"
+  },
+  {
+    "startAt": "2026-12-17",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "Assistants européens du MoDem : Bayrou de nouveau relaxé, d’autres prévenus condamnés",
+    "slug": "bayrou-relaxe-appel-decembre-2026",
+    "summary": "Le 17 décembre, la cour d’appel de Paris relaxe à nouveau François Bayrou dans l’affaire des assistants d’eurodéputés du MoDem, faute de preuve suffisante de sa culpabilité. Le MoDem, l’UDF et plusieurs cadres sont en revanche condamnés. Le sort judiciaire de l’ancien premier ministre reste distinct de celui des autres prévenus.",
+    "angleNote": "L’audiovisuel et la presse généraliste mettent en avant la relaxe et le soulagement de l’ancien premier ministre. La presse indépendante insiste aussi sur les condamnations du parti et de ses cadres. Le contraste porte sur ce que l’arrêt établit pour chacun, plutôt que sur une innocence ou une culpabilité collective du mouvement centriste.",
+    "id": 499,
+    "endAt": null,
+    "created_at": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "review_import_id": "review-2026-12-17-bayrou-relaxe-appel"
+  },
+  {
+    "startAt": "2026-12-17",
+    "category": "economie",
+    "editorialStatus": "published",
+    "title": "La BCE relève son taux de dépôt à 2,75 % face aux tensions inflationnistes",
+    "slug": "bce-taux-decembre-decembre-2026",
+    "summary": "Le 17 décembre, la Banque centrale européenne relève ses taux d’un quart de point, portant le taux de dépôt à 2,75 %. Elle invoque la persistance de tensions inflationnistes, notamment énergétiques. Cette troisième hausse de l’année intervient dans une conjoncture incertaine ; le taux directeur ne correspond pas au coût uniforme de tous les crédits.",
+    "angleNote": "La presse économique restitue les motifs anti-inflation de la banque centrale, tandis que d’autres analyses soulignent le risque de freiner une économie fragile. Le débat porte sur l’arbitrage entre stabilité des prix et activité. Les différences de cadrage sont réelles, sans permettre d’attribuer une position unanime aux entreprises ou aux ménages.",
+    "id": 500,
+    "endAt": null,
+    "created_at": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "review_import_id": "review-2026-12-17-bce-taux-decembre"
+  },
+  {
+    "startAt": "2026-12-17",
+    "category": "societe",
+    "editorialStatus": "published",
+    "title": "Disclose enquête sur des séjours de lycéens français dans des bases de l’armée israélienne",
+    "slug": "lycees-armee-israelienne-decembre-2026",
+    "summary": "Une enquête de Disclose publiée le 17 décembre décrit des séjours de terminales de lycées privés juifs sous contrat dans des bases de l’armée israélienne. Elle documente des tâches de soutien et leur organisation sur le temps scolaire. Le dossier interroge l’encadrement de ces voyages et la responsabilité des établissements et de l’Éducation nationale.",
+    "angleNote": "La presse d’investigation met en cause l’encadrement public et le soutien logistique à une armée engagée à Gaza. La presse de gauche reprend ces révélations en soulignant leur portée politique. Il s’agit d’une enquête originale et de sa reprise, pas de deux vérifications indépendantes ; aucune réaction collective de tous les élèves ou des communautés juives ne peut en être déduite.",
+    "id": 501,
+    "endAt": null,
+    "created_at": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "review_import_id": "review-2026-12-17-lycees-armee-israelienne"
+  },
+  {
+    "startAt": "2026-12-17",
+    "category": "societe",
+    "editorialStatus": "published",
+    "title": "L’Union européenne sanctionne TikTok pour son fonctionnement jugé addictif",
+    "slug": "tiktok-amende-dsa-decembre-2026",
+    "summary": "Le 17 décembre, la Commission européenne inflige à TikTok une amende de 1,91 milliard d’euros au titre du règlement sur les services numériques. Elle reproche à la plateforme une protection insuffisante des utilisateurs face aux mécanismes addictifs. TikTok conteste la décision et annonce un recours ; il ne s’agit pas d’une interdiction du réseau.",
+    "angleNote": "La presse généraliste, économique et spécialisée insiste sur la protection des jeunes et la portée de la régulation européenne. Des responsables politiques soutiennent la sanction, tandis que TikTok en conteste les motifs. Le clivage oppose les exigences de protection et la défense de la plateforme ; la couverture ne permet pas de mesurer l’avis de tous ses usagers.",
+    "id": 502,
+    "endAt": null,
+    "created_at": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "review_import_id": "review-2026-12-17-tiktok-amende-dsa"
+  },
+  {
+    "startAt": "2026-12-16",
+    "category": "politique",
+    "editorialStatus": "published",
+    "title": "La région suspend une subvention à Saint-Denis après des propos de son maire",
+    "slug": "bagayoko-subvention-region-decembre-2026",
+    "summary": "La région Île-de-France suspend à titre conservatoire 100 000 euros de subventions à Saint-Denis après des propos de Bally Bagayoko sur le mouvement lycéen. La majorité régionale estime qu’ils peuvent légitimer la violence ; le maire conteste la mesure. Cette décision politique ne constitue pas un jugement pénal sur ses déclarations.",
+    "angleNote": "La presse de droite et l’audiovisuel sécuritaire insistent sur les dégâts dans les lycées et la réponse régionale. Les récits citent aussi la contestation de l’élu local. Le clivage porte sur la légitimité d’une sanction financière et l’interprétation du soutien aux lycéens ; le corpus reste limité sur les réactions des habitants et des collectifs mobilisés.",
+    "id": 503,
+    "endAt": null,
+    "created_at": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "review_import_id": "review-2026-12-17-bagayoko-subvention-region"
   }
 ]
