@@ -119,7 +119,7 @@
     "startAt": "2026-11-08T00:00:00.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-15T21:08:21.078Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-11-15-cnews-petition",
     "category": "medias",
     "editorialStatus": "published"
@@ -217,7 +217,7 @@
     "startAt": "2026-11-08T08:37:24.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-11-15-mobilisation-novembre",
     "category": "social",
     "editorialStatus": "published"
@@ -459,7 +459,7 @@
     "startAt": "2026-11-09T08:12:23.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-11-15-nvidia-huang",
     "category": "economie",
     "editorialStatus": "published"
@@ -621,15 +621,15 @@
   {
     "category": "societe",
     "editorialStatus": "published",
-    "title": "Depardieu : le renvoi pour une partie des viols dénoncés par Charlotte Arnould confirmé en appel",
+    "title": "Depardieu et Charlotte Arnould contestent chacun le périmètre du renvoi en procès",
     "slug": "depardieu-vss-novembre-2026",
-    "summary": "La cour d’appel confirme le 26 novembre le renvoi de Gérard Depardieu devant une cour criminelle pour les faits de viol dénoncés par Charlotte Arnould le 7 août 2018, avec un non-lieu pour ceux du 13 août. La défense envisage un pourvoi. Cette procédure reste distincte de la condamnation dans Les Volets verts et des investigations concernant Thalasso.",
-    "angleNote": "Les publications opposent les accusations portées par la comédienne aux arguments de la défense sur la contrainte, la surprise et la portée du non-lieu partiel. Les médias convergent sur la nécessité de distinguer les procédures. Le désaccord reste judiciaire ; il ne permet pas de résumer les positions de groupes sociaux entiers sur la culpabilité.",
+    "summary": "Gérard Depardieu et Charlotte Arnould saisissent séparément la Cour de cassation après la confirmation du renvoi de l’acteur pour une partie des viols dénoncés par la comédienne. Les recours, rapportés le 18 décembre, contestent la décision pour des raisons différentes. L’acteur nie les faits ; le renvoi ne constitue pas une condamnation.",
+    "angleNote": "La presse et l’audiovisuel expliquent les recours des deux parties en distinguant contestation du renvoi et désaccord sur les faits écartés. Les traitements convergent sur l’enjeu procédural. Une opposition mécanique entre défense et plaignante ne suffit pas à décrire leurs demandes ; le corpus ne permet pas de préjuger de la réponse de la Cour.",
     "id": 46,
     "startAt": "2026-11-16T08:34:00.000Z",
     "endAt": null,
     "created_at": "2026-11-17T00:29:05.272Z",
-    "updatedAt": "2026-11-30T21:01:03.910Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-11-17-depardieu-vss"
   },
   {
@@ -677,15 +677,15 @@
   {
     "category": "justice",
     "editorialStatus": "published",
-    "title": "Meurtre de Thomas à Crépol : débat sur la circonstance aggravante de racisme",
+    "title": "Crépol : le renvoi aux assises avec circonstance raciste est confirmé avant le procès",
     "slug": "crepol-circonstance-raciste-novembre-2026",
-    "summary": "Le 16 novembre, la cour d’appel de Grenoble examine un recours dans le dossier du meurtre de Thomas Perotto à Crépol en 2023. Le parquet général demande d’écarter la circonstance aggravante de racisme retenue par les juges d’instruction. La décision est attendue le 18 décembre : cette demande ne constitue donc pas encore une décision de la cour.",
-    "angleNote": "Europe 1 et CNews mettent en avant les témoignages d’insultes racistes et la position du parquet. Sur Europe 1, Gabrielle Cluzel conteste vivement l’abandon de cette qualification et défend sa reconnaissance. Opposition marquée entre cette lecture et celle du ministère public ; les sources réunies appartiennent à un périmètre médiatique étroit, sans panorama complet des avis.",
+    "summary": "Le 18 décembre, la justice confirme le renvoi d’accusés devant les assises dans l’affaire du meurtre de Thomas à Crépol, avec une circonstance aggravante de racisme. Des parties civiles expriment leur satisfaction. Cette qualification retenue pour le procès ne constitue pas encore une condamnation des personnes renvoyées ni un jugement définitif sur chaque fait.",
+    "angleNote": "La droite et la droite nationaliste saluent une reconnaissance du racisme visant des Blancs. Les récits judiciaires et la parole de parties civiles précisent la portée procédurale de l’arrêt. Le clivage public porte sur la reconnaissance et la désignation du mobile, sans transformer la décision de renvoi en preuve définitive de la culpabilité des accusés.",
     "id": 50,
     "startAt": "2026-11-16T11:54:00.000Z",
     "endAt": null,
     "created_at": "2026-11-17T00:29:05.272Z",
-    "updatedAt": "2026-11-17T00:29:05.272Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-11-17-crepol-circonstance-raciste"
   },
   {
@@ -699,7 +699,7 @@
     "startAt": "2026-11-16T19:51:42.000Z",
     "endAt": null,
     "created_at": "2026-11-17T00:29:05.272Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-11-17-epargne-salariale"
   },
   {
@@ -1329,7 +1329,7 @@
     "id": 96,
     "endAt": null,
     "created_at": "2026-11-20T01:43:56.246Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-11-20-cout-violences-octobre"
   },
   {
@@ -1581,7 +1581,7 @@
     "id": 114,
     "endAt": null,
     "created_at": "2026-11-25T02:17:44.297Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-11-25-usage-armes-police"
   },
   {
@@ -2211,7 +2211,7 @@
     "startAt": "2026-11-26T17:02:09.000Z",
     "endAt": null,
     "created_at": "2026-11-27T02:28:50.757Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-11-27-coalition-israel"
   },
   {
@@ -2351,7 +2351,7 @@
     "id": 169,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-12-16T21:13:27.446Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-11-30-canon-biarritz"
   },
   {
@@ -2428,14 +2428,14 @@
     "startAt": "2026-11-29T00:00:00.000Z",
     "category": "politique",
     "editorialStatus": "published",
-    "title": "Budget 2027 : deux derniers 49.3 et protestation de sénateurs avant les ultimes censures",
+    "title": "Les budgets de l’État et de la Sécurité sociale adoptés après le rejet des censures",
     "slug": "budget-etat-2027-novembre-2026",
-    "summary": "Le 16 décembre, Sébastien Lecornu engage deux nouveaux 49.3 pour achever le parcours des budgets de l’État et de la Sécurité sociale. Une partie des sénateurs de droite et du centre quitte l’hémicycle pour contester la méthode. L’adoption définitive est attendue après l’examen des ultimes motions de censure vendredi ; elle ne doit pas être présentée comme acquise ce mercredi.",
-    "angleNote": "L’exécutif défend la nécessité d’aboutir avant la fin de l’année. Les oppositions contestent les effets fiscaux et sociaux, tandis que des élus de droite et du centre dénoncent aussi une rupture de confiance procédurale. Le désaccord traverse les soutiens habituels du pouvoir ; les critiques de méthode ne signifient pas une stratégie commune sur la censure.",
+    "summary": "Le 18 décembre, le rejet des dernières motions de censure permet l’adoption définitive au Parlement des budgets de l’État et de la Sécurité sociale pour 2027, après les recours au 49.3. Sébastien Lecornu annonce une saisine du Conseil constitutionnel. L’adoption parlementaire ne préjuge pas de la validation de chaque disposition ni de la promulgation.",
+    "angleNote": "Le gouvernement met en avant la sortie du blocage et la nécessité d’un budget. Des critiques de gauche et de droite contestent les coupes, les prélèvements ou la trajectoire des comptes. La presse économique rapproche ce compromis des risques de croissance faible. Le clivage reste marqué sur la répartition de l’effort, sans confondre rejet d’une censure et soutien à toutes les mesures.",
     "id": 175,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-11-30-budget-etat-2027"
   },
   {
@@ -2617,7 +2617,7 @@
     "id": 188,
     "endAt": null,
     "created_at": "2026-12-03T21:01:04.554Z",
-    "updatedAt": "2026-12-16T21:13:27.446Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-12-03-epr2-annonce"
   },
   {
@@ -2757,7 +2757,7 @@
     "id": 198,
     "endAt": null,
     "created_at": "2026-12-03T21:01:04.554Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-12-03-epstein-transparence"
   },
   {
@@ -2911,7 +2911,7 @@
     "id": 209,
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-12-04-lfi-noel"
   },
   {
@@ -3401,7 +3401,7 @@
     "id": 244,
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-12-04-eau-guadeloupe"
   },
   {
@@ -4017,7 +4017,7 @@
     "id": 288,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-15T21:08:21.078Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-12-05-periscolaire-paris"
   },
   {
@@ -4101,7 +4101,7 @@
     "startAt": "2026-12-04T06:00:00.000Z",
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-13T21:17:11.015Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-12-05-jouets-ia"
   },
   {
@@ -4262,14 +4262,14 @@
     "startAt": "2026-12-05T00:00:00.000Z",
     "category": "politique",
     "editorialStatus": "published",
-    "title": "Marine Le Pen : le refus de transmettre une QPC maintient l’enjeu du calendrier de cassation",
+    "title": "Marine Le Pen maintient son pourvoi et demande des précisions sur ses conséquences électorales",
     "slug": "lepen-candidature-decembre-2026",
-    "summary": "La Cour de cassation refuse de transmettre une QPC de Marine Le Pen au Conseil constitutionnel dans l’affaire des assistants d’eurodéputés du FN. L’examen du pourvoi reste annoncé le 4 mars 2027, près de la présidentielle. Plusieurs scénarios sont discutés, dont un éventuel désistement ; les publications ne démontrent pas qu’il ait été déposé.",
-    "angleNote": "La droite nationaliste dénonce une contrainte judiciaire sur le choix électoral ; des voix de gauche critiquent aussi le calendrier sans soutenir la candidate. D’autres réactions rappellent la portée politique de sa condamnation. Le désaccord est marqué sur l’articulation justice-élection, en distinguant critiques du calendrier, soutien électoral et décision de justice.",
+    "summary": "Le 18 décembre, Marine Le Pen affirme ne voir aucune raison de retirer pour l’instant son pourvoi dans l’affaire des assistants d’eurodéputés du FN. Ses avocats demandent des précisions sur les effets d’une éventuelle cassation. L’examen reste annoncé le 4 mars 2027 ; une déclaration de campagne ne modifie pas à elle seule le calendrier judiciaire.",
+    "angleNote": "La droite nationaliste insiste sur la possibilité d’un choix électoral et conteste la contrainte judiciaire ; certaines critiques de gauche portent aussi sur le calendrier. Les récits juridiques détaillent les scénarios sans annoncer leur issue. Le clivage demeure marqué sur justice et élection, en distinguant maintien du pourvoi, recevabilité des demandes et verdict futur.",
     "id": 306,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-12-06-lepen-candidature"
   },
   {
@@ -4339,7 +4339,7 @@
     "id": 311,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-12-06-lisnard-campagne"
   },
   {
@@ -4395,7 +4395,7 @@
     "id": 315,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-14T21:09:34.861Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-12-06-sydney-hommage"
   },
   {
@@ -4437,7 +4437,7 @@
     "id": 318,
     "endAt": null,
     "created_at": "2026-12-07T21:19:11.991Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-12-07-notredame-vitraux"
   },
   {
@@ -4724,14 +4724,14 @@
     "startAt": "2026-12-07T00:00:00.000Z",
     "category": "justice",
     "editorialStatus": "published",
-    "title": "Attentat à la basilique de Nice : ouverture du procès en appel",
+    "title": "L’auteur de l’attentat à la basilique de Nice condamné en appel à la perpétuité réelle",
     "slug": "nice-proces-appel-decembre-2026",
-    "summary": "Le 7 décembre, le procès en appel de Brahim Aouissaoui s’ouvre devant la cour d’assises spéciale de Paris pour l’attentat du 29 octobre 2020 à la basilique de Nice, qui avait tué trois personnes. Condamné à la perpétuité incompressible en première instance, il est rejugé. L’ouverture des débats ne préjuge pas de la décision que rendra la cour d’appel.",
-    "angleNote": "La presse généraliste insiste sur la procédure, la gravité de l’attentat et les familles des victimes. La couverture catholique souligne aussi la demande de reconnaissance de la dimension religieuse du choix des personnes visées. Les cadrages convergent sur la gravité des faits, avec une place variable donnée à la mémoire et à la sécurité des lieux de culte ; aucun clivage net n’est établi.",
+    "summary": "Le 18 décembre, la cour d’assises spéciale d’appel de Paris condamne Brahim Aouissaoui à la perpétuité réelle pour l’assassinat de trois personnes dans la basilique de Nice en octobre 2020. Elle confirme la peine prononcée en première instance. La décision de condamnation est désormais distinguée des réquisitions qui l’ont précédée.",
+    "angleNote": "L’audiovisuel et la presse judiciaire convergent sur la confirmation de la peine et sa sévérité. Des responsables politiques rendent hommage aux victimes et saluent la décision. Les cadrages privilégient justice et mémoire ; ce corpus ne documente pas de désaccord collectif précis sur le jugement ni les voies de recours éventuellement utilisées ensuite.",
     "id": 339,
     "endAt": null,
     "created_at": "2026-12-07T21:19:11.991Z",
-    "updatedAt": "2026-12-15T21:08:21.078Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-12-07-nice-proces-appel"
   },
   {
@@ -4913,7 +4913,7 @@
     "startAt": "2026-12-08T09:55:32.000Z",
     "endAt": null,
     "created_at": "2026-12-08T23:27:36.749Z",
-    "updatedAt": "2026-12-14T21:09:34.861Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-12-08-liang-newyork"
   },
   {
@@ -4969,7 +4969,7 @@
     "id": 356,
     "endAt": null,
     "created_at": "2026-12-09T21:16:29.042Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-12-09-ginette-kolinka"
   },
   {
@@ -5585,7 +5585,7 @@
     "id": 400,
     "endAt": null,
     "created_at": "2026-12-11T21:12:21.445Z",
-    "updatedAt": "2026-12-16T21:13:27.446Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-12-11-macron-antilles"
   },
   {
@@ -5641,7 +5641,7 @@
     "id": 404,
     "endAt": null,
     "created_at": "2026-12-11T21:12:21.445Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-12-11-onu-nusseibeh"
   },
   {
@@ -5809,7 +5809,7 @@
     "id": 416,
     "endAt": null,
     "created_at": "2026-12-12T21:19:11.039Z",
-    "updatedAt": "2026-12-16T21:13:27.446Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-12-12-serbie-explosions"
   },
   {
@@ -5977,7 +5977,7 @@
     "id": 428,
     "endAt": null,
     "created_at": "2026-12-13T21:17:11.015Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-12-13-g20-miami-preparatifs"
   },
   {
@@ -6145,7 +6145,7 @@
     "id": 440,
     "endAt": null,
     "created_at": "2026-12-14T21:09:34.861Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-12-14-billets-euros"
   },
   {
@@ -6187,7 +6187,7 @@
     "id": 443,
     "endAt": null,
     "created_at": "2026-12-14T21:09:34.861Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-12-14-le-pen-reunion"
   },
   {
@@ -6299,7 +6299,7 @@
     "id": 451,
     "endAt": null,
     "created_at": "2026-12-15T21:08:21.078Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-12-15-eure-parite"
   },
   {
@@ -6341,7 +6341,7 @@
     "id": 454,
     "endAt": null,
     "created_at": "2026-12-15T21:08:21.078Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-12-15-thermiques-2035"
   },
   {
@@ -6467,7 +6467,7 @@
     "id": 463,
     "endAt": null,
     "created_at": "2026-12-15T21:08:21.078Z",
-    "updatedAt": "2026-12-16T21:13:27.446Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-12-15-ovh-greve"
   },
   {
@@ -6530,14 +6530,14 @@
     "startAt": "2026-12-19",
     "category": "social",
     "editorialStatus": "published",
-    "title": "Mobilisation du 19 décembre : appels sociaux et préparation sécuritaire avant une journée annoncée à risque",
+    "title": "Avant le 19 décembre, la justice confirme l’interdiction du défilé parisien et le dispositif se renforce",
     "slug": "mobilisation-19-decembre-decembre-2026",
-    "summary": "Des appels à manifester contre la vie chère circulent avant le 19 décembre, tandis que le ministère de l’Intérieur demande aux préfets une vigilance renforcée. La CGT parisienne déclare un parcours de manifestation. Des médias documentent aussi des appels aux pillages. Les prévisions d’affluence et les craintes de violences ne constituent ni un bilan de participation ni des événements déjà survenus.",
-    "angleNote": "Les cadrages sécuritaires privilégient les risques de débordements et les inquiétudes des commerces. D’autres récits distinguent les revendications sociales, les choix syndicaux et les appels violents en marge. Le clivage concerne la légitimité et l’encadrement de la mobilisation, sans assimiler tous les futurs manifestants aux groupes évoquant des dégradations.",
+    "summary": "Le 18 décembre, le tribunal administratif rejette le recours contre l’interdiction du parcours République-Nation prévu le lendemain. Les autorités préparent un dispositif policier massif et Emmanuel Macron convoque un conseil de défense. Organisateurs et commerçants réagissent ; à cette date, les risques évoqués ne constituent pas un bilan des manifestations du 19.",
+    "angleNote": "Les récits sécuritaires insistent sur les risques de pillage et la protection des commerces. Des syndicats, gilets jaunes et critiques de gauche dénoncent les restrictions au droit de manifester et distinguent revendications sociales et violences. Le clivage est fort sur l’encadrement de la mobilisation, sans assimiler tous les participants annoncés à des casseurs.",
     "id": 468,
     "endAt": null,
     "created_at": "2026-12-16T21:13:27.446Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-12-16-mobilisation-19-decembre"
   },
   {
@@ -6551,7 +6551,7 @@
     "id": 469,
     "endAt": null,
     "created_at": "2026-12-16T21:13:27.446Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-12-16-casques-bleus-syrie"
   },
   {
@@ -6572,14 +6572,14 @@
     "startAt": "2026-12-16",
     "category": "politique",
     "editorialStatus": "published",
-    "title": "Paris envisage une forte hausse du stationnement en 2027, avec des tarifs variables selon les véhicules",
+    "title": "Paris vote une hausse du stationnement des visiteurs applicable en avril 2027",
     "slug": "stationnement-paris-decembre-2026",
-    "summary": "Le Conseil de Paris doit examiner le 18 décembre une réforme du stationnement envisagée pour avril 2027. Les publications décrivent une durée maximale réduite et des tarifs différenciés selon la zone et le véhicule, pouvant atteindre 100 euros pour quatre heures ou davantage pour certains SUV. Ces montants ne concernent pas tous les usagers et ne sont pas encore un tarif voté à cette date.",
-    "angleNote": "La presse et l’audiovisuel donnent une large place au coût pour les automobilistes et aux critiques sur les recettes attendues. Les explications détaillent les catégories de véhicules et l’organisation du stationnement. Le contraste oppose objectifs municipaux et acceptabilité des hausses ; les réactions recueillies ne permettent pas d’attribuer un avis unanime aux Parisiens.",
+    "summary": "Le 18 décembre, le Conseil de Paris adopte une hausse du stationnement de surface pour les non-résidents, prévue en avril 2027. Les tarifs varient selon le secteur et le véhicule, jusqu’à 225 euros pour quatre heures dans certains cas. La mairie entend favoriser les parkings souterrains ; les montants ne concernent pas indistinctement tous les usagers.",
+    "angleNote": "La municipalité défend la réorganisation de l’espace public et l’usage des parkings souterrains. L’opposition et des récits centrés sur les automobilistes dénoncent une hausse fiscale. Le clivage est net sur les moyens de réduire la place de la voiture, en distinguant visiteurs, résidents et catégories de véhicules plutôt qu’un tarif unique imposé à tous.",
     "id": 471,
     "endAt": null,
     "created_at": "2026-12-16T21:13:27.446Z",
-    "updatedAt": "2026-12-16T21:13:27.446Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-12-16-stationnement-paris"
   },
   {
@@ -6663,7 +6663,7 @@
     "id": 477,
     "endAt": null,
     "created_at": "2026-12-16T21:13:27.446Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-12-16-ue-inde-commerce"
   },
   {
@@ -6782,14 +6782,14 @@
     "startAt": "2026-12-17",
     "category": "politique",
     "editorialStatus": "published",
-    "title": "Un rendez-vous pour un stage à l’Élysée proposé à Hamza suscite une polémique",
+    "title": "Demande de stage de Hamza : l’Élysée temporise, la polémique politique s’amplifie",
     "slug": "hamza-stage-elysee-decembre-2026",
-    "summary": "Le 17 décembre, l’Élysée confirme avoir contacté Hamza, adolescent connu pour des vidéos provocatrices, après sa rencontre avec le couple présidentiel. Il annonce un rendez-vous en vue d’un stage en cuisine. Des responsables du RN et de la droite nationaliste contestent ce geste. Le rendez-vous ne vaut pas encore réalisation du stage.",
-    "angleNote": "Les récits audiovisuels présentent la rencontre et le projet professionnel du jeune homme. Des responsables de la droite nationaliste y voient une récompense indue et mettent en cause la dignité présidentielle. Le clivage porte sur l’exemplarité du geste, sans que le corpus documente une position commune de tous les acteurs sur le parcours de l’adolescent.",
+    "summary": "Après le contact de l’Élysée avec Hamza, adolescent connu pour ses vidéos provocatrices, l’entourage présidentiel précise le 18 décembre qu’aucune réponse formelle n’a encore été apportée à sa demande de stage. Des responsables de droite dénoncent un mauvais signal ; François Bayrou défend l’accueil du jeune. Un stage réalisé n’est pas établi.",
+    "angleNote": "Une partie de la droite et de la droite nationaliste oppose l’exemplarité présidentielle aux difficultés des jeunes respectant les règles. Des voix centristes défendent une ouverture éducative et professionnelle. Le clivage porte sur le sens du geste, tandis que les récits distinguent demande, contact et stage accordé, sans présumer une culpabilité sur d’autres faits.",
     "id": 486,
     "endAt": null,
     "created_at": "2026-12-17T21:19:16.017Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-12-17-hamza-stage-elysee"
   },
   {
@@ -6817,7 +6817,7 @@
     "id": 488,
     "endAt": null,
     "created_at": "2026-12-17T21:19:16.017Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-12-17-ukraine-adhesion-chapitres"
   },
   {
@@ -6831,7 +6831,7 @@
     "id": 489,
     "endAt": null,
     "created_at": "2026-12-17T21:19:16.017Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-12-17-lyhanna-rapport-senat"
   },
   {
@@ -6873,7 +6873,7 @@
     "id": 492,
     "endAt": null,
     "created_at": "2026-12-17T21:19:16.017Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-12-17-duterte-destitution"
   },
   {
@@ -6887,7 +6887,7 @@
     "id": 493,
     "endAt": null,
     "created_at": "2026-12-17T21:19:16.017Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-12-17-devoir-conjugal-loi"
   },
   {
@@ -6901,7 +6901,7 @@
     "id": 494,
     "endAt": null,
     "created_at": "2026-12-17T21:19:16.017Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-12-17-nitrates-eau-condamnation"
   },
   {
@@ -6929,7 +6929,7 @@
     "id": 496,
     "endAt": null,
     "created_at": "2026-12-17T21:19:16.017Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-12-17-ardian-cyberattaque"
   },
   {
@@ -6950,14 +6950,14 @@
     "startAt": "2026-12-17",
     "category": "international",
     "editorialStatus": "published",
-    "title": "Andy Burnham propose de remplacer la Chambre des lords par un Sénat élu",
+    "title": "Au Royaume-Uni, le projet de Sénat précise sa représentation issue des législatives",
     "slug": "burnham-chambre-lords-decembre-2026",
-    "summary": "Le 17 décembre, le gouvernement britannique présente une réforme pour remplacer la Chambre des lords, non élue, par un Sénat des nations et des régions. Andy Burnham inscrit cette transformation dans un programme à dix ans. La mise en place de la nouvelle chambre reste un projet à débattre, et non une abolition déjà effective.",
-    "angleNote": "Les médias internationaux rapprochent la promesse de démocratisation des critiques sur le calendrier et les priorités du gouvernement. Les soutiens défendent une représentation territoriale élue ; les opposants dénoncent une diversion ou une réforme mal préparée. Le désaccord institutionnel est net, sans effacer les autres mesures du programme présenté.",
+    "summary": "Le gouvernement d’Andy Burnham précise le projet de remplacement de la Chambre des lords par un Sénat des nations et des régions. Les sièges seraient répartis à partir des résultats des législatives et les membres désignés par les partis. Le projet reste à débattre : il ne s’agit ni d’une abolition effective ni nécessairement d’une élection directe séparée.",
+    "angleNote": "Les soutiens défendent une chambre plus représentative et une meilleure répartition territoriale du pouvoir. Les récits explicatifs soulignent la place des partis, le calendrier et les autres réformes annoncées. Le débat institutionnel reste ouvert ; les publications ne démontrent pas un accord général sur la manière de démocratiser la chambre haute.",
     "id": 498,
     "endAt": null,
     "created_at": "2026-12-17T21:19:16.017Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-12-17-burnham-chambre-lords"
   },
   {
@@ -6992,14 +6992,14 @@
     "startAt": "2026-12-17",
     "category": "societe",
     "editorialStatus": "published",
-    "title": "Disclose enquête sur des séjours de lycéens français dans des bases de l’armée israélienne",
+    "title": "Après l’enquête de Disclose sur des lycéens en Israël, l’Éducation nationale lance des vérifications",
     "slug": "lycees-armee-israelienne-decembre-2026",
-    "summary": "Une enquête de Disclose publiée le 17 décembre décrit des séjours de terminales de lycées privés juifs sous contrat dans des bases de l’armée israélienne. Elle documente des tâches de soutien et leur organisation sur le temps scolaire. Le dossier interroge l’encadrement de ces voyages et la responsabilité des établissements et de l’Éducation nationale.",
-    "angleNote": "La presse d’investigation met en cause l’encadrement public et le soutien logistique à une armée engagée à Gaza. La presse de gauche reprend ces révélations en soulignant leur portée politique. Il s’agit d’une enquête originale et de sa reprise, pas de deux vérifications indépendantes ; aucune réaction collective de tous les élèves ou des communautés juives ne peut en être déduite.",
+    "summary": "Après les révélations de Disclose sur des voyages scolaires comportant une journée dans une base de l’armée israélienne, le ministre de l’Éducation annonce une enquête de l’inspection générale. Les publications du 18 décembre portent sur l’encadrement de ces activités et les responsabilités des établissements. L’ouverture de l’enquête ne vaut pas conclusion sur leur légalité.",
+    "angleNote": "La presse d’investigation et de gauche interroge le soutien logistique à une armée engagée à Gaza et le contrôle de l’enseignement sous contrat. L’audiovisuel relaie la réponse ministérielle et les demandes de vérification. La convergence sur la nécessité d’éclaircir les faits ne constitue pas une position attribuable à tous les élèves ou aux communautés juives.",
     "id": 501,
     "endAt": null,
     "created_at": "2026-12-17T21:19:16.017Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-12-17-lycees-armee-israelienne"
   },
   {
@@ -7013,7 +7013,7 @@
     "id": 502,
     "endAt": null,
     "created_at": "2026-12-17T21:19:16.017Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-12-17-tiktok-amende-dsa"
   },
   {
@@ -7029,5 +7029,257 @@
     "created_at": "2026-12-17T21:19:16.017Z",
     "updatedAt": "2026-12-17T21:19:16.017Z",
     "review_import_id": "review-2026-12-17-bagayoko-subvention-region"
+  },
+  {
+    "startAt": "2026-12-18",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "L’expulsion de Salah Hamouri fait l’objet d’une information judiciaire en France",
+    "slug": "hamouri-enquete-deportation-decembre-2026",
+    "summary": "Des publications du 18 décembre révèlent l’ouverture d’une information judiciaire sur l’expulsion vers la France de Salah Hamouri par Israël en 2022. La procédure examine notamment une qualification de déportation de population civile. Elle s’ajoute à des investigations antérieures ; l’ouverture de l’enquête ne constitue pas un jugement sur les responsabilités.",
+    "angleNote": "Les récits internationaux exposent la qualification pénale et les étapes de la plainte, tandis que la presse de gauche souligne l’attente de justice de l’avocat. Les traitements convergent sur l’importance de l’instruction. Le corpus ne documente pas encore une confrontation complète des arguments des autorités visées et du plaignant.",
+    "id": 504,
+    "endAt": null,
+    "created_at": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "review_import_id": "review-2026-12-18-hamouri-enquete-deportation"
+  },
+  {
+    "startAt": "2026-12-18",
+    "category": "economie",
+    "editorialStatus": "published",
+    "title": "Le BHV s’achemine vers une liquidation après le rejet de la dernière offre de reprise",
+    "slug": "bhv-reprise-liquidation-decembre-2026",
+    "summary": "Le 18 décembre, la dernière offre de reprise du BHV est jugée irrecevable. Le magasin parisien, en redressement judiciaire, se dirige vers une liquidation, avec environ 660 emplois concernés. Le tribunal doit rendre sa décision le 11 janvier 2027 ; l’enseigne reste ouverte jusque-là. La perspective de fermeture n’est pas encore le délibéré judiciaire.",
+    "angleNote": "La presse économique et généraliste souligne l’échec du sauvetage et la disparition possible d’une enseigne historique. Les récits sociaux insistent sur les salariés et les responsabilités de la gestion. Les cadrages convergent sur la gravité de la situation, mais distinguent perspectives de liquidation, annonces de licenciements et décision encore attendue.",
+    "id": 505,
+    "endAt": null,
+    "created_at": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "review_import_id": "review-2026-12-18-bhv-reprise-liquidation"
+  },
+  {
+    "startAt": "2026-12-18",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "L’ONU autorise certaines missions de la Finul pendant son retrait progressif en 2027",
+    "slug": "finul-missions-2027-decembre-2026",
+    "summary": "Le 18 décembre, le Conseil de sécurité de l’ONU adopte une résolution française autorisant certaines missions de la Finul pendant son retrait du Liban en 2027. Le texte obtient treize voix favorables ; la Russie et la Chine s’abstiennent. Les modalités du soutien international après ce retrait restent à préciser dans une nouvelle décision.",
+    "angleNote": "Le discours français présente une garantie contre un vide sécuritaire. Les récits internationaux soulignent aussi les incertitudes sur la succession de la mission et les rapports de force diplomatiques. La convergence sur un retrait organisé ne vaut pas accord sur le dispositif futur ; les abstentions restent distinguées d’un veto ou d’une opposition de tous les États.",
+    "id": 506,
+    "endAt": null,
+    "created_at": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "review_import_id": "review-2026-12-18-finul-missions-2027"
+  },
+  {
+    "startAt": "2026-12-18",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "À Évry, une procédure pour viol vise un policier qui hébergeait un mineur isolé",
+    "slug": "evry-policier-mineur-decembre-2026",
+    "summary": "Le 18 décembre, le parquet d’Évry confirme la mise en examen depuis juin et la détention provisoire d’un policier soupçonné de viol et d’agression sexuelle sur un mineur irakien qu’il hébergeait bénévolement. Les faits dénoncés remontent à 2021. La procédure met en jeu la protection d’un jeune confié à un hébergeur ; aucune condamnation n’est rapportée.",
+    "angleNote": "Les récits généralistes mettent en avant la vulnérabilité du mineur et la position d’autorité de l’hébergeur, également policier. Ils convergent sur les étapes judiciaires rapportées par le parquet. Aucun clivage collectif n’est établi dans ce corpus limité ; le statut professionnel du suspect ne permet pas de généraliser aux policiers ou aux associations d’accueil.",
+    "id": 507,
+    "endAt": null,
+    "created_at": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "review_import_id": "review-2026-12-18-evry-policier-mineur"
+  },
+  {
+    "startAt": "2026-12-17",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Des médias américains évoquent la préparation d’une opération militaire contre Cuba",
+    "slug": "cuba-operation-americaine-decembre-2026",
+    "summary": "Des médias américains rapportent des discussions du Pentagone sur une éventuelle opération militaire contre Cuba. Les reprises françaises du 18 décembre évoquent une planification et des vols logistiques, sans calendrier ni objectif arrêté publiquement. Ces informations attribuées à des sources médiatiques ne prouvent pas qu’une attaque soit décidée ou déjà engagée.",
+    "angleNote": "La presse et les formats d’explication géopolitique soulignent la montée des pressions américaines et les risques d’escalade. Les reprises s’appuient largement sur des médias américains communs, sans constituer autant de confirmations indépendantes. Le cadrage converge sur l’alerte, tout en distinguant préparatifs allégués, menace politique et opération militaire effective.",
+    "id": 508,
+    "endAt": null,
+    "created_at": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "review_import_id": "review-2026-12-18-cuba-operation-americaine"
+  },
+  {
+    "startAt": "2026-12-18",
+    "category": "social",
+    "editorialStatus": "published",
+    "title": "Des accords sociaux accompagnent les négociations sur la vente de SFR",
+    "slug": "sfr-accord-social-decembre-2026",
+    "summary": "Dans la nuit du 17 au 18 décembre, des accords sociaux sont conclus entre les syndicats, Altice et les repreneurs potentiels de SFR. Ils portent notamment sur l’emploi, les départs et le reclassement dans la perspective d’une cession à Bouygues Telecom, Free et Orange. Cette étape ne signifie pas que la vente soit signée ou autorisée définitivement.",
+    "angleNote": "La presse sociale met en avant les garanties obtenues par les salariés, tandis que les médias économiques et spécialisés décrivent la recomposition des télécoms et les obstacles encore ouverts. Les cadrages convergent sur l’importance de l’accord, sans confondre protection négociée, absence de risque pour chaque poste et aboutissement de la cession.",
+    "id": 509,
+    "endAt": null,
+    "created_at": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "review_import_id": "review-2026-12-18-sfr-accord-social"
+  },
+  {
+    "startAt": "2026-09-30",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "De nouvelles images éclairent le tir de LBD qui a éborgné Maël à Tours",
+    "slug": "mael-tours-lbd-images-decembre-2026",
+    "summary": "Le 18 décembre, une enquête de Libération fondée sur des caméras-piétons reconstitue le tir de LBD ayant fait perdre un œil à Maël, 16 ans, à Tours le 30 septembre. Les images et propos policiers suscitent des demandes de sanctions. Ces révélations apportent des éléments sur l’intervention ; elles ne remplacent pas une décision judiciaire sur les responsabilités.",
+    "angleNote": "La presse de gauche et des responsables écologistes dénoncent les conditions du tir et les réactions des agents. Les reprises soulignent le contrôle de l’usage de la force et la protection des manifestants mineurs. Le corpus documente une critique forte, mais ne permet pas d’attribuer une position à tous les policiers ni de présenter les reprises comme des enquêtes indépendantes.",
+    "id": 510,
+    "endAt": null,
+    "created_at": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "review_import_id": "review-2026-12-18-mael-tours-lbd-images"
+  },
+  {
+    "startAt": "2026-12-18",
+    "category": "economie",
+    "editorialStatus": "published",
+    "title": "La Banque du Japon relève son taux directeur à 1,5 %",
+    "slug": "banque-japon-taux-decembre-2026",
+    "summary": "Le 18 décembre, la Banque du Japon porte son taux directeur à 1,5 %, son niveau le plus élevé depuis 1995. Elle présente cette hausse comme une réponse à des pressions inflationnistes persistantes et évoque de possibles durcissements ultérieurs. Ces orientations ne fixent pas encore le calendrier ni le niveau de chaque prochaine décision.",
+    "angleNote": "La presse économique et l’audiovisuel décrivent une normalisation progressive de la politique monétaire japonaise. Les publications mettent en regard l’inflation et les fragilités de la conjoncture, sans désaccord collectif précis dans ce corpus. Les anticipations de nouvelles hausses sont distinguées de décisions déjà prises et d’un taux applicable à tous les crédits.",
+    "id": 511,
+    "endAt": null,
+    "created_at": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "review_import_id": "review-2026-12-18-banque-japon-taux"
+  },
+  {
+    "startAt": "2026-12-18",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "Attentat de la rue Copernic : le Canada refuse l’extradition d’Hassan Diab",
+    "slug": "copernic-extradition-canada-decembre-2026",
+    "summary": "Le 18 décembre, le parquet antiterroriste français fait connaître le refus du Canada d’extrader Hassan Diab, condamné à perpétuité en son absence en 2023 pour l’attentat de la rue Copernic. Les parties civiles dénoncent la décision ; sa défense maintient son innocence. Le refus d’extradition n’annule ni la condamnation française ni le mandat d’arrêt.",
+    "angleNote": "La presse et l’audiovisuel insistent sur l’indignation des victimes et l’obstacle à l’exécution de la décision française. Les récits explicatifs rapportent aussi la contestation de la défense. Le désaccord porte sur la coopération judiciaire et le dossier pénal, sans assimiler le refus canadien à un nouveau jugement français sur les faits.",
+    "id": 512,
+    "endAt": null,
+    "created_at": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "review_import_id": "review-2026-12-18-copernic-extradition-canada"
+  },
+  {
+    "startAt": "2026-12-18",
+    "category": "social",
+    "editorialStatus": "published",
+    "title": "Après une mastectomie, des soutiens-gorge adaptés doivent être remboursés",
+    "slug": "sein-remboursement-soutiens-gorge-decembre-2026",
+    "summary": "Un arrêté publié le 18 décembre précise des conditions de prise en charge des soutiens-gorge adaptés aux prothèses mammaires externes après une mastectomie. La mesure met en œuvre la loi de 2025 sur les soins liés au cancer du sein. Le montant doit encore être fixé et la prise en charge n’est pas présentée comme déjà disponible pour tous les achats.",
+    "angleNote": "L’audiovisuel explique les dispositifs concernés et les conditions pratiques, tandis que des responsables communistes saluent une avancée issue du travail parlementaire. Les cadrages convergent sur la réduction des dépenses des patientes. Le corpus ne documente pas d’opposition collective ; il distingue annonce du remboursement, modalités encore attendues et mise en œuvre effective.",
+    "id": 513,
+    "endAt": null,
+    "created_at": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "review_import_id": "review-2026-12-18-sein-remboursement-soutiens-gorge"
+  },
+  {
+    "startAt": "2026-12-18",
+    "category": "social",
+    "editorialStatus": "published",
+    "title": "À Jussieu, la police évacue un bâtiment occupé ; le campus ferme jusqu’au 3 janvier",
+    "slug": "jussieu-evacuation-campus-decembre-2026",
+    "summary": "Le 18 décembre, la police évacue à la demande de la présidence de Sorbonne Université un bâtiment de Jussieu occupé depuis plus d’un mois. L’administration annonce la fermeture du campus jusqu’au 3 janvier. Les occupants avaient organisé un lieu autogéré ; l’évacuation est rapportée sans incident par une source policière.",
+    "angleNote": "Les récits institutionnels insistent sur la reprise du contrôle du bâtiment et la fermeture du site. D’autres reportages décrivent les ambitions d’apprentissage et d’autogestion des étudiants. Le contraste oppose usages de l’université et conditions de sa gestion, sans déduire une position unique de l’ensemble des étudiants ou des enseignants.",
+    "id": 514,
+    "endAt": null,
+    "created_at": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "review_import_id": "review-2026-12-18-jussieu-evacuation-campus"
+  },
+  {
+    "startAt": "2026-12-18",
+    "category": "social",
+    "editorialStatus": "published",
+    "title": "Stellantis multiplie les arrêts d’usines sur fond de demande en baisse",
+    "slug": "stellantis-arrets-usines-decembre-2026",
+    "summary": "Stellantis prévoit des interruptions de production dans de nombreuses usines au premier trimestre 2027, alors que la demande ralentit. Des sites français entrent aussi en pause avant Noël. Les syndicats mettent en cause les choix industriels et leurs effets sur les salaires ; ces arrêts temporaires ne sont pas assimilés à une fermeture définitive de tous les sites.",
+    "angleNote": "La presse économique décrit une crise commerciale et des ajustements de production. Les récits sociaux relaient les critiques syndicales sur les décisions de la direction et leurs coûts pour les salariés. Le contraste porte sur les causes et la répartition des efforts, sans réduire tous les arrêts à une seule politique ni conclure à la disparition du constructeur.",
+    "id": 515,
+    "endAt": null,
+    "created_at": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "review_import_id": "review-2026-12-18-stellantis-arrets-usines"
+  },
+  {
+    "startAt": "2026-12-18",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "La justice suspend une privation d’aides régionales aux lycéens en Île-de-France",
+    "slug": "aides-lyceens-region-justice-decembre-2026",
+    "summary": "Une ordonnance rendue publique le 18 décembre suspend en référé la privation de certaines aides régionales aux lycéens impliqués dans des dégradations. Le tribunal de Montreuil relève un doute sérieux sur la légalité du dispositif pour l’année en cours. La décision reste provisoire ; elle ne tranche pas au fond tous les volets du plan régional.",
+    "angleNote": "Les associations requérantes et la gauche invoquent l’individualisation des sanctions et les droits des élèves. L’exécutif régional met en avant les mesures que le juge n’a pas suspendues et défend la responsabilisation. Le clivage est net sur la réponse aux dégradations ; les récits doivent distinguer suspension provisoire, dispositions futures et annulation définitive.",
+    "id": 516,
+    "endAt": null,
+    "created_at": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "review_import_id": "review-2026-12-18-aides-lyceens-region-justice"
+  },
+  {
+    "startAt": "2026-12-18",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Quinze personnes meurent dans un naufrage près de Lampedusa",
+    "slug": "naufrage-lampedusa-decembre-2026",
+    "summary": "Dans la nuit du 17 au 18 décembre, une embarcation partie de Libye heurte des rochers près de Lampedusa. La Croix-Rouge et les garde-côtes italiens rapportent quinze morts, dont sept enfants, et des personnes disparues. Les secours recueillent des survivants. Le drame rappelle les risques de la traversée migratoire, sans que toutes les circonstances soient établies.",
+    "angleNote": "Les récits internationaux et audiovisuels privilégient le bilan humain, les secours et la parole des autorités locales. Ils convergent sur la gravité du drame, survenu pendant la Journée internationale des migrants. Ce corpus ne documente pas de confrontation précise entre propositions migratoires ; une opposition politique ne peut pas être déduite des seules images du sauvetage.",
+    "id": 517,
+    "endAt": null,
+    "created_at": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "review_import_id": "review-2026-12-18-naufrage-lampedusa"
+  },
+  {
+    "startAt": "2026-12-18",
+    "category": "societe",
+    "editorialStatus": "published",
+    "title": "Après les violences OM-Levski, le huis clos ravive le débat sur le racisme dans les stades",
+    "slug": "om-levski-huis-clos-decembre-2026",
+    "summary": "Le 18 décembre, l’UEFA impose à l’OM un huis clos pour ses rencontres de Ligue Europa à domicile jusqu’à la fin de la saison, après les violences du 26 novembre contre le Levski Sofia. Le club annonce une contestation devant le TAS. Le dossier porte aussi sur les gestes racistes, la sécurité du stade et la responsabilité des groupes de supporters.",
+    "angleNote": "Les récits sportifs détaillent les sanctions et les obligations de sécurité du club. La presse de gauche et des responsables insoumis insistent sur les provocations néonazies et refusent de confondre leurs auteurs avec les supporters antiracistes. Le clivage concerne la répartition des responsabilités et la réponse disciplinaire, au-delà du résultat sportif.",
+    "id": 518,
+    "endAt": null,
+    "created_at": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "review_import_id": "review-2026-12-18-om-levski-huis-clos"
+  },
+  {
+    "startAt": "2026-12-18",
+    "category": "politique",
+    "editorialStatus": "published",
+    "title": "Bernard Cazeneuve apporte son aide à Raphaël Glucksmann pour la présidentielle",
+    "slug": "cazeneuve-glucksmann-soutien-decembre-2026",
+    "summary": "Le 18 décembre, Bernard Cazeneuve annonce son soutien à Raphaël Glucksmann lors d’une conférence de presse commune. Il appelle à un rassemblement large mais refuse le terme de ralliement, tandis que le candidat social-démocrate valorise cette aide. L’accord politique ne signifie ni fusion d’organisations ni retrait de toutes les autres candidatures de gauche.",
+    "angleNote": "Les soutiens sociaux-démocrates présentent cette annonce comme un élargissement crédible et un renforcement de la dynamique électorale. Les récits politiques s’interrogent sur la portée réelle de l’engagement et le choix des mots. Le contraste porte sur l’ampleur du rassemblement, sans établir une adhésion unanime de la gauche ni une alliance déjà conclue avec tout le centre.",
+    "id": 519,
+    "endAt": null,
+    "created_at": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "review_import_id": "review-2026-12-18-cazeneuve-glucksmann-soutien"
+  },
+  {
+    "startAt": "2026-12-18",
+    "category": "economie",
+    "editorialStatus": "published",
+    "title": "La dette publique française atteint 119,6 % du PIB au troisième trimestre",
+    "slug": "dette-publique-troisieme-trimestre-decembre-2026",
+    "summary": "L’Insee annonce le 18 décembre une dette publique française de 119,6 % du PIB à la fin du troisième trimestre 2026, soit 3 631,2 milliards d’euros. Elle augmente de 37,4 milliards sur trois mois. Ce stock comprend l’État, la Sécurité sociale et les collectivités ; il ne se confond pas avec le déficit annuel ni avec les seules dépenses votées pour 2027.",
+    "angleNote": "Les récits économiques convergent sur la hausse du ratio et son niveau record. Certains cadrages mettent en cause les choix budgétaires, d’autres détaillent la contribution des administrations et l’effet du PIB. Le débat sur les réponses reste distinct du constat statistique ; le chiffre seul ne démontre ni une faillite imminente ni l’efficacité d’une mesure précise.",
+    "id": 520,
+    "endAt": null,
+    "created_at": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "review_import_id": "review-2026-12-18-dette-publique-troisieme-trimestre"
+  },
+  {
+    "startAt": "2026-12-17",
+    "category": "medias",
+    "editorialStatus": "published",
+    "title": "Une confusion entre deux députées conduit BFMTV à présenter des excuses",
+    "slug": "bfmtv-confusion-deputees-decembre-2026",
+    "summary": "Le 17 décembre, lors de l’hommage à Ginette Kolinka, un journaliste de BFMTV présente Nadège Abomangoli comme Danièle Obono. La chaîne et le journaliste présentent des excuses. La confusion entre les deux députées noires suscite des critiques sur le traitement médiatique des élues et sur la portée des rectifications diffusées.",
+    "angleNote": "Le récit de presse rapporte l’erreur et les excuses ; des commentaires interrogent le traitement des élues noires ou comparent les réactions à d’autres controverses. Le corpus social vérifié reste restreint et ne justifie pas une position attribuée à tous les influenceurs. La discussion porte sur la responsabilité médiatique, sans établir à elle seule une intention du journaliste.",
+    "id": 521,
+    "endAt": null,
+    "created_at": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "review_import_id": "review-2026-12-18-bfmtv-confusion-deputees"
   }
 ]
