@@ -685,7 +685,7 @@
     "startAt": "2026-11-16T11:54:00.000Z",
     "endAt": null,
     "created_at": "2026-11-17T00:29:05.272Z",
-    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-19T21:10:38.700Z",
     "review_import_id": "review-2026-11-17-crepol-circonstance-raciste"
   },
   {
@@ -1259,7 +1259,7 @@
     "id": 91,
     "endAt": null,
     "created_at": "2026-11-20T01:43:56.246Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-19T21:10:38.700Z",
     "review_import_id": "review-2026-11-20-alliance-gauche"
   },
   {
@@ -1329,7 +1329,7 @@
     "id": 96,
     "endAt": null,
     "created_at": "2026-11-20T01:43:56.246Z",
-    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-19T21:10:38.700Z",
     "review_import_id": "review-2026-11-20-cout-violences-octobre"
   },
   {
@@ -2211,7 +2211,7 @@
     "startAt": "2026-11-26T17:02:09.000Z",
     "endAt": null,
     "created_at": "2026-11-27T02:28:50.757Z",
-    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-19T21:10:38.700Z",
     "review_import_id": "review-2026-11-27-coalition-israel"
   },
   {
@@ -2351,7 +2351,7 @@
     "id": 169,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-19T21:10:38.700Z",
     "review_import_id": "review-2026-11-30-canon-biarritz"
   },
   {
@@ -2435,7 +2435,7 @@
     "id": 175,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-19T21:10:38.700Z",
     "review_import_id": "review-2026-11-30-budget-etat-2027"
   },
   {
@@ -2610,14 +2610,14 @@
     "startAt": "2026-12-03T00:00:00.000Z",
     "category": "environnement",
     "editorialStatus": "published",
-    "title": "Relance nucléaire : quatre sites pour huit EPR2 et la perspective de vingt réacteurs",
+    "title": "EDF confie les travaux de génie civil des six premiers EPR2 à des groupes du BTP",
     "slug": "epr2-annonce-decembre-2026",
-    "summary": "Le 8 décembre, Emmanuel Macron confirme huit EPR2 supplémentaires sur quatre sites : Chinon, Blayais, Nogent-sur-Seine et Creys-Mépieu. Il ouvre aussi la perspective d’une étape ultérieure portant l’ensemble à vingt réacteurs. Les implantations, études et annonces ne signifient pas que tous ces projets sont déjà financés, autorisés dans le détail ou mis en service.",
-    "angleNote": "Les soutiens du nucléaire invoquent souveraineté, électricité décarbonée et emplois locaux, tout en critiquant parfois les retards passés. La gauche antinucléaire et des médias écologistes contestent coûts, délais, déchets et vulnérabilité climatique des sites. Le clivage est marqué sur la trajectoire énergétique ; il traverse la campagne et ne se réduit pas à une opposition entre régions bénéficiaires et reste du pays.",
+    "summary": "EDF annonce un contrat de génie civil pour les six premiers réacteurs EPR2, organisés en trois paires à Penly, Gravelines et Bugey. Les publications des 18 et 19 décembre détaillent la participation de grands groupes du BTP et l’enjeu des coûts et délais. Ce contrat ne signifie ni mise en service des réacteurs ni réalisation de toutes les extensions nucléaires envisagées.",
+    "angleNote": "La presse économique et généraliste souligne l’ampleur industrielle du chantier et l’organisation retenue par EDF. Les cadrages convergent sur une étape concrète du programme, sans documenter un accord général sur le choix nucléaire. Les engagements de maîtrise des coûts et délais restent distingués de résultats déjà obtenus ou de garanties absolues.",
     "id": 188,
     "endAt": null,
     "created_at": "2026-12-03T21:01:04.554Z",
-    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-19T21:10:38.700Z",
     "review_import_id": "review-2026-12-03-epr2-annonce"
   },
   {
@@ -3359,7 +3359,7 @@
     "startAt": "2026-12-01T12:01:40.000Z",
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-19T21:10:38.700Z",
     "review_import_id": "review-2026-12-04-vote-16-ans"
   },
   {
@@ -3695,7 +3695,7 @@
     "startAt": "2026-12-03T07:53:11.000Z",
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-19T21:10:38.700Z",
     "review_import_id": "review-2026-12-04-datacenters"
   },
   {
@@ -4199,7 +4199,7 @@
     "id": 301,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-19T21:10:38.700Z",
     "review_import_id": "review-2026-12-05-martinez-agression"
   },
   {
@@ -4332,14 +4332,14 @@
     "startAt": "2026-12-06T00:00:00.000Z",
     "category": "politique",
     "editorialStatus": "published",
-    "title": "David Lisnard : son projet de santé et son positionnement contestés après le meeting lyonnais",
+    "title": "David Lisnard défend sa ligne face aux critiques de Bayrou et aux débats sur ses propositions",
     "slug": "lisnard-campagne-decembre-2026",
-    "summary": "Après son meeting du 13 décembre à Lyon, David Lisnard fait face à des critiques sur son programme, notamment l’ouverture de l’Assurance maladie à la concurrence privée. Les publications du 14 décembre examinent aussi ses propositions scolaires, environnementales et ses références politiques. La progression dans les sondages reste distincte d’un résultat électoral et d’une réforme adoptée.",
-    "angleNote": "Les soutiens libéraux valorisent la rupture et l’exécution des réformes. Des responsables de gauche et du centre contestent les effets sur l’égalité et les protections ; des concurrents à droite critiquent aussi ses alliances. La presse écologique et indépendante examine les normes et l’accès des journalistes. Le clivage est marqué sur le modèle social, avec des critiques issues de plusieurs camps.",
+    "summary": "Le 19 décembre, David Lisnard réplique aux critiques de François Bayrou sur une possible entente avec l’extrême droite. Des publications examinent aussi ses propositions de déchéance de nationalité et sa conception du rôle de l’État. Les échanges s’inscrivent dans la campagne présidentielle ; un rapprochement envisagé ne constitue pas un accord politique conclu.",
+    "angleNote": "Les soutiens libéraux valorisent la rupture et le débat programmatique. Des critiques centristes, de gauche et nationalistes mettent en cause des aspects différents de sa ligne ou de ses alliances. Le clivage est fort sur le modèle social et les frontières à droite, sans réduire ces oppositions diverses à une position commune de tous ses adversaires.",
     "id": 311,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-19T21:10:38.700Z",
     "review_import_id": "review-2026-12-06-lisnard-campagne"
   },
   {
@@ -4437,7 +4437,7 @@
     "id": 318,
     "endAt": null,
     "created_at": "2026-12-07T21:19:11.991Z",
-    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-19T21:10:38.700Z",
     "review_import_id": "review-2026-12-07-notredame-vitraux"
   },
   {
@@ -4913,7 +4913,7 @@
     "startAt": "2026-12-08T09:55:32.000Z",
     "endAt": null,
     "created_at": "2026-12-08T23:27:36.749Z",
-    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-19T21:10:38.700Z",
     "review_import_id": "review-2026-12-08-liang-newyork"
   },
   {
@@ -4969,7 +4969,7 @@
     "id": 356,
     "endAt": null,
     "created_at": "2026-12-09T21:16:29.042Z",
-    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-19T21:10:38.700Z",
     "review_import_id": "review-2026-12-09-ginette-kolinka"
   },
   {
@@ -5613,7 +5613,7 @@
     "id": 402,
     "endAt": null,
     "created_at": "2026-12-11T21:12:21.445Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-19T21:10:38.700Z",
     "review_import_id": "review-2026-12-11-aubagne-appel"
   },
   {
@@ -5634,14 +5634,14 @@
     "startAt": "2026-12-11",
     "category": "international",
     "editorialStatus": "published",
-    "title": "Succession à l’ONU : la candidature de Lana Nusseibeh divise les soutiens diplomatiques",
+    "title": "Faute d’accord sur la succession de Guterres, l’ONU envisage un intérim",
     "slug": "onu-nusseibeh-decembre-2026",
-    "summary": "La candidature de l’Émirienne Lana Nusseibeh à la succession d’António Guterres au secrétariat général de l’ONU suscite des controverses. Les publications du 11 décembre décrivent des soutiens américain et français, ainsi que des réserves britanniques. Des votes informels et démarches diplomatiques sont rapportés ; ils ne valent pas nomination définitive.",
-    "angleNote": "La presse généraliste décrit les rapports de force au Conseil de sécurité. Une enquête met davantage en avant les tensions entre choix présidentiel français et diplomates ; un autre récit insiste sur les réserves britanniques. Le clivage documenté concerne les soutiens diplomatiques et la légitimité de la candidature, sans élection déjà acquise.",
+    "summary": "À l’approche du départ d’António Guterres le 31 décembre, plusieurs tours de vote n’ont pas permis de désigner son successeur. Les publications du 19 décembre évoquent la perspective d’un intérim, notamment autour de Catherine Pollard. Une solution envisagée n’est pas présentée comme une nomination déjà effective ni comme la fin de la procédure de sélection.",
+    "angleNote": "Les récits internationaux rapprochent le blocage des rivalités diplomatiques et de la crise du multilatéralisme. Certains insistent sur les candidatures, d’autres sur les conséquences d’une direction provisoire pour l’organisation. Le contraste reste institutionnel ; l’absence d’accord ne permet pas d’affirmer que tous les États souhaitent affaiblir l’ONU.",
     "id": 404,
     "endAt": null,
     "created_at": "2026-12-11T21:12:21.445Z",
-    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-19T21:10:38.700Z",
     "review_import_id": "review-2026-12-11-onu-nusseibeh"
   },
   {
@@ -5802,14 +5802,14 @@
     "startAt": "2026-12-12",
     "category": "international",
     "editorialStatus": "published",
-    "title": "Barič : le bilan des explosions passe à quatorze morts, les causes restent à établir",
+    "title": "Après les explosions de Barić, une attribution américaine à la Russie est rapportée",
     "slug": "serbie-explosions-decembre-2026",
-    "summary": "Le 13 décembre, le bilan des explosions de l’usine Prva Iskra à Barič, près de Belgrade, atteint au moins quatorze morts et environ 1 800 blessés, selon les publications recoupées. Les recherches et l’aide aux habitants se poursuivent pendant le deuil national. Les causes demeurent à établir ; les soupçons de sabotage relayés dans certains médias ne constituent pas une conclusion d’enquête.",
-    "angleNote": "Les médias généralistes et audiovisuels se concentrent sur les victimes, les dégâts et les secours. Des analyses interrogent la proximité des habitations, l’industrie d’armement et les implications diplomatiques d’un éventuel sabotage. Les messages politiques français expriment leur solidarité. Le corpus converge sur la gravité du drame, tout en laissant ses causes ouvertes.",
+    "summary": "Après les explosions du 12 décembre dans l’usine Prva Iskra de Barić, en Serbie, le bilan rapporté atteint seize morts. Le 19 décembre, des médias relaient une évaluation des renseignements américains attribuant les faits à la Russie. Cette attribution demeure une information rapportée et ne constitue pas une conclusion indépendante établie sur les causes.",
+    "angleNote": "Les récits initiaux privilégient les victimes, les secours et la sécurité industrielle. Les nouvelles publications déplacent l’attention vers une hypothèse de sabotage et les enjeux diplomatiques serbes. Le changement de cadrage ne doit pas transformer une attribution médiatique de renseignement en preuve définitive ni effacer les incertitudes de l’enquête.",
     "id": 416,
     "endAt": null,
     "created_at": "2026-12-12T21:19:11.039Z",
-    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-19T21:10:38.700Z",
     "review_import_id": "review-2026-12-12-serbie-explosions"
   },
   {
@@ -6530,14 +6530,14 @@
     "startAt": "2026-12-19",
     "category": "social",
     "editorialStatus": "published",
-    "title": "Avant le 19 décembre, la justice confirme l’interdiction du défilé parisien et le dispositif se renforce",
+    "title": "Le 19 décembre, des manifestations sous un dispositif policier massif et des bilans discutés",
     "slug": "mobilisation-19-decembre-decembre-2026",
-    "summary": "Le 18 décembre, le tribunal administratif rejette le recours contre l’interdiction du parcours République-Nation prévu le lendemain. Les autorités préparent un dispositif policier massif et Emmanuel Macron convoque un conseil de défense. Organisateurs et commerçants réagissent ; à cette date, les risques évoqués ne constituent pas un bilan des manifestations du 19.",
-    "angleNote": "Les récits sécuritaires insistent sur les risques de pillage et la protection des commerces. Des syndicats, gilets jaunes et critiques de gauche dénoncent les restrictions au droit de manifester et distinguent revendications sociales et violences. Le clivage est fort sur l’encadrement de la mobilisation, sans assimiler tous les participants annoncés à des casseurs.",
+    "summary": "Le 19 décembre, des cortèges contre la vie chère se tiennent sous un dispositif policier massif et des restrictions de parcours. Le ministère annonce 73 000 participants et 662 interpellations ; l’Union étudiante évoque 100 000 manifestants. Des tensions sont rapportées dans plusieurs villes. Ces bilans attribués ne constituent ni un décompte indépendant ni autant de condamnations.",
+    "angleNote": "Le gouvernement souligne l’absence d’un nouveau 17 octobre et défend son dispositif. Des manifestants, syndicats et récits de gauche dénoncent les restrictions et les interventions policières ; des commerçants déplorent les effets sur leur activité. Le clivage est marqué sur le maintien de l’ordre et la visibilité des revendications, sans assimiler toute mobilisation à des violences.",
     "id": 468,
     "endAt": null,
     "created_at": "2026-12-16T21:13:27.446Z",
-    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-19T21:10:38.700Z",
     "review_import_id": "review-2026-12-16-mobilisation-19-decembre"
   },
   {
@@ -6551,7 +6551,7 @@
     "id": 469,
     "endAt": null,
     "created_at": "2026-12-16T21:13:27.446Z",
-    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-19T21:10:38.700Z",
     "review_import_id": "review-2026-12-16-casques-bleus-syrie"
   },
   {
@@ -6579,7 +6579,7 @@
     "id": 471,
     "endAt": null,
     "created_at": "2026-12-16T21:13:27.446Z",
-    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-19T21:10:38.700Z",
     "review_import_id": "review-2026-12-16-stationnement-paris"
   },
   {
@@ -6789,7 +6789,7 @@
     "id": 486,
     "endAt": null,
     "created_at": "2026-12-17T21:19:16.017Z",
-    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-19T21:10:38.700Z",
     "review_import_id": "review-2026-12-17-hamza-stage-elysee"
   },
   {
@@ -6957,7 +6957,7 @@
     "id": 498,
     "endAt": null,
     "created_at": "2026-12-17T21:19:16.017Z",
-    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-19T21:10:38.700Z",
     "review_import_id": "review-2026-12-17-burnham-chambre-lords"
   },
   {
@@ -6999,7 +6999,7 @@
     "id": 501,
     "endAt": null,
     "created_at": "2026-12-17T21:19:16.017Z",
-    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-19T21:10:38.700Z",
     "review_import_id": "review-2026-12-17-lycees-armee-israelienne"
   },
   {
@@ -7055,7 +7055,7 @@
     "id": 505,
     "endAt": null,
     "created_at": "2026-12-18T21:11:12.007Z",
-    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-19T21:10:38.700Z",
     "review_import_id": "review-2026-12-18-bhv-reprise-liquidation"
   },
   {
@@ -7104,14 +7104,14 @@
     "startAt": "2026-12-18",
     "category": "social",
     "editorialStatus": "published",
-    "title": "Des accords sociaux accompagnent les négociations sur la vente de SFR",
+    "title": "SFR : un accord engageant de cession est signé, après les garanties sociales négociées",
     "slug": "sfr-accord-social-decembre-2026",
-    "summary": "Dans la nuit du 17 au 18 décembre, des accords sociaux sont conclus entre les syndicats, Altice et les repreneurs potentiels de SFR. Ils portent notamment sur l’emploi, les départs et le reclassement dans la perspective d’une cession à Bouygues Telecom, Free et Orange. Cette étape ne signifie pas que la vente soit signée ou autorisée définitivement.",
-    "angleNote": "La presse sociale met en avant les garanties obtenues par les salariés, tandis que les médias économiques et spécialisés décrivent la recomposition des télécoms et les obstacles encore ouverts. Les cadrages convergent sur l’importance de l’accord, sans confondre protection négociée, absence de risque pour chaque poste et aboutissement de la cession.",
+    "summary": "Le 19 décembre, Altice et le consortium Bouygues Telecom, Free et Orange annoncent un accord engageant sur la cession de SFR. Il suit les accords sociaux conclus avec les syndicats sur l’emploi et les départs. La réalisation reste conditionnée notamment aux autorisations de concurrence ; la signature ne vaut pas transfert déjà achevé de tous les actifs.",
+    "angleNote": "Les médias économiques et spécialisés décrivent la recomposition des télécoms et les obstacles réglementaires. Les récits sociaux mettent en avant les garanties négociées et les inquiétudes pour les salariés. Les cadrages convergent sur une étape majeure, sans confondre engagement contractuel, autorisation administrative et absence de risque pour chaque poste.",
     "id": 509,
     "endAt": null,
     "created_at": "2026-12-18T21:11:12.007Z",
-    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-19T21:10:38.700Z",
     "review_import_id": "review-2026-12-18-sfr-accord-social"
   },
   {
@@ -7125,7 +7125,7 @@
     "id": 510,
     "endAt": null,
     "created_at": "2026-12-18T21:11:12.007Z",
-    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-19T21:10:38.700Z",
     "review_import_id": "review-2026-12-18-mael-tours-lbd-images"
   },
   {
@@ -7209,21 +7209,21 @@
     "id": 516,
     "endAt": null,
     "created_at": "2026-12-18T21:11:12.007Z",
-    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-19T21:10:38.700Z",
     "review_import_id": "review-2026-12-18-aides-lyceens-region-justice"
   },
   {
     "startAt": "2026-12-18",
     "category": "international",
     "editorialStatus": "published",
-    "title": "Quinze personnes meurent dans un naufrage près de Lampedusa",
+    "title": "À Lampedusa, le bilan annoncé du naufrage est revu à la hausse",
     "slug": "naufrage-lampedusa-decembre-2026",
-    "summary": "Dans la nuit du 17 au 18 décembre, une embarcation partie de Libye heurte des rochers près de Lampedusa. La Croix-Rouge et les garde-côtes italiens rapportent quinze morts, dont sept enfants, et des personnes disparues. Les secours recueillent des survivants. Le drame rappelle les risques de la traversée migratoire, sans que toutes les circonstances soient établies.",
-    "angleNote": "Les récits internationaux et audiovisuels privilégient le bilan humain, les secours et la parole des autorités locales. Ils convergent sur la gravité du drame, survenu pendant la Journée internationale des migrants. Ce corpus ne documente pas de confrontation précise entre propositions migratoires ; une opposition politique ne peut pas être déduite des seules images du sauvetage.",
+    "summary": "Après le naufrage du 18 décembre près de Lampedusa, Franceinfo rapporte le 19 décembre un bilan annoncé de dix-neuf morts par les secours italiens, après les quinze décès initialement documentés. Des survivants ont été secourus. Les décomptes évoluent au fil des recherches ; les chiffres restent datés et attribués plutôt que présentés comme une certitude immuable.",
+    "angleNote": "Les récits internationaux et audiovisuels insistent sur les victimes, dont des enfants, et sur les opérations de secours. La convergence est forte sur le drame humain, tandis que les bilans successifs reflètent les recherches en cours. Ce corpus ne documente pas un débat complet entre politiques migratoires et ne permet pas d’attribuer un avis unanime aux habitants ou aux personnes exilées.",
     "id": 517,
     "endAt": null,
     "created_at": "2026-12-18T21:11:12.007Z",
-    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-19T21:10:38.700Z",
     "review_import_id": "review-2026-12-18-naufrage-lampedusa"
   },
   {
@@ -7237,7 +7237,7 @@
     "id": 518,
     "endAt": null,
     "created_at": "2026-12-18T21:11:12.007Z",
-    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-19T21:10:38.700Z",
     "review_import_id": "review-2026-12-18-om-levski-huis-clos"
   },
   {
@@ -7281,5 +7281,187 @@
     "created_at": "2026-12-18T21:11:12.007Z",
     "updatedAt": "2026-12-18T21:11:12.007Z",
     "review_import_id": "review-2026-12-18-bfmtv-confusion-deputees"
+  },
+  {
+    "startAt": "2026-12-18",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "À Versailles, un véhicule de gendarmerie du convoi présidentiel percute mortellement un piéton",
+    "slug": "la-lanterne-pieton-decembre-2026",
+    "summary": "Dans la soirée du 18 décembre à Versailles, un véhicule de gendarmerie venant de déposer le couple présidentiel à La Lanterne percute un piéton, qui décède après l’accident. Le parquet ouvre une enquête pour homicide involontaire. Les premières indications sur la circulation et les circonstances restent à confronter aux investigations.",
+    "angleNote": "La presse rapproche l’accident de la mission de sécurité présidentielle et détaille les premiers éléments de procédure. Le corpus reste restreint et ne documente pas de clivage collectif précis. Le lien du véhicule avec le convoi ne permet pas d’attribuer une responsabilité personnelle au président ni de tenir les premières indications pour des conclusions judiciaires.",
+    "id": 522,
+    "endAt": null,
+    "created_at": "2026-12-19T21:10:38.700Z",
+    "updatedAt": "2026-12-19T21:10:38.700Z",
+    "review_import_id": "review-2026-12-19-la-lanterne-pieton"
+  },
+  {
+    "startAt": "2026-12-18",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "Piratage du Crédit Mutuel Arkéa : neuf mises en examen et un préjudice réévalué",
+    "slug": "arkea-cyberattaque-procedure-decembre-2026",
+    "summary": "Le parquet de Paris annonce le 19 décembre neuf mises en examen après le piratage du Crédit Mutuel Arkéa et les opérations financières associées. Le préjudice est réévalué à environ 220 millions d’euros. Cinq personnes sont placées en détention provisoire. Ces mesures ouvrent une phase d’instruction et ne constituent pas une condamnation des suspects.",
+    "angleNote": "Les récits audiovisuels rapprochent l’ampleur financière du piratage des moyens judiciaires mobilisés. Ils convergent sur le bilan annoncé par le parquet, sans documenter de désaccord collectif précis. Les reprises d’une source judiciaire commune ne valent pas des enquêtes indépendantes et ne permettent pas d’étendre le préjudice déclaré à tous les comptes des clients.",
+    "id": 523,
+    "endAt": null,
+    "created_at": "2026-12-19T21:10:38.700Z",
+    "updatedAt": "2026-12-19T21:10:38.700Z",
+    "review_import_id": "review-2026-12-19-arkea-cyberattaque-procedure"
+  },
+  {
+    "startAt": "2026-12-18",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Après des attaques de navires en mer Noire, la Roumanie accuse la Russie",
+    "slug": "mer-noire-navires-roumanie-decembre-2026",
+    "summary": "Trois navires marchands sont touchés par des drones le 18 décembre en mer Noire, près des côtes roumaines. Bucarest attribue les attaques à la Russie et affirme disposer d’éléments probants. La France et des responsables européens condamnent les frappes. Les accusations et réponses diplomatiques restent distinguées de conclusions indépendantes sur tous les faits.",
+    "angleNote": "Les médias internationaux insistent sur la sécurité maritime et le risque d’escalade aux frontières de l’Union européenne. Les déclarations roumaines et européennes dominent le corpus, avec des nuances sur la portée de la réponse à apporter. Leur convergence ne constitue pas autant de preuves indépendantes sur l’origine des drones ni l’annonce d’une entrée en guerre.",
+    "id": 524,
+    "endAt": null,
+    "created_at": "2026-12-19T21:10:38.700Z",
+    "updatedAt": "2026-12-19T21:10:38.700Z",
+    "review_import_id": "review-2026-12-19-mer-noire-navires-roumanie"
+  },
+  {
+    "startAt": "2026-12-18",
+    "category": "societe",
+    "editorialStatus": "published",
+    "title": "Romane Dicko dénonce un test imposé pour concourir dans la catégorie féminine",
+    "slug": "romane-dicko-tests-feminite-decembre-2026",
+    "summary": "La judokate Romane Dicko explique avoir passé le 18 décembre au Tadjikistan un test dit de féminité afin de pouvoir participer aux compétitions menant aux JO de 2028. Elle dit s’y être résignée pour poursuivre sa carrière. Son témoignage relance le débat sur les règles d’admissibilité, les droits des sportives et les conditions du consentement.",
+    "angleNote": "Les récits audiovisuels et généralistes privilégient la parole de la sportive et le caractère contraint de sa décision. Ils mettent en regard la réglementation sportive et les protections relatives aux examens. Le corpus souligne une critique forte, sans documenter une opposition complète entre tous les groupes concernés ni assimiler un test à une définition exhaustive du sexe ou du genre.",
+    "id": 525,
+    "endAt": null,
+    "created_at": "2026-12-19T21:10:38.700Z",
+    "updatedAt": "2026-12-19T21:10:38.700Z",
+    "review_import_id": "review-2026-12-19-romane-dicko-tests-feminite"
+  },
+  {
+    "startAt": "2026-12-15",
+    "category": "economie",
+    "editorialStatus": "published",
+    "title": "En redressement judiciaire, Gibert obtient six mois supplémentaires pour trouver une solution",
+    "slug": "gibert-redressement-delai-decembre-2026",
+    "summary": "Le groupe de librairies Gibert obtient du tribunal un délai supplémentaire de six mois, rendu public le 19 décembre, pour préparer une continuation ou une cession. En redressement judiciaire depuis avril, l’entreprise cherche de nouveaux investisseurs. La direction voit une chance de reprise, tandis que des élus syndicaux doutent de sa capacité à tenir sans apport.",
+    "angleNote": "Les récits économiques et audiovisuels soulignent le sursis judiciaire et l’importance du réseau de librairies. La parole syndicale insiste sur les actionnaires et le maintien de l’emploi, face aux perspectives défendues par la direction. Le contraste porte sur la solidité de la solution à venir ; le délai accordé ne garantit ni sauvetage définitif ni fermeture inévitable.",
+    "id": 526,
+    "endAt": null,
+    "created_at": "2026-12-19T21:10:38.700Z",
+    "updatedAt": "2026-12-19T21:10:38.700Z",
+    "review_import_id": "review-2026-12-19-gibert-redressement-delai"
+  },
+  {
+    "startAt": "2026-12-19",
+    "category": "medias",
+    "editorialStatus": "published",
+    "title": "En Chine, des avant-premières de Dune 3 sont annulées après une polémique liée au Tibet",
+    "slug": "dune-chine-censure-decembre-2026",
+    "summary": "Le 19 décembre, l’annulation des avant-premières officielles de Dune 3 en Chine est annoncée. La presse spécialisée relie ces déprogrammations à un costume inspiré du dalaï-lama, sujet sensible pour Pékin. La sortie nationale prévue reste distinguée de ces événements annulés ; le motif officiel communiqué évoque des changements d’organisation.",
+    "angleNote": "Les médias culturels et internationaux lisent l’affaire à travers la censure, les sensibilités politiques sur le Tibet et les enjeux commerciaux du cinéma. Les reprises convergent largement à partir de sources communes. Le contraste entre explication officielle et motif rapporté ne suffit pas à prouver une interdiction générale du film ni l’avis de tous les spectateurs chinois.",
+    "id": 527,
+    "endAt": null,
+    "created_at": "2026-12-19T21:10:38.700Z",
+    "updatedAt": "2026-12-19T21:10:38.700Z",
+    "review_import_id": "review-2026-12-19-dune-chine-censure"
+  },
+  {
+    "startAt": "2026-12-19",
+    "category": "politique",
+    "editorialStatus": "published",
+    "title": "La déclaration patrimoniale d’Emmanuel Macron est rendue publique",
+    "slug": "macron-declaration-patrimoine-decembre-2026",
+    "summary": "La déclaration de situation patrimoniale d’Emmanuel Macron est rendue publique au Journal officiel, selon les publications du 19 décembre. Elle détaille ses revenus et ses actifs, dont environ 975 000 euros de revenus depuis mai 2022. La publication s’inscrit dans les obligations de transparence ; elle ne constitue pas à elle seule une constatation d’irrégularité.",
+    "angleNote": "La presse et l’audiovisuel privilégient tantôt les revenus du mandat, tantôt l’évolution des actifs et des emprunts. Les cadrages convergent sur la transparence de la vie publique, sans opposition collective précise dans le corpus. Le patrimoine, les indemnités et les revenus cumulés restent distingués pour éviter qu’un montant portant sur plusieurs années soit lu comme un salaire annuel.",
+    "id": 528,
+    "endAt": null,
+    "created_at": "2026-12-19T21:10:38.700Z",
+    "updatedAt": "2026-12-19T21:10:38.700Z",
+    "review_import_id": "review-2026-12-19-macron-declaration-patrimoine"
+  },
+  {
+    "startAt": "2026-12-19",
+    "category": "environnement",
+    "editorialStatus": "published",
+    "title": "Un incendie sur le site Seveso de Safran à Molsheim entraîne un confinement provisoire",
+    "slug": "safran-molsheim-incendie-decembre-2026",
+    "summary": "Le 19 décembre, un incendie touche le site industriel de Safran à Molsheim, classé Seveso seuil haut. Plusieurs personnes sont légèrement blessées et un confinement préventif est mis en place puis levé après maîtrise du feu. La préfecture annonce des mesures ne révélant pas de risque toxique dans les fumées analysées ; les causes restent à préciser.",
+    "angleNote": "La presse locale, généraliste et l’audiovisuel décrivent l’intervention des secours, les consignes et les résultats des analyses communiqués par la préfecture. Les traitements convergent sur la gestion du risque immédiat. Cette couverture ne permet pas de conclure à l’absence de tout effet environnemental durable ni d’attribuer une responsabilité industrielle avant enquête.",
+    "id": 529,
+    "endAt": null,
+    "created_at": "2026-12-19T21:10:38.700Z",
+    "updatedAt": "2026-12-19T21:10:38.700Z",
+    "review_import_id": "review-2026-12-19-safran-molsheim-incendie"
+  },
+  {
+    "startAt": "2026-12-18",
+    "category": "politique",
+    "editorialStatus": "published",
+    "title": "À Colmar, Marine Le Pen transforme le banquet de Noël en séquence de campagne",
+    "slug": "marine-lepen-colmar-decembre-2026",
+    "summary": "Le 18 décembre, Marine Le Pen réunit des participants à un banquet de Noël à Colmar et défend la convivialité comme marqueur politique. Elle critique LFI et les oppositions aux banquets. Un rassemblement d’opposants accompagne sa venue. Cette séquence s’inscrit dans sa campagne présidentielle, avant la trêve de fin d’année.",
+    "angleNote": "La droite met en avant traditions, convivialité et optimisme affiché. Des récits locaux et généralistes interrogent le contenu du discours et les contestations de la venue du RN. Le clivage porte sur l’usage politique de la fête et la normalisation du parti, sans réduire tous les participants à un avis unique ni confondre ce banquet avec ceux du Canon français.",
+    "id": 530,
+    "endAt": null,
+    "created_at": "2026-12-19T21:10:38.700Z",
+    "updatedAt": "2026-12-19T21:10:38.700Z",
+    "review_import_id": "review-2026-12-19-marine-lepen-colmar"
+  },
+  {
+    "startAt": "2026-12-19",
+    "category": "economie",
+    "editorialStatus": "published",
+    "title": "Une cyberattaque perturbe les achats et l’approvisionnement chez Woolworths en Australie",
+    "slug": "woolworth-cyberattaque-decembre-2026",
+    "summary": "Après une cyberattaque survenue plus tôt en décembre, Woolworths maintient des restrictions de vente en ligne et connaît des difficultés d’approvisionnement en Australie. Les publications du 19 décembre décrivent des effets sur les clients et les producteurs avant Noël. Des données de clients sont également annoncées comme dérobées ; l’enquête se poursuit.",
+    "angleNote": "Les reportages internationaux et télévisés privilégient les conséquences concrètes pour les ménages et la chaîne logistique. Ils convergent sur la dépendance de la distribution à ses systèmes numériques. Cette couverture ne permet pas de conclure à la responsabilité définitive des auteurs soupçonnés ni à des pénuries généralisées dans toutes les enseignes australiennes.",
+    "id": 531,
+    "endAt": null,
+    "created_at": "2026-12-19T21:10:38.700Z",
+    "updatedAt": "2026-12-19T21:10:38.700Z",
+    "review_import_id": "review-2026-12-19-woolworth-cyberattaque"
+  },
+  {
+    "startAt": "2026-12-19",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "Mobilisations lycéennes et sociales : 457 enquêtes mettant en cause des policiers annoncées",
+    "slug": "igpn-enquetes-mouvement-decembre-2026",
+    "summary": "Dans un entretien publié le 19 décembre, le directeur de l’IGPN fait état de 457 enquêtes judiciaires mettant en cause des policiers depuis le début des mobilisations de l’automne. Le total inclut 237 dossiers confiés à l’IGPN et 220 procédures locales. Les enquêtes ouvertes ne correspondent ni à autant de condamnations ni aux seuls incidents de ce samedi.",
+    "angleNote": "Les récits audiovisuels exposent le bilan défendu par la police des polices et les blessures examinées. Ils interrogent le contrôle de l’usage de la force dans un contexte de contestation. Le corpus repose sur un entretien commun : il ne permet pas de mesurer à lui seul l’efficacité des enquêtes, leur issue future ou l’opinion de tous les manifestants et policiers.",
+    "id": 532,
+    "endAt": null,
+    "created_at": "2026-12-19T21:10:38.700Z",
+    "updatedAt": "2026-12-19T21:10:38.700Z",
+    "review_import_id": "review-2026-12-19-igpn-enquetes-mouvement"
+  },
+  {
+    "startAt": "2026-12-18",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "Un militaire américain reconnu coupable de fraude après des paris sur la chute de Maduro",
+    "slug": "maduro-paris-militaire-decembre-2026",
+    "summary": "Le 18 décembre, un militaire américain ayant participé aux préparatifs de la capture de Nicolás Maduro est reconnu coupable de fraude après des paris en ligne sur cette opération. Le jury écarte plusieurs autres chefs, dont celui de délit d’initié. La peine doit encore être prononcée ; une culpabilité retenue sur un chef ne vaut pas condamnation sur tous.",
+    "angleNote": "Les récits internationaux mettent en avant l’usage d’informations liées au service et les risques des marchés de prédiction. Ils convergent sur la décision du jury et distinguent les qualifications écartées. Le débat de responsabilité publique est net, sans permettre de déduire une pratique généralisée dans l’armée ni une illégalité de tout pari sur un événement politique.",
+    "id": 533,
+    "endAt": null,
+    "created_at": "2026-12-19T21:10:38.700Z",
+    "updatedAt": "2026-12-19T21:10:38.700Z",
+    "review_import_id": "review-2026-12-19-maduro-paris-militaire"
+  },
+  {
+    "startAt": "2026-12-18",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "Luigi Mangione condamné à un peu plus de 35 ans de prison à New York",
+    "slug": "luigi-mangione-peine-decembre-2026",
+    "summary": "Le 18 décembre, une juge fédérale de New York condamne Luigi Mangione à 425 mois de prison pour le meurtre en 2024 du dirigeant d’UnitedHealthcare, Brian Thompson. Le parquet avait requis la perpétuité et la défense demandait une peine inférieure. L’audience donne la parole aux proches de la victime et à l’accusé, dans une affaire à forte portée sociale.",
+    "angleNote": "Les médias rapportent la peine et l’opposition entre le deuil des proches et les soutiens mobilisés autour du condamné. Certains traitements replacent le dossier dans la contestation de l’assurance santé américaine. Le clivage sur le système de soins ne justifie pas le meurtre ; les prises de parole ne sont pas assimilées à l’opinion de l’ensemble des assurés ou des patients.",
+    "id": 534,
+    "endAt": null,
+    "created_at": "2026-12-19T21:10:38.700Z",
+    "updatedAt": "2026-12-19T21:10:38.700Z",
+    "review_import_id": "review-2026-12-19-luigi-mangione-peine"
   }
 ]
