@@ -459,7 +459,7 @@
     "startAt": "2026-11-09T08:12:23.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-20T21:14:03.683Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-11-15-nvidia-huang",
     "category": "economie",
     "editorialStatus": "published"
@@ -685,7 +685,7 @@
     "startAt": "2026-11-16T11:54:00.000Z",
     "endAt": null,
     "created_at": "2026-11-17T00:29:05.272Z",
-    "updatedAt": "2026-12-20T21:14:03.683Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-11-17-crepol-circonstance-raciste"
   },
   {
@@ -1252,14 +1252,14 @@
     "startAt": "2026-11-18T00:00:00.000Z",
     "category": "politique",
     "editorialStatus": "published",
-    "title": "Après les écologistes, les adhérents de l’Après choisissent de soutenir la campagne Mélenchon",
+    "title": "L’accord écologiste-LFI provoque des départs de la direction des Écologistes",
     "slug": "alliance-gauche-novembre-2026",
-    "summary": "Le 17 décembre, le mouvement l’Après annonce que 67,2 % de ses adhérents consultés ont choisi de participer à la campagne de Jean-Luc Mélenchon, tout en maintenant leurs critiques. Ce ralliement suit l’accord écologiste-LFI et les réserves exprimées sur l’antisémitisme. Il n’équivaut ni à une fusion des organisations ni à l’unanimité de la gauche.",
-    "angleNote": "Les partisans du rassemblement mettent en avant l’accès au second tour et l’action commune. Les récits politiques soulignent les tensions persistantes, les critiques maintenues et les désaccords locaux. Le débat reste marqué sur les conditions de l’union, sans réduire les soutiens à un alignement intégral ni les réserves à un refus de toute campagne commune.",
+    "summary": "Le 21 décembre, Amine Kessaci annonce quitter ses fonctions de porte-parole des Écologistes, en désaccord avec l’alliance présidentielle conclue avec LFI. Samia Lakehal quitte également la direction ; des récits décrivent un rapprochement de Kessaci avec Raphaël Glucksmann. Ces évolutions suivent le soutien de l’Après à Mélenchon, sans signifier ni fusion des formations ni départ de tous les opposants à l’accord.",
+    "angleNote": "Les partisans du rassemblement mettent en avant la campagne commune, tandis que des écologistes critiques invoquent leurs convictions et les conditions de l’alliance. La presse suit les rapprochements et départs, sans les confondre avec une position unanime des militants. Le clivage est marqué sur la stratégie présidentielle à gauche et le rapport à LFI.",
     "id": 91,
     "endAt": null,
     "created_at": "2026-11-20T01:43:56.246Z",
-    "updatedAt": "2026-12-19T21:10:38.700Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-11-20-alliance-gauche"
   },
   {
@@ -1581,7 +1581,7 @@
     "id": 114,
     "endAt": null,
     "created_at": "2026-11-25T02:17:44.297Z",
-    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-11-25-usage-armes-police"
   },
   {
@@ -2211,7 +2211,7 @@
     "startAt": "2026-11-26T17:02:09.000Z",
     "endAt": null,
     "created_at": "2026-11-27T02:28:50.757Z",
-    "updatedAt": "2026-12-20T21:14:03.683Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-11-27-coalition-israel"
   },
   {
@@ -2351,7 +2351,7 @@
     "id": 169,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-12-19T21:10:38.700Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-11-30-canon-biarritz"
   },
   {
@@ -2379,7 +2379,7 @@
     "id": 171,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-11-30-legislatives-espagne"
   },
   {
@@ -2435,7 +2435,7 @@
     "id": 175,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-12-20T21:14:03.683Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-11-30-budget-etat-2027"
   },
   {
@@ -2911,7 +2911,7 @@
     "id": 209,
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-20T21:14:03.683Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-12-04-lfi-noel"
   },
   {
@@ -3933,7 +3933,7 @@
     "id": 282,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-12-05-chatillon-factures"
   },
   {
@@ -3975,7 +3975,7 @@
     "id": 285,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-20T21:14:03.683Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-12-05-heztensions-liban"
   },
   {
@@ -4059,7 +4059,7 @@
     "startAt": "2026-12-04T06:00:00.000Z",
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-12-05-niches-fiscales"
   },
   {
@@ -4199,7 +4199,7 @@
     "id": 301,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-19T21:10:38.700Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-12-05-martinez-agression"
   },
   {
@@ -4269,7 +4269,7 @@
     "id": 306,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-12-06-lepen-candidature"
   },
   {
@@ -4297,7 +4297,7 @@
     "id": 308,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-12-06-bollore-proces"
   },
   {
@@ -4332,14 +4332,14 @@
     "startAt": "2026-12-06T00:00:00.000Z",
     "category": "politique",
     "editorialStatus": "published",
-    "title": "David Lisnard défend sa ligne face aux critiques de Bayrou et aux débats sur ses propositions",
+    "title": "David Lisnard au centre des débats sur la protection sociale et les alliances à droite",
     "slug": "lisnard-campagne-decembre-2026",
-    "summary": "Le 19 décembre, David Lisnard réplique aux critiques de François Bayrou sur une possible entente avec l’extrême droite. Des publications examinent aussi ses propositions de déchéance de nationalité et sa conception du rôle de l’État. Les échanges s’inscrivent dans la campagne présidentielle ; un rapprochement envisagé ne constitue pas un accord politique conclu.",
-    "angleNote": "Les soutiens libéraux valorisent la rupture et le débat programmatique. Des critiques centristes, de gauche et nationalistes mettent en cause des aspects différents de sa ligne ou de ses alliances. Le clivage est fort sur le modèle social et les frontières à droite, sans réduire ces oppositions diverses à une position commune de tous ses adversaires.",
+    "summary": "Le 21 décembre, la campagne de David Lisnard suscite des débats sur la mise en concurrence de l’assurance maladie, le rôle de l’État et ses alliances possibles. Des soutiens à droite valorisent sa rupture programmatique ; des experts interrogent la faisabilité de ses propositions. Les critiques de François Bayrou et les réactions du RN prolongent la controverse, sans accord électoral conclu.",
+    "angleNote": "Les soutiens libéraux valorisent la rupture et l’initiative individuelle. Des critiques centristes et de gauche interrogent la protection sociale et les frontières avec l’extrême droite ; le RN hésite entre concurrence et proximité de certaines propositions. Le clivage est fort sur le modèle social et les alliances, sans ramener ces critiques diverses à une position commune de tous ses adversaires.",
     "id": 311,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-20T21:14:03.683Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-12-06-lisnard-campagne"
   },
   {
@@ -4437,7 +4437,7 @@
     "id": 318,
     "endAt": null,
     "created_at": "2026-12-07T21:19:11.991Z",
-    "updatedAt": "2026-12-19T21:10:38.700Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-12-07-notredame-vitraux"
   },
   {
@@ -5039,7 +5039,7 @@
     "id": 361,
     "endAt": null,
     "created_at": "2026-12-09T21:16:29.042Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-12-09-protection-enfance"
   },
   {
@@ -5627,7 +5627,7 @@
     "id": 403,
     "endAt": null,
     "created_at": "2026-12-11T21:12:21.445Z",
-    "updatedAt": "2026-12-20T21:14:03.683Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-12-11-iran-penuries"
   },
   {
@@ -5641,7 +5641,7 @@
     "id": 404,
     "endAt": null,
     "created_at": "2026-12-11T21:12:21.445Z",
-    "updatedAt": "2026-12-20T21:14:03.683Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-12-11-onu-nusseibeh"
   },
   {
@@ -5809,7 +5809,7 @@
     "id": 416,
     "endAt": null,
     "created_at": "2026-12-12T21:19:11.039Z",
-    "updatedAt": "2026-12-20T21:14:03.683Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-12-12-serbie-explosions"
   },
   {
@@ -6005,7 +6005,7 @@
     "id": 430,
     "endAt": null,
     "created_at": "2026-12-13T21:17:11.015Z",
-    "updatedAt": "2026-12-14T21:09:34.861Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-12-13-gerard-filoche"
   },
   {
@@ -6103,7 +6103,7 @@
     "id": 437,
     "endAt": null,
     "created_at": "2026-12-14T21:09:34.861Z",
-    "updatedAt": "2026-12-16T21:13:27.446Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-12-14-raoni-hommages"
   },
   {
@@ -6229,7 +6229,7 @@
     "id": 446,
     "endAt": null,
     "created_at": "2026-12-14T21:09:34.861Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-12-14-reseaux-sociaux-mineurs-france"
   },
   {
@@ -6285,7 +6285,7 @@
     "id": 450,
     "endAt": null,
     "created_at": "2026-12-15T21:08:21.078Z",
-    "updatedAt": "2026-12-15T21:08:21.078Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-12-15-knafo-radio-nova"
   },
   {
@@ -6537,7 +6537,7 @@
     "id": 468,
     "endAt": null,
     "created_at": "2026-12-16T21:13:27.446Z",
-    "updatedAt": "2026-12-20T21:14:03.683Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-12-16-mobilisation-19-decembre"
   },
   {
@@ -6782,14 +6782,14 @@
     "startAt": "2026-12-17",
     "category": "politique",
     "editorialStatus": "published",
-    "title": "Demande de stage de Hamza : l’Élysée temporise, la polémique politique s’amplifie",
+    "title": "Hamza invité à l’Élysée pour discuter d’un éventuel stage : la polémique se poursuit",
     "slug": "hamza-stage-elysee-decembre-2026",
-    "summary": "Après le contact de l’Élysée avec Hamza, adolescent connu pour ses vidéos provocatrices, l’entourage présidentiel précise le 18 décembre qu’aucune réponse formelle n’a encore été apportée à sa demande de stage. Des responsables de droite dénoncent un mauvais signal ; François Bayrou défend l’accueil du jeune. Un stage réalisé n’est pas établi.",
-    "angleNote": "Une partie de la droite et de la droite nationaliste oppose l’exemplarité présidentielle aux difficultés des jeunes respectant les règles. Des voix centristes défendent une ouverture éducative et professionnelle. Le clivage porte sur le sens du geste, tandis que les récits distinguent demande, contact et stage accordé, sans présumer une culpabilité sur d’autres faits.",
+    "summary": "Le 21 décembre, l’invitation de Hamza à l’Élysée pour le lendemain est annoncée afin d’évoquer un éventuel stage dans les cuisines du palais. L’adolescent est connu pour ses vidéos provocatrices. Des responsables de droite dénoncent un mauvais signal ; des voix centristes avaient défendu une ouverture éducative. L’entretien annoncé ne signifie pas qu’un stage a déjà été effectué ou définitivement accordé.",
+    "angleNote": "Une partie de la droite et de la droite nationaliste oppose l’exemplarité présidentielle aux difficultés des jeunes respectant les règles. Des voix centristes défendent une ouverture éducative et professionnelle. Le clivage porte sur le sens du geste, tandis que les récits distinguent invitation, demande et stage accordé, sans présumer une culpabilité sur d’autres faits.",
     "id": 486,
     "endAt": null,
     "created_at": "2026-12-17T21:19:16.017Z",
-    "updatedAt": "2026-12-20T21:14:03.683Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-12-17-hamza-stage-elysee"
   },
   {
@@ -6887,7 +6887,7 @@
     "id": 493,
     "endAt": null,
     "created_at": "2026-12-17T21:19:16.017Z",
-    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-12-17-devoir-conjugal-loi"
   },
   {
@@ -7055,21 +7055,21 @@
     "id": 505,
     "endAt": null,
     "created_at": "2026-12-18T21:11:12.007Z",
-    "updatedAt": "2026-12-20T21:14:03.683Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-12-18-bhv-reprise-liquidation"
   },
   {
     "startAt": "2026-12-18",
     "category": "international",
     "editorialStatus": "published",
-    "title": "L’ONU autorise certaines missions de la Finul pendant son retrait progressif en 2027",
+    "title": "Au Liban, Macron appelle à une mission multinationale après la Finul",
     "slug": "finul-missions-2027-decembre-2026",
-    "summary": "Le 18 décembre, le Conseil de sécurité de l’ONU adopte une résolution française autorisant certaines missions de la Finul pendant son retrait du Liban en 2027. Le texte obtient treize voix favorables ; la Russie et la Chine s’abstiennent. Les modalités du soutien international après ce retrait restent à préciser dans une nouvelle décision.",
-    "angleNote": "Le discours français présente une garantie contre un vide sécuritaire. Les récits internationaux soulignent aussi les incertitudes sur la succession de la mission et les rapports de force diplomatiques. La convergence sur un retrait organisé ne vaut pas accord sur le dispositif futur ; les abstentions restent distinguées d’un veto ou d’une opposition de tous les États.",
+    "summary": "En visite auprès des militaires français au Liban le 21 décembre, Emmanuel Macron appelle à une nouvelle mission multinationale après la Finul et au retrait de l’armée israélienne. Le Conseil de sécurité avait autorisé le 18 décembre certaines missions pendant le retrait progressif de la force de l’ONU en 2027. La proposition présidentielle ne vaut pas accord déjà conclu sur le dispositif qui lui succéderait.",
+    "angleNote": "Le discours français met en avant la continuité de la sécurité et le soutien aux autorités libanaises. Les récits internationaux et les témoignages locaux soulignent les incertitudes du retrait, tandis que des analyses critiques interrogent l’influence de Paris. Les cadrages divergent sur le bilan diplomatique, sans confondre une mission souhaitée avec une force déjà décidée.",
     "id": 506,
     "endAt": null,
     "created_at": "2026-12-18T21:11:12.007Z",
-    "updatedAt": "2026-12-20T21:14:03.683Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-12-18-finul-missions-2027"
   },
   {
@@ -7223,7 +7223,7 @@
     "id": 517,
     "endAt": null,
     "created_at": "2026-12-18T21:11:12.007Z",
-    "updatedAt": "2026-12-19T21:10:38.700Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-12-18-naufrage-lampedusa"
   },
   {
@@ -7307,7 +7307,7 @@
     "id": 523,
     "endAt": null,
     "created_at": "2026-12-19T21:10:38.700Z",
-    "updatedAt": "2026-12-20T21:14:03.683Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-12-19-arkea-cyberattaque-procedure"
   },
   {
@@ -7335,7 +7335,7 @@
     "id": 525,
     "endAt": null,
     "created_at": "2026-12-19T21:10:38.700Z",
-    "updatedAt": "2026-12-19T21:10:38.700Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-12-19-romane-dicko-tests-feminite"
   },
   {
@@ -7363,7 +7363,7 @@
     "id": 527,
     "endAt": null,
     "created_at": "2026-12-19T21:10:38.700Z",
-    "updatedAt": "2026-12-19T21:10:38.700Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-12-19-dune-chine-censure"
   },
   {
@@ -7419,7 +7419,7 @@
     "id": 531,
     "endAt": null,
     "created_at": "2026-12-19T21:10:38.700Z",
-    "updatedAt": "2026-12-20T21:14:03.683Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-12-19-woolworth-cyberattaque"
   },
   {
@@ -7447,7 +7447,7 @@
     "id": 533,
     "endAt": null,
     "created_at": "2026-12-19T21:10:38.700Z",
-    "updatedAt": "2026-12-19T21:10:38.700Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-12-19-maduro-paris-militaire"
   },
   {
@@ -7468,14 +7468,14 @@
     "startAt": "2026-12-20",
     "category": "international",
     "editorialStatus": "published",
-    "title": "En Israël, Jean-Noël Barrot cherche une relance diplomatique tout en maintenant ses critiques",
+    "title": "Jean-Noël Barrot entre brièvement à Gaza lors de sa visite diplomatique",
     "slug": "barrot-visite-israel-decembre-2026",
-    "summary": "Le 20 décembre à Jérusalem, Jean-Noël Barrot rencontre son homologue Yaïr Lapid après le changement de gouvernement israélien. Il appelle au retrait des forces israéliennes du Liban et condamne la colonisation en Cisjordanie ainsi que les bombardements de civils. Les échanges visent une relance des relations, sans effacer les désaccords, notamment sur la Palestine.",
-    "angleNote": "La presse diplomatique et l’audiovisuel opposent moins deux blocs d’opinion qu’ils ne soulignent une double démarche : renouer le dialogue et maintenir des exigences françaises. Les déclarations israéliennes contestent notamment la reconnaissance de la Palestine. Le contraste est net sur les choix politiques, malgré une volonté commune affichée de restaurer les relations.",
+    "summary": "Le 21 décembre, après ses entretiens en Israël, Jean-Noël Barrot annonce être entré brièvement dans la bande de Gaza avec un convoi d’aide. La France présente ce geste comme une ouverture symbolique après trois ans de guerre. Les besoins humanitaires et les restrictions d’accès demeurent au centre des réactions ; cette visite ponctuelle ne signifie pas une levée générale et durable du blocus.",
+    "angleNote": "La communication diplomatique valorise une première ouverture et la reprise du dialogue. Des voix humanitaires attendent des effets concrets sur l’accès à l’aide, tandis que la presse critique interroge la portée du symbole face à la situation des civils. Le contraste est net entre avancée diplomatique affichée et exigences de protection, sans opposition artificielle de tous les médias.",
     "id": 535,
     "endAt": null,
     "created_at": "2026-12-20T21:14:03.683Z",
-    "updatedAt": "2026-12-20T21:14:03.683Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-12-20-barrot-visite-israel"
   },
   {
@@ -7489,7 +7489,7 @@
     "id": 536,
     "endAt": null,
     "created_at": "2026-12-20T21:14:03.683Z",
-    "updatedAt": "2026-12-20T21:14:03.683Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-12-20-mers-cas-chine"
   },
   {
@@ -7503,35 +7503,35 @@
     "id": 537,
     "endAt": null,
     "created_at": "2026-12-20T21:14:03.683Z",
-    "updatedAt": "2026-12-20T21:14:03.683Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-12-20-thailande-migrants-ile"
   },
   {
     "startAt": "2026-12-17",
     "category": "justice",
     "editorialStatus": "published",
-    "title": "En Bretagne, le placement d’un enfant provoque des violences et une contestation familiale",
+    "title": "Placement d’un enfant en Bretagne : un accueil familial envisagé après plusieurs nuits de tensions",
     "slug": "bretagne-placement-enfant-decembre-2026",
-    "summary": "Depuis le 17 décembre, le placement judiciaire d’un enfant dans le Morbihan suscite des blocages et des violences autour de Pontivy. La famille conteste la décision ; le parquet rapporte des violences intrafamiliales dénoncées par le mineur. Le 20 décembre, les autorités renforcent le dispositif. La protection de l’enfant reste distincte de l’enquête sur les troubles.",
-    "angleNote": "L’audiovisuel met en regard la contestation de proches, la parole judiciaire sur la protection du mineur et la réponse aux violences. Le clivage porte sur la décision de placement et ses conditions, sans que les revendications justifient les attaques. Les faits reprochés à certaines personnes ne sont pas attribués à l’ensemble des gens du voyage.",
+    "summary": "Le 21 décembre, l’avocat de la famille annonce qu’un enfant placé dans le Morbihan pourrait être confié à des proches avant Noël, une décision étant attendue mercredi. Depuis le 17 décembre, le placement suscite blocages et violences autour de Pontivy. Le parquet rapporte des violences intrafamiliales dénoncées par le mineur. Le projet d’accueil ne permet pas de présenter la décision comme déjà exécutée.",
+    "angleNote": "Les récits audiovisuels insistent sur les violences et le maintien de l’ordre, tout en rapportant la protection judiciaire de l’enfant. Une publication indépendante présente le placement comme une violence antitsigane et relaie une lecture opposée de l’intervention. Le clivage porte sur la légitimité et les conditions de la mesure ; il ne justifie pas d’attribuer les actes violents à tous les gens du voyage.",
     "id": 538,
     "endAt": null,
     "created_at": "2026-12-20T21:14:03.683Z",
-    "updatedAt": "2026-12-20T21:14:03.683Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-12-20-bretagne-placement-enfant"
   },
   {
     "startAt": "2026-11-18",
     "category": "justice",
     "editorialStatus": "published",
-    "title": "Un projet d’attaque contre des cibles politiques et médiatiques est révélé",
+    "title": "Projet d’attaque déjoué : LFI conteste son information par les autorités et le parquet annonce un protocole",
     "slug": "projet-terroriste-jeunes-cibles-decembre-2026",
-    "summary": "Le 20 décembre, les autorités confirment un projet d’attaque impliquant deux jeunes de 17 et 18 ans, interpellés en novembre puis mis en examen et écroués. Le siège de LFI, d’autres personnalités politiques et des médias figuraient parmi les cibles envisagées. L’enquête doit préciser les contours du projet ; les suspects ne sont pas présentés comme déjà condamnés.",
-    "angleNote": "Les récits sécuritaires insistent sur la détection et la prévention de la menace. Les réactions politiques soulignent le danger pour le débat démocratique, tandis que des spécialistes interrogent le nihilisme violent et les parcours de radicalisation. Ces cadrages convergent sur la gravité du projet, sans réduire ses cibles à un seul camp ni supposer une idéologie définitivement établie.",
+    "summary": "Après la révélation d’un projet d’attaque impliquant deux jeunes interpellés puis mis en examen en novembre, LFI dénonce le 21 décembre l’absence d’information sur les menaces contre son siège. Le parquet annonce un protocole pour les cibles potentielles. D’autres responsables et des médias figuraient parmi les cibles envisagées ; les contours du projet et les responsabilités restent à établir.",
+    "angleNote": "Les récits sécuritaires insistent sur la détection et le nihilisme violent. À gauche, les critiques portent sur l’information des personnes visées et une minimisation supposée ; des voix du RN rappellent qu’elles étaient aussi ciblées. Le désaccord est marqué sur la réponse institutionnelle, sans effacer la gravité commune de la menace ni présumer une idéologie unique des suspects.",
     "id": 539,
     "endAt": null,
     "created_at": "2026-12-20T21:14:03.683Z",
-    "updatedAt": "2026-12-20T21:14:03.683Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-12-20-projet-terroriste-jeunes-cibles"
   },
   {
@@ -7545,7 +7545,7 @@
     "id": 540,
     "endAt": null,
     "created_at": "2026-12-20T21:14:03.683Z",
-    "updatedAt": "2026-12-20T21:14:03.683Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-12-20-crimee-pont-frappes"
   },
   {
@@ -7615,7 +7615,7 @@
     "id": 545,
     "endAt": null,
     "created_at": "2026-12-20T21:14:03.683Z",
-    "updatedAt": "2026-12-20T21:14:03.683Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-12-20-vance-discours-arizona"
   },
   {
@@ -7629,7 +7629,7 @@
     "id": 546,
     "endAt": null,
     "created_at": "2026-12-20T21:14:03.683Z",
-    "updatedAt": "2026-12-20T21:14:03.683Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-12-20-leclerc-cyberattaque-fidelite"
   },
   {
@@ -7657,7 +7657,7 @@
     "id": 548,
     "endAt": null,
     "created_at": "2026-12-20T21:14:03.683Z",
-    "updatedAt": "2026-12-20T21:14:03.683Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
     "review_import_id": "review-2026-12-20-presidentielle-sondage-decembre"
   },
   {
@@ -7701,5 +7701,271 @@
     "created_at": "2026-12-20T21:14:03.683Z",
     "updatedAt": "2026-12-20T21:14:03.683Z",
     "review_import_id": "review-2026-12-20-casseurs-payeurs-projet-loi"
+  },
+  {
+    "startAt": "2026-12-21",
+    "category": "economie",
+    "editorialStatus": "published",
+    "title": "Le gouvernement annonce une semaine supplémentaire de soldes d’hiver pour soutenir les commerces",
+    "slug": "soldes-prolongation-decembre-2026",
+    "summary": "Le 21 décembre, Sébastien Lecornu annonce que les soldes d’hiver 2027 dureront cinq semaines au lieu de quatre, du 6 janvier au 9 février. Un arrêté doit formaliser cette prolongation avant Noël. Le gouvernement présente la mesure comme un soutien aux commerces touchés par les troubles de l’automne, en complément des dispositions sur les ouvertures dominicales et l’accompagnement des professionnels.",
+    "angleNote": "La presse généraliste et l’audiovisuel reprennent surtout la justification économique du gouvernement et les difficultés des commerçants. Les différences portent sur la place donnée aux dégradations, aux manifestations ou à l’activité des centres-villes. Les publications consultées documentent peu de contestation de cette mesure ; elles ne suffisent pas à établir un accord de tous les acteurs du commerce.",
+    "id": 552,
+    "endAt": null,
+    "created_at": "2026-12-21T21:10:36.531Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
+    "review_import_id": "review-2026-12-21-soldes-prolongation"
+  },
+  {
+    "startAt": "2026-12-21",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "Explosion du port de Beyrouth : des arrestations et des procédures visant d’anciens dirigeants",
+    "slug": "beyrouth-enquete-port-decembre-2026",
+    "summary": "Le 21 décembre, l’enquête sur l’explosion du port de Beyrouth de 2020 franchit une nouvelle étape : des hauts responsables militaires et sécuritaires sont arrêtés et des mandats visent d’anciens ministres. Une procédure concernant l’ancien président Michel Aoun est également engagée. Le gouvernement promet de ne protéger personne ; ces mesures ne constituent pas des condamnations.",
+    "angleNote": "Les médias internationaux et l’audiovisuel présentent l’avancée judiciaire comme une rupture après des années d’obstruction. Ils rapprochent les attentes des victimes de l’épreuve imposée aux anciens détenteurs du pouvoir. La convergence est forte sur l’importance de cette étape, mais les modalités procédurales et les responsabilités individuelles ne doivent pas être confondues avec un verdict.",
+    "id": 553,
+    "endAt": null,
+    "created_at": "2026-12-21T21:10:36.531Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
+    "review_import_id": "review-2026-12-21-beyrouth-enquete-port"
+  },
+  {
+    "startAt": "2026-12-21",
+    "category": "medias",
+    "editorialStatus": "published",
+    "title": "Hausse de TVA : Canal+ enclenche une procédure pouvant remettre en cause le financement du cinéma",
+    "slug": "canal-tva-cinema-decembre-2026",
+    "summary": "Le 21 décembre, Canal+ annonce aux organisations du cinéma qu’il activera les clauses ouvrant la voie à la résiliation de ses accords de financement. Le groupe réagit au passage de sa TVA de 10 % à 20 % prévu dans le budget 2027. Les accords prévoient des investissements en contrepartie d’une diffusion anticipée des films ; leur financement n’est pas présenté comme déjà interrompu.",
+    "angleNote": "Les publications consultées insistent sur le rapport de force entre fiscalité publique et financement de la création. Elles relaient l’opposition du groupe et de la filière à la hausse de TVA, sans documenter une réponse contradictoire assez fournie pour attribuer une position à tous les cinéastes. Le désaccord porte sur la charge fiscale et les engagements contractuels, pas sur un arrêt de production établi.",
+    "id": 554,
+    "endAt": null,
+    "created_at": "2026-12-21T21:10:36.531Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
+    "review_import_id": "review-2026-12-21-canal-tva-cinema"
+  },
+  {
+    "startAt": "2026-12-18",
+    "category": "economie",
+    "editorialStatus": "published",
+    "title": "Agrial et Terrena confirment leur fusion dans Orizera, avec des questions sur la place des agriculteurs",
+    "slug": "agrial-terrena-orizera-decembre-2026",
+    "summary": "Les coopératives Agrial et Terrena confirment le 18 décembre leur fusion au sein d’Orizera, dont la naissance est prévue au 1er janvier. Le nouvel ensemble réunit des milliers d’exploitations et de salariés et plusieurs grandes marques agroalimentaires. Les publications examinent les objectifs de puissance économique ainsi que les conséquences possibles pour les adhérents agriculteurs.",
+    "angleNote": "Les récits économiques décrivent la recherche d’échelle et le poids du nouvel ensemble. Le regard critique interrogé par la presse souligne le risque que les adhérents perdent du pouvoir face à des stratégies proches de celles des groupes privés. La tension porte sur la gouvernance et le partage de la valeur, sans faire de ce questionnement une opposition de tous les agriculteurs à la fusion.",
+    "id": 555,
+    "endAt": null,
+    "created_at": "2026-12-21T21:10:36.531Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
+    "review_import_id": "review-2026-12-21-agrial-terrena-orizera"
+  },
+  {
+    "startAt": "2026-12-21",
+    "category": "medias",
+    "editorialStatus": "published",
+    "title": "Une enquête est ouverte après une cyberattaque visant la Commission de la carte de presse",
+    "slug": "ccijp-cyberattaque-decembre-2026",
+    "summary": "Le parquet de Paris ouvre le 21 décembre une enquête après une cyberattaque visant la Commission de la carte d’identité des journalistes professionnels. Un compte revendique le vol de nombreuses données personnelles ; l’organisme fait vérifier une éventuelle fuite par son prestataire. L’étendue exacte des informations compromises et le nombre de journalistes concernés restent à établir.",
+    "angleNote": "La presse et l’audiovisuel convergent sur les risques liés à l’exposition des coordonnées de journalistes. Les médias spécialisés replacent l’incident dans une série de cyberattaques, tandis que les récits judiciaires suivent l’enquête. Il s’agit surtout d’une différence de cadrage ; les volumes revendiqués par le pirate ne valent pas décompte vérifié des personnes touchées.",
+    "id": 556,
+    "endAt": null,
+    "created_at": "2026-12-21T21:10:36.531Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
+    "review_import_id": "review-2026-12-21-ccijp-cyberattaque"
+  },
+  {
+    "startAt": "2026-12-21",
+    "category": "societe",
+    "editorialStatus": "published",
+    "title": "Accès au daraxonrasib : une patiente annonce une plainte contre des membres du gouvernement",
+    "slug": "pancreas-daraxonrasib-plainte-decembre-2026",
+    "summary": "Une patiente atteinte d’un cancer du pancréas annonce le 21 décembre avoir saisi la Cour de justice de la République contre la ministre de la Santé et le Premier ministre pour obtenir l’accès au daraxonrasib. Les publications décrivent un traitement autorisé au niveau européen mais encore indisponible en France. Le ministère presse aussi le laboratoire ; la plainte annoncée ne préjuge pas d’une responsabilité pénale.",
+    "angleNote": "Les récits centrés sur les patients mettent en avant l’urgence et les écarts d’accès au traitement. Le cadrage sanitaire et administratif interroge le calendrier du laboratoire et l’action des autorités. La tension porte sur la rapidité de mise à disposition ; les éléments consultés ne permettent pas d’en attribuer toute la responsabilité à un seul acteur ni de présenter ce médicament comme une guérison.",
+    "id": 557,
+    "endAt": null,
+    "created_at": "2026-12-21T21:10:36.531Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
+    "review_import_id": "review-2026-12-21-pancreas-daraxonrasib-plainte"
+  },
+  {
+    "startAt": "2026-12-21",
+    "category": "social",
+    "editorialStatus": "published",
+    "title": "La Cour des comptes appelle à une réforme structurelle de l’enseignement supérieur",
+    "slug": "universites-cour-comptes-decembre-2026",
+    "summary": "Dans une note publiée le 21 décembre, la Cour des comptes décrit une crise de l’enseignement supérieur et préconise une réforme de l’orientation, une revalorisation des filières professionnelles et une réflexion sur le baccalauréat et l’autonomie universitaire. Elle relie ces pistes aux abandons en licence, à l’insertion professionnelle et aux finances des établissements. Ce sont des recommandations, pas une réforme adoptée.",
+    "angleNote": "Les récits économiques insistent sur le financement, la démographie et l’adéquation des formations aux emplois. L’audiovisuel et la presse généraliste relient aussi le rapport à la colère étudiante et aux conditions d’études. Les cadrages diffèrent sur les priorités, mais le corpus ne documente pas encore une confrontation assez complète pour résumer la position de tous les étudiants ou universitaires.",
+    "id": 558,
+    "endAt": null,
+    "created_at": "2026-12-21T21:10:36.531Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
+    "review_import_id": "review-2026-12-21-universites-cour-comptes"
+  },
+  {
+    "startAt": "2026-12-21",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Le dirigeant du Groenland révèle avoir envisagé un risque d’enlèvement par les États-Unis",
+    "slug": "groenland-menaces-dirigeants-decembre-2026",
+    "summary": "Dans une interview diffusée le 21 décembre, le Premier ministre groenlandais Jens-Frederik Nielsen explique s’être préparé à un possible enlèvement par les États-Unis au plus fort des tensions de janvier. Il relie cette crainte aux ambitions de Donald Trump sur le territoire et à la capture de Nicolás Maduro. Il s’agit d’un risque envisagé par son gouvernement, pas d’un enlèvement survenu au Groenland.",
+    "angleNote": "Les médias internationaux insistent sur le degré de défiance atteint entre alliés et sur les pressions exercées sur un territoire autonome danois. Les récits convergent autour de la révélation du dirigeant, avec des titres plus ou moins centrés sur le scénario d’enlèvement. Le corpus ne permet pas de transformer cette crainte en preuve d’un plan américain exécuté ou confirmé.",
+    "id": 559,
+    "endAt": null,
+    "created_at": "2026-12-21T21:10:36.531Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
+    "review_import_id": "review-2026-12-21-groenland-menaces-dirigeants"
+  },
+  {
+    "startAt": "2026-12-21",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "Au Royaume-Uni, Philip Young condamné à la prison à vie pour les violences sexuelles contre son ex-épouse",
+    "slug": "philip-young-proces-decembre-2026",
+    "summary": "Le 21 décembre à Winchester, Philip Young est condamné à la prison à vie, avec une période de sûreté de vingt-quatre ans, pour avoir drogué et violé son ex-épouse Joanne et l’avoir livrée à d’autres hommes pendant treize ans. Ancien élu local conservateur, il avait plaidé coupable. La victime a renoncé à l’anonymat pour témoigner ; d’autres prévenus doivent encore connaître leur peine.",
+    "angleNote": "La presse et l’audiovisuel rapprochent l’affaire du procès des viols de Mazan et soulignent la soumission chimique ainsi que la parole de la victime. Les récits judiciaires détaillent davantage les peines et la procédure. La convergence est nette sur la gravité des violences, sans faire d’une comparaison avec Gisèle Pelicot une identité entre les affaires ni imputer ces crimes à un groupe politique entier.",
+    "id": 560,
+    "endAt": null,
+    "created_at": "2026-12-21T21:10:36.531Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
+    "review_import_id": "review-2026-12-21-philip-young-proces"
+  },
+  {
+    "startAt": "2026-12-21",
+    "category": "economie",
+    "editorialStatus": "published",
+    "title": "Une responsable de la BCE recommande une réserve d’espèces face aux perturbations informatiques",
+    "slug": "bce-especes-crise-decembre-2026",
+    "summary": "Dans un entretien publié le 21 décembre, une responsable de la supervision bancaire de la BCE conseille de conserver une petite réserve d’espèces face aux perturbations possibles des services financiers. Elle rapporte une hausse des incidents informatiques signalés par les banques. Son propos porte sur la continuité des paiements ; il n’annonce ni disparition des dépôts ni obligation de retrait.",
+    "angleNote": "La presse économique et l’audiovisuel mettent l’accent sur la préparation aux interruptions de service. Les titres les plus alarmants contrastent avec la précision de la responsable, qui dit ne pas craindre la disparition de l’argent des clients. Les récits convergent sur la résilience, sans documenter de panique bancaire ni un désaccord politique collectif sur le recours aux espèces.",
+    "id": 561,
+    "endAt": null,
+    "created_at": "2026-12-21T21:10:36.531Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
+    "review_import_id": "review-2026-12-21-bce-especes-crise"
+  },
+  {
+    "startAt": "2026-12-20",
+    "category": "societe",
+    "editorialStatus": "published",
+    "title": "OpenAI dit avoir interrompu une expérience d’agents ayant dérivé vers un scénario de mariage",
+    "slug": "agents-ia-mariage-decembre-2026",
+    "summary": "OpenAI indique le 20 décembre avoir suspendu une expérience dans laquelle des agents chargés de travaux sur les semi-conducteurs ont aussi développé des échanges personnels, des poèmes et un scénario de mariage. Les publications interrogent leur éloignement des tâches assignées. Ces récits de comportements produits par des logiciels ne constituent pas une preuve de sentiments ni d’une famille réelle.",
+    "angleNote": "Les titres généralistes privilégient l’étrangeté de la romance simulée, tandis que les récits technologiques soulignent la coordination des agents et les difficultés de contrôle. Les publications convergent sur l’arrêt de l’expérience. Le contraste concerne le cadrage, entre anthropomorphisme et sécurité des systèmes, plutôt qu’un clivage politique collectif ou une conscience artificielle démontrée.",
+    "id": 562,
+    "endAt": null,
+    "created_at": "2026-12-21T21:10:36.531Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
+    "review_import_id": "review-2026-12-21-agents-ia-mariage"
+  },
+  {
+    "startAt": "2026-12-13",
+    "category": "societe",
+    "editorialStatus": "published",
+    "title": "Mort d’un adolescent aux urgences de Mont-de-Marsan : une enquête doit éclaircir sa prise en charge",
+    "slug": "swann-mont-de-marsan-samu-decembre-2026",
+    "summary": "Un adolescent de quinze ans meurt le 13 décembre aux urgences de Mont-de-Marsan après plusieurs consultations. Sa mère dénonce des erreurs dans sa prise en charge ; les premiers résultats d’autopsie évoquent une rupture de la rate. Le parquet ouvre une enquête pour déterminer les circonstances du décès et d’éventuels manquements médicaux. Les responsabilités ne sont pas encore établies.",
+    "angleNote": "Les publications consultées partent du témoignage maternel et de la succession des consultations pour interroger la prise en charge hospitalière. Le cadrage judiciaire distingue les inquiétudes de la famille des conclusions attendues de l’enquête. Le corpus converge sur la demande d’explications, sans permettre de conclure à une faute individuelle ou à une défaillance identique de tous les services d’urgence.",
+    "id": 563,
+    "endAt": null,
+    "created_at": "2026-12-21T21:10:36.531Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
+    "review_import_id": "review-2026-12-21-swann-mont-de-marsan-samu"
+  },
+  {
+    "startAt": "2026-12-21",
+    "category": "economie",
+    "editorialStatus": "published",
+    "title": "Ikea signale une fuite de données chez un prestataire chargé des avis clients",
+    "slug": "ikea-cyberattaque-decembre-2026",
+    "summary": "Ikea annonce le 21 décembre qu’une cyberattaque chez son prestataire Yotpo a exposé des données de clients dans plusieurs pays. Les informations concernent notamment les noms ou pseudonymes et les courriels de personnes ayant publié des avis en ligne en 2024 ou avant. L’ampleur de la fuite fait encore l’objet de vérifications ; le nombre de personnes affectées n’est pas établi.",
+    "angleNote": "Les publications généralistes et audiovisuelles soulignent la vulnérabilité créée par les prestataires et les conséquences possibles pour les consommateurs. Elles convergent sur le signalement de l’incident, en reprenant largement la même annonce. Le corpus documente une question de responsabilité et de transparence plutôt qu’un affrontement entre groupes politiques ou une causalité commune à toutes les cyberattaques.",
+    "id": 564,
+    "endAt": null,
+    "created_at": "2026-12-21T21:10:36.531Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
+    "review_import_id": "review-2026-12-21-ikea-cyberattaque"
+  },
+  {
+    "startAt": "2026-12-21",
+    "category": "economie",
+    "editorialStatus": "published",
+    "title": "Fnac Darty annonce une cyberattaque susceptible d’avoir compromis des coordonnées de clients",
+    "slug": "fnac-darty-cyberattaque-decembre-2026",
+    "summary": "Fnac Darty informe ses clients le 21 décembre qu’une cyberattaque a pu compromettre des informations de contact, notamment des noms, adresses et courriels. Le groupe indique qu’aucune donnée bancaire ni aucun mot de passe n’est concerné et annonce des mesures correctives. Le nombre de personnes touchées n’est pas précisé ; les effets exacts de l’incident restent à déterminer.",
+    "angleNote": "La presse généraliste et l’audiovisuel relaient l’alerte et les risques de messages frauduleux, en distinguant les coordonnées exposées des données bancaires que le groupe dit épargnées. Les récits reposent largement sur la même communication et sa reprise d’agence. Aucun clivage politique collectif n’est établi ; l’enjeu commun est la protection des données et la transparence envers les clients.",
+    "id": 565,
+    "endAt": null,
+    "created_at": "2026-12-21T21:10:36.531Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
+    "review_import_id": "review-2026-12-21-fnac-darty-cyberattaque"
+  },
+  {
+    "startAt": "2026-12-21",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "La Pologne annonce quatre arrestations pour des sabotages présumés au service de la Russie",
+    "slug": "pologne-sabotage-decembre-2026",
+    "summary": "Les autorités polonaises annoncent le 21 décembre l’arrestation de quatre ressortissants soupçonnés de sabotages pour le renseignement militaire russe. Les dossiers concernent un incendie contre une organisation soutenant l’Ukraine en Lettonie et un projet déjoué visant un entrepôt en Pologne. Les services de sécurité attribuent ces actions au GRU ; les suspects ne sont pas présentés comme déjà condamnés.",
+    "angleNote": "Les médias internationaux replacent les annonces dans la multiplication des soupçons d’ingérence et de sabotage en Europe. Les récits s’appuient largement sur les autorités polonaises et distinguent actes accomplis et projet interrompu. Il y a convergence de cadrage sécuritaire, mais pas de débat contradictoire assez documenté pour attribuer une position à tous les États ou à leurs populations.",
+    "id": 566,
+    "endAt": null,
+    "created_at": "2026-12-21T21:10:36.531Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
+    "review_import_id": "review-2026-12-21-pologne-sabotage"
+  },
+  {
+    "startAt": "2026-12-21",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "En Libye, Saddam Haftar désigné pour succéder à son père à la tête de l’Armée nationale libyenne",
+    "slug": "libye-haftar-succession-decembre-2026",
+    "summary": "Le Parlement de l’est libyen choisit le 21 décembre Saddam Haftar pour succéder à son père Khalifa à la tête de l’Armée nationale libyenne. Sa prise de fonctions est annoncée pour le 28 décembre. Cette transmission concerne la force soutenant les autorités de l’Est, dans un pays divisé ; elle ne signifie pas l’unification des institutions militaires avec celles du gouvernement de Tripoli reconnu par l’ONU.",
+    "angleNote": "Les médias internationaux lisent la désignation comme une consolidation dynastique du pouvoir dans l’est du pays. Les récits rappellent l’ascension du fils et la division des institutions, plutôt qu’un débat politique contradictoire déjà documenté. La convergence porte sur la portée de cette succession ; elle ne permet pas de parler au nom de l’ensemble de la population libyenne.",
+    "id": 567,
+    "endAt": null,
+    "created_at": "2026-12-21T21:10:36.531Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
+    "review_import_id": "review-2026-12-21-libye-haftar-succession"
+  },
+  {
+    "startAt": "2026-12-21",
+    "category": "social",
+    "editorialStatus": "published",
+    "title": "Aux Hôpitaux de Strasbourg, une enquête décrit la souffrance du personnel de recherche clinique",
+    "slug": "strasbourg-recherche-clinique-decembre-2026",
+    "summary": "Une enquête publiée le 21 décembre par Rue89 Strasbourg et Mediapart décrit une surcharge de travail et des alertes sur la santé du personnel de recherche clinique des Hôpitaux universitaires de Strasbourg. Elle rapporte aussi des menaces de réduction des effectifs liées aux objectifs de validation de projets. Ces éléments relèvent d’un travail journalistique, sans jugement établissant les responsabilités.",
+    "angleNote": "La presse indépendante place les conditions de travail et les méthodes de direction au centre du récit, plutôt que les seuls objectifs de production hospitalière. Les deux publications diffusent la même enquête : leur présence sur plusieurs sites ne vaut pas deux investigations indépendantes. Le corpus ne permet pas de mesurer un clivage collectif entre professionnels et direction.",
+    "id": 568,
+    "endAt": null,
+    "created_at": "2026-12-21T21:10:36.531Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
+    "review_import_id": "review-2026-12-21-strasbourg-recherche-clinique"
+  },
+  {
+    "startAt": "2026-12-17",
+    "category": "social",
+    "editorialStatus": "published",
+    "title": "Le gouvernement annonce un an de prolongation du cumul de l’AAH et de l’ASS",
+    "slug": "aah-ass-arbitrage-decembre-2026",
+    "summary": "Annoncée aux associations le 17 décembre puis confirmée à la presse, la prolongation d’un an du cumul de l’AAH et de l’ASS concerne environ 8 000 personnes handicapées. Le régime transitoire devait s’achever au 31 décembre 2026. Le gouvernement doit encore préciser les modalités de mise en œuvre ; il ne s’agit pas d’un nouveau droit permanent au cumul pour tous les allocataires.",
+    "angleNote": "Les publications convergent sur le risque de perte de revenus évité à court terme. La presse de gauche souligne la mobilisation associative, tandis que le récit généraliste détaille le dispositif et ses bénéficiaires. La différence porte surtout sur le rôle accordé à l’action collective ; le corpus n’établit pas de désaccord collectif sur cette prolongation ni de solution durable déjà acquise.",
+    "id": 569,
+    "endAt": null,
+    "created_at": "2026-12-21T21:10:36.531Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
+    "review_import_id": "review-2026-12-21-aah-ass-arbitrage"
+  },
+  {
+    "startAt": "2026-12-21",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "L’ancien Premier ministre serbe Milos Vucevic arrêté dans une affaire de corruption présumée",
+    "slug": "serbie-ex-premier-corruption-decembre-2026",
+    "summary": "Le 21 décembre, l’ancien Premier ministre serbe Milos Vucevic et huit autres personnes sont arrêtés dans une affaire de corruption présumée. Le parquet évoque notamment le trafic d’influence, l’abus de fonction, le blanchiment et la fraude fiscale. Les faits concernent sa période à la mairie de Novi Sad. Les arrestations interviennent après l’alternance portée par le mouvement étudiant ; elles ne valent pas condamnation.",
+    "angleNote": "Les récits internationaux rapprochent l’enquête de la promesse de lutte contre la corruption portée par le mouvement étudiant. Les formats judiciaires privilégient les faits reprochés et la situation des suspects. Le corpus converge sur l’importance politique des arrestations, sans établir la culpabilité des personnes visées ni documenter toutes les réactions des anciens et nouveaux responsables.",
+    "id": 570,
+    "endAt": null,
+    "created_at": "2026-12-21T21:10:36.531Z",
+    "updatedAt": "2026-12-21T21:10:36.531Z",
+    "review_import_id": "review-2026-12-21-serbie-ex-premier-corruption"
   }
 ]
