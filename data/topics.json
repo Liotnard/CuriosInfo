@@ -105,7 +105,7 @@
     "startAt": "2026-10-23T00:00:00.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-25T21:18:08.039Z",
+    "updatedAt": "2026-12-27T01:58:42.284Z",
     "review_import_id": "review-2026-11-15-trappes",
     "category": "justice",
     "editorialStatus": "published"
@@ -1259,7 +1259,7 @@
     "id": 91,
     "endAt": null,
     "created_at": "2026-11-20T01:43:56.246Z",
-    "updatedAt": "2026-12-25T21:18:08.039Z",
+    "updatedAt": "2026-12-27T01:58:42.284Z",
     "review_import_id": "review-2026-11-20-alliance-gauche"
   },
   {
@@ -2015,7 +2015,7 @@
     "id": 145,
     "endAt": null,
     "created_at": "2026-11-25T02:17:44.297Z",
-    "updatedAt": "2026-11-25T02:17:44.297Z",
+    "updatedAt": "2026-12-27T01:58:42.284Z",
     "review_import_id": "review-2026-11-25-bukele-troisieme-mandat"
   },
   {
@@ -2203,15 +2203,15 @@
   {
     "category": "international",
     "editorialStatus": "published",
-    "title": "Après les heurts pro-Netanyahou, Eisenkot dénonce les violences contre son gouvernement",
+    "title": "Nétanyahou appelle à une nouvelle manifestation contre le gouvernement Eisenkot",
     "slug": "coalition-israel-novembre-2026",
-    "summary": "Après une manifestation de partisans de Benyamin Netanyahou marquée par des heurts à Tel-Aviv le 19 décembre, Gadi Eisenkot appelle l’opposition à la responsabilité. Les récits rapportent des policiers blessés, des arrestations et des slogans racistes. La séquence illustre les tensions contre le nouveau gouvernement ; tous les participants ne sont pas assimilés aux auteurs de violences.",
-    "angleNote": "Les médias internationaux insistent sur les tentatives de déstabilisation et les provocations visant les citoyens arabes, tout en rapportant la réponse du gouvernement. Les cadrages relient la rue à la recomposition politique israélienne. Le clivage est marqué sur la légitimité du pouvoir et les méthodes d’opposition, sans déduire une rupture générale avec les politiques antérieures.",
+    "summary": "Le 26 décembre, Benyamin Nétanyahou appelle ses partisans à une nouvelle manifestation à Tel-Aviv contre le gouvernement de Gadi Eisenkot, en contestant notamment le soutien de députés arabes à sa coalition. Les autorités préparent un dispositif policier après les violences précédentes. L’appel et les préparatifs ne constituent pas un bilan déjà connu du rassemblement annoncé.",
+    "angleNote": "Les partisans de l’ancien Premier ministre contestent la coalition et la participation de ses soutiens arabes. Le gouvernement et les récits de sécurité insistent sur la prévention des violences et le fonctionnement institutionnel. Le clivage est fort sur la légitimité du pouvoir, sans imputer les débordements passés ou futurs à tous les manifestants annoncés.",
     "id": 159,
     "startAt": "2026-11-26T17:02:09.000Z",
     "endAt": null,
     "created_at": "2026-11-27T02:28:50.757Z",
-    "updatedAt": "2026-12-25T21:18:08.039Z",
+    "updatedAt": "2026-12-27T01:58:42.284Z",
     "review_import_id": "review-2026-11-27-coalition-israel"
   },
   {
@@ -2379,7 +2379,7 @@
     "id": 171,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-12-25T21:18:08.039Z",
+    "updatedAt": "2026-12-27T01:58:42.284Z",
     "review_import_id": "review-2026-11-30-legislatives-espagne"
   },
   {
@@ -3968,14 +3968,14 @@
     "startAt": "2026-12-04T00:00:00.000Z",
     "category": "international",
     "editorialStatus": "published",
-    "title": "Au Liban, le Hezbollah amplifie sa contestation après l’affaire des explosifs et contre son désarmement",
+    "title": "Au Liban, le Hezbollah reprend les blocages vers l’aéroport après la pause de Noël",
     "slug": "heztensions-liban-decembre-2026",
-    "summary": "Le 20 décembre, le Hezbollah réunit une foule importante à Beyrouth contre les autorités. La contestation, engagée après le renvoi judiciaire d’une saisie d’explosifs, vise aussi son désarmement. Une personne est tuée par balle en marge du cortège, selon l’armée. Les estimations de participation diffèrent et l’enquête sur les violences reste distincte des revendications.",
-    "angleNote": "Les récits internationaux mettent en regard la démonstration de force du Hezbollah et la volonté de l’État de contrôler les armes. Certains insistent sur le poids populaire du mouvement, d’autres sur son isolement politique. Le clivage est fort sur l’autorité sécuritaire, sans assimiler tous les Libanais chiites à une position ni attribuer d’emblée au parti chaque violence en marge.",
+    "summary": "Le 26 décembre, le Hezbollah reprend des blocages d’axes menant à l’aéroport de Beyrouth après une suspension pendant Noël. La mobilisation prolonge sa contestation des décisions du gouvernement, notamment autour des explosifs saisis et du désarmement. Les perturbations et tensions sont rapportées sans annoncer une fermeture définitive de l’aéroport ni une guerre civile déjà déclenchée.",
+    "angleNote": "Le discours du Hezbollah défend son rôle et conteste les décisions des autorités. Le cadrage gouvernemental et les analyses locales soulignent les risques de paralysie et de dégradation sécuritaire. Le clivage est marqué sur le monopole de la force et la légitimité des pressions, sans assimiler la mobilisation du mouvement à l’opinion de toute la population libanaise.",
     "id": 285,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-25T21:18:08.039Z",
+    "updatedAt": "2026-12-27T01:58:42.284Z",
     "review_import_id": "review-2026-12-05-heztensions-liban"
   },
   {
@@ -4297,7 +4297,7 @@
     "id": 308,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-21T21:10:36.531Z",
+    "updatedAt": "2026-12-27T01:58:42.284Z",
     "review_import_id": "review-2026-12-06-bollore-proces"
   },
   {
@@ -4339,7 +4339,7 @@
     "id": 311,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-25T21:18:08.039Z",
+    "updatedAt": "2026-12-27T01:58:42.284Z",
     "review_import_id": "review-2026-12-06-lisnard-campagne"
   },
   {
@@ -4402,14 +4402,14 @@
     "startAt": "2026-12-06T00:00:00.000Z",
     "category": "international",
     "editorialStatus": "published",
-    "title": "En RDC, les violences entravent la lutte contre l’épidémie d’Ebola",
+    "title": "En RDC, les autorités sanitaires rapportent plus de sept mille décès dans l’épidémie d’Ebola",
     "slug": "rdc-ebola-decembre-2026",
-    "summary": "Le 6 décembre, l’OMS alerte sur les effets de l’escalade des violences dans l’est de la République démocratique du Congo sur la lutte contre Ebola. Les attaques contre les civils et les soignants perturbent la prise en charge et favorisent la transmission, selon l’organisation. Le bilan reste évolutif et potentiellement incomplet dans les zones où l’accès humanitaire est entravé.",
-    "angleNote": "Les publications reprennent surtout l’alerte sanitaire de l’OMS et soulignent les liens entre conflit armé, sécurité des soignants et protection des populations. Elles convergent sur la nécessité de préserver l’accès aux soins. Le corpus relève davantage d’une alerte humanitaire commune que d’une opposition d’avis documentée ; ces reprises ne constituent pas autant de bilans indépendants.",
+    "summary": "Selon les données des autorités sanitaires congolaises rapportées le 26 décembre par l’AFP, l’épidémie d’Ebola en République démocratique du Congo a causé plus de sept mille décès sur près de quatorze mille cas confirmés. Ces chiffres décrivent le bilan communiqué de ce foyer. Ils ne constituent pas à eux seuls une preuve d’une pandémie mondiale ni un risque individuel identique pour toutes les populations.",
+    "angleNote": "Les récits sanitaires privilégient le bilan et la réponse à l’épidémie. Des titres plus alarmants interrogent le risque d’extension, tandis que le cadrage de santé publique demande de localiser et dater les données. La convergence sur la gravité du foyer n’autorise pas à extrapoler les chiffres à tous les pays ni à présenter une propagation internationale comme établie.",
     "id": 316,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-27T01:58:42.284Z",
     "review_import_id": "review-2026-12-06-rdc-ebola"
   },
   {
@@ -5550,14 +5550,14 @@
     "startAt": "2026-12-11",
     "category": "international",
     "editorialStatus": "published",
-    "title": "Ukraine : la trêve de Noël s’achève sous des accusations réciproques de violations",
+    "title": "En Ukraine, les bombardements reprennent après la fin de la trêve de Noël",
     "slug": "cessez-feu-ukraine-decembre-2026",
-    "summary": "La trêve de quarante-huit heures entre la Russie et l’Ukraine entre en vigueur pour Noël et doit se terminer le 25 décembre. Moscou et Kiev se reprochent des violations, tandis que les récits de terrain décrivent une baisse des alertes dans certains secteurs. Des propositions de prolongation circulent ; aucun cessez-le-feu général et durable n’est présenté comme déjà acquis.",
-    "angleNote": "Les communications des belligérants défendent leur respect de l’accord et accusent l’adversaire. Les reportages privilégient la situation des civils et les variations locales de l’accalmie. Le clivage est net sur l’attribution des violations ; une trêve partiellement observée ne permet ni d’annoncer la paix ni d’effacer les bombardements qui l’ont précédée.",
+    "summary": "Après l’expiration de la trêve de Noël, des frappes russes touchent notamment Kiev et Zaporijjia dans la nuit du 25 au 26 décembre. Des morts, des blessés et des coupures de chauffage sont rapportés par les autorités locales. Volodymyr Zelensky appelle à la désescalade et alerte sur d’autres attaques possibles. La reprise des bombardements est distinguée des avertissements sur des opérations futures.",
+    "angleNote": "Les reportages privilégient les conséquences pour les civils et le contraste entre l’accalmie et le retour des frappes. Les communications des belligérants continuent de s’opposer sur le respect des accords. Le clivage est marqué sur les responsabilités, sans faire d’une proposition de désescalade la preuve d’une nouvelle trêve conclue ni confondre tous les bilans locaux.",
     "id": 398,
     "endAt": null,
     "created_at": "2026-12-11T21:12:21.445Z",
-    "updatedAt": "2026-12-25T21:18:08.039Z",
+    "updatedAt": "2026-12-27T01:58:42.284Z",
     "review_import_id": "review-2026-12-11-cessez-feu-ukraine"
   },
   {
@@ -6145,7 +6145,7 @@
     "id": 440,
     "endAt": null,
     "created_at": "2026-12-14T21:09:34.861Z",
-    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-27T01:58:42.284Z",
     "review_import_id": "review-2026-12-14-billets-euros"
   },
   {
@@ -7055,7 +7055,7 @@
     "id": 505,
     "endAt": null,
     "created_at": "2026-12-18T21:11:12.007Z",
-    "updatedAt": "2026-12-25T21:18:08.039Z",
+    "updatedAt": "2026-12-27T01:58:42.284Z",
     "review_import_id": "review-2026-12-18-bhv-reprise-liquidation"
   },
   {
@@ -7097,7 +7097,7 @@
     "id": 508,
     "endAt": null,
     "created_at": "2026-12-18T21:11:12.007Z",
-    "updatedAt": "2026-12-25T21:18:08.039Z",
+    "updatedAt": "2026-12-27T01:58:42.284Z",
     "review_import_id": "review-2026-12-18-cuba-operation-americaine"
   },
   {
@@ -7783,7 +7783,7 @@
     "id": 557,
     "endAt": null,
     "created_at": "2026-12-21T21:10:36.531Z",
-    "updatedAt": "2026-12-25T21:18:08.039Z",
+    "updatedAt": "2026-12-27T01:58:42.284Z",
     "review_import_id": "review-2026-12-21-pancreas-daraxonrasib-plainte"
   },
   {
@@ -8224,14 +8224,14 @@
     "startAt": "2026-12-23",
     "category": "medias",
     "editorialStatus": "published",
-    "title": "David Pujadas conteste les accusations de mise en scène autour d’un dîner avec Retailleau",
+    "title": "Après le dîner avec Retailleau, la participante annonce une plainte pour cyberharcèlement",
     "slug": "pujadas-emission-retailleau-decembre-2026",
-    "summary": "La présence d’une élue locale engagée à gauche parmi les participantes à un dîner filmé avec Bruno Retailleau suscite des accusations de mise en scène. Le 23 décembre, David Pujadas conteste un coup monté et défend la sélection des participants. Le statut et les engagements de l’hôte sont discutés, sans preuve suffisante pour présenter une manipulation comme établie.",
-    "angleNote": "Les critiques interrogent la transparence du casting et l’authenticité d’un format présenté comme une rencontre citoyenne. La défense éditoriale insiste sur la confrontation de points de vue et le statut bénévole de l’élue. Le clivage concerne la confiance dans la fabrication des émissions politiques, sans attribuer une même réaction à tous les téléspectateurs.",
+    "summary": "Une participante à l’émission de David Pujadas où elle recevait Bruno Retailleau annonce porter plainte après des insultes et attaques en ligne, selon une publication du 26 décembre. Cette suite s’ajoute à la controverse sur le casting et la présentation de l’émission. L’annonce de plainte ne constitue ni une qualification judiciaire définitive ni la condamnation des personnes mises en cause.",
+    "angleNote": "La polémique éditoriale sur l’authenticité de la rencontre se double d’une question de protection des participantes exposées médiatiquement. Les récits distinguent critique d’une émission et attaques personnelles. Le contraste porte sur la transparence et les limites du débat public ; le corpus ne permet pas d’attribuer chaque message hostile à une rédaction ou à un camp entier.",
     "id": 590,
     "endAt": null,
     "created_at": "2026-12-25T21:18:08.039Z",
-    "updatedAt": "2026-12-25T21:18:08.039Z",
+    "updatedAt": "2026-12-27T01:58:42.284Z",
     "review_import_id": "review-2026-12-25-pujadas-emission-retailleau"
   },
   {
@@ -8245,21 +8245,21 @@
     "id": 591,
     "endAt": null,
     "created_at": "2026-12-25T21:18:08.039Z",
-    "updatedAt": "2026-12-25T21:18:08.039Z",
+    "updatedAt": "2026-12-27T01:58:42.284Z",
     "review_import_id": "review-2026-12-25-paraguay-el-nino-catastrophe"
   },
   {
     "startAt": "2026-12-23",
     "category": "justice",
     "editorialStatus": "published",
-    "title": "À Pantin, une nourrissonne meurt après la défenestration de deux jumelles ; une enquête est ouverte",
+    "title": "À Pantin, le suspect mis en examen et détenu après la défenestration des deux jumelles",
     "slug": "pantin-infanticide-decembre-2026",
-    "summary": "Deux jumelles de trois mois sont défenestrées le 23 décembre à Pantin. L’une meurt, l’autre reste hospitalisée. L’ancien compagnon de leur mère est interpellé ; les investigations doivent établir les circonstances et sa responsabilité. Le récit du drame s’élargit aux violences visant les enfants pour atteindre leur mère, sans présenter les hypothèses comme des conclusions judiciaires.",
-    "angleNote": "Les premiers récits relatent le drame et l’enquête. Des analyses féministes et des témoignages mettent ensuite en avant les violences exercées contre une mère à travers ses enfants. Ces cadrages convergent sur la gravité des faits, mais distinguent l’interprétation des mécanismes de domination de la responsabilité pénale que la justice doit encore établir.",
+    "summary": "Le 26 décembre, l’homme soupçonné d’avoir défenestré deux nourrissonnes à Pantin est mis en examen pour meurtre et tentatives de meurtre, puis placé en détention provisoire. L’une des jumelles est morte ; l’autre reste hospitalisée. Les investigations portent aussi sur les violences visant leur mère. Ces mesures procédurales ne constituent pas une condamnation.",
+    "angleNote": "Les récits judiciaires précisent les qualifications et la situation du suspect. Les analyses des violences intrafamiliales soulignent l’atteinte à la mère à travers ses enfants. La convergence sur la gravité des faits reste distincte d’un jugement de culpabilité ; les publications ne permettent pas d’attribuer une responsabilité collective à une catégorie de population.",
     "id": 592,
     "endAt": null,
     "created_at": "2026-12-25T21:18:08.039Z",
-    "updatedAt": "2026-12-25T21:18:08.039Z",
+    "updatedAt": "2026-12-27T01:58:42.284Z",
     "review_import_id": "review-2026-12-25-pantin-infanticide"
   },
   {
@@ -8273,7 +8273,7 @@
     "id": 593,
     "endAt": null,
     "created_at": "2026-12-25T21:18:08.039Z",
-    "updatedAt": "2026-12-25T21:18:08.039Z",
+    "updatedAt": "2026-12-27T01:58:42.284Z",
     "review_import_id": "review-2026-12-25-bangladesh-hasina-retour"
   },
   {
@@ -8294,14 +8294,14 @@
     "startAt": "2026-12-23",
     "category": "international",
     "editorialStatus": "published",
-    "title": "La Finlande abat un engin décrit comme un probable missile russe chargé d’explosifs",
+    "title": "Après le missile abattu, la Finlande enquête sur une autre intrusion présumée russe",
     "slug": "finlande-engin-abattu-decembre-2026",
-    "summary": "La Finlande abat le 23 décembre un engin sans pilote arrivé de Russie. Le 25 décembre, Helsinki estime qu’il s’agit très probablement d’un missile de croisière russe transportant des explosifs. Aucune victime n’est signalée. Une enquête est ouverte et l’ambassadeur russe est convoqué ; la qualification probable reste distincte d’une intention d’attaque définitivement établie.",
-    "angleNote": "Les récits sécuritaires insistent sur la défense de l’espace aérien et les risques pour les civils. Les analyses diplomatiques soulignent la prudence des réactions malgré la gravité de l’incident. La convergence porte sur la nécessité d’éclaircir les faits ; le corpus ne permet pas de trancher l’intention du tir ni de présenter une riposte militaire comme décidée.",
+    "summary": "La Finlande soupçonne un avion militaire russe d’avoir violé son espace aérien près de Porvoo le 25 décembre. L’incident est distinct de l’engin abattu le 23 décembre, décrit comme un probable missile de croisière chargé d’explosifs. Les enquêtes se poursuivent ; ni la nouvelle intrusion présumée ni l’intention du tir antérieur ne sont présentées comme définitivement établies.",
+    "angleNote": "Les récits sécuritaires insistent sur la répétition des alertes et la protection du territoire. Les analyses diplomatiques examinent la prudence des réactions de l’Otan et le risque d’escalade. Le désaccord porte sur l’attribution et la réponse adaptée, sans transformer un soupçon d’intrusion en attaque confirmée ni annoncer l’activation automatique d’une défense collective.",
     "id": 595,
     "endAt": null,
     "created_at": "2026-12-25T21:18:08.039Z",
-    "updatedAt": "2026-12-25T21:18:08.039Z",
+    "updatedAt": "2026-12-27T01:58:42.284Z",
     "review_import_id": "review-2026-12-25-finlande-engin-abattu"
   },
   {
@@ -8329,7 +8329,7 @@
     "id": 597,
     "endAt": null,
     "created_at": "2026-12-25T21:18:08.039Z",
-    "updatedAt": "2026-12-25T21:18:08.039Z",
+    "updatedAt": "2026-12-27T01:58:42.284Z",
     "review_import_id": "review-2026-12-25-site-immigration-blocage"
   },
   {
@@ -8357,7 +8357,7 @@
     "id": 599,
     "endAt": null,
     "created_at": "2026-12-25T21:18:08.039Z",
-    "updatedAt": "2026-12-25T21:18:08.039Z",
+    "updatedAt": "2026-12-27T01:58:42.284Z",
     "review_import_id": "review-2026-12-25-garantie-emeutes-2027"
   },
   {
@@ -8385,7 +8385,7 @@
     "id": 601,
     "endAt": null,
     "created_at": "2026-12-25T21:18:08.039Z",
-    "updatedAt": "2026-12-25T21:18:08.039Z",
+    "updatedAt": "2026-12-27T01:58:42.284Z",
     "review_import_id": "review-2026-12-25-lisieux-agression-raciste"
   },
   {
@@ -8441,7 +8441,7 @@
     "id": 605,
     "endAt": null,
     "created_at": "2026-12-25T21:18:08.039Z",
-    "updatedAt": "2026-12-25T21:18:08.039Z",
+    "updatedAt": "2026-12-27T01:58:42.284Z",
     "review_import_id": "review-2026-12-25-aop-fromages-loi-americaine"
   },
   {
@@ -8455,7 +8455,7 @@
     "id": 606,
     "endAt": null,
     "created_at": "2026-12-25T21:18:08.039Z",
-    "updatedAt": "2026-12-25T21:18:08.039Z",
+    "updatedAt": "2026-12-27T01:58:42.284Z",
     "review_import_id": "review-2026-12-25-intelligence-artificielle-anthropic-agents"
   },
   {
@@ -8469,7 +8469,7 @@
     "id": 607,
     "endAt": null,
     "created_at": "2026-12-25T21:18:08.039Z",
-    "updatedAt": "2026-12-25T21:18:08.039Z",
+    "updatedAt": "2026-12-27T01:58:42.284Z",
     "review_import_id": "review-2026-12-25-meta-lunettes-pays-bas"
   },
   {
@@ -8483,7 +8483,7 @@
     "id": 608,
     "endAt": null,
     "created_at": "2026-12-25T21:18:08.039Z",
-    "updatedAt": "2026-12-25T21:18:08.039Z",
+    "updatedAt": "2026-12-27T01:58:42.284Z",
     "review_import_id": "review-2026-12-25-amendes-telepaiement-cyberattaque"
   },
   {
@@ -8569,5 +8569,159 @@
     "created_at": "2026-12-25T21:18:08.039Z",
     "updatedAt": "2026-12-25T21:18:08.039Z",
     "review_import_id": "review-2026-12-25-cdg-avions-bruyants"
+  },
+  {
+    "startAt": "2026-12-26",
+    "category": "social",
+    "editorialStatus": "published",
+    "title": "Au sud de Paris, la reprise du trafic du RER B reste incertaine après un incendie",
+    "slug": "rer-b-interruption-decembre-2026",
+    "summary": "Les publications du 26 décembre rapportent que la reprise du RER B sur une portion au sud de Paris est repoussée à une date indéterminée après un incendie. Une remise en service avait été envisagée au plus tôt le 28 décembre. Les informations concernent le tronçon affecté et les réparations ; elles ne signifient pas que toute la ligne est à l’arrêt ni qu’une nouvelle échéance est garantie.",
+    "angleNote": "Les récits de service public mettent en avant les conséquences pour les voyageurs et l’incertitude du calendrier technique. Ils convergent sur le report de la reprise, sans confrontation politique collective suffisamment documentée. L’enjeu est la continuité des déplacements et l’information des usagers, sans attribution définitive de la responsabilité du sinistre.",
+    "id": 615,
+    "endAt": null,
+    "created_at": "2026-12-27T01:58:42.284Z",
+    "updatedAt": "2026-12-27T01:58:42.284Z",
+    "review_import_id": "review-2026-12-26-rer-b-interruption"
+  },
+  {
+    "startAt": "2026-12-26",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "En Serbie, Radomir Saicic favori d’une présidentielle encore à venir",
+    "slug": "serbie-presidentielle-saicic-decembre-2026",
+    "summary": "À la veille de la présidentielle serbe du 27 décembre, Radomir Saicic, professeur de chimie soutenu par la Liste étudiante, est présenté comme favori. Le scrutin intervient après la victoire étudiante aux législatives et la désignation d’un candidat au poste de Premier ministre. Les fonctions sont distinctes : ni les pronostics ni les portraits ne constituent un résultat électoral.",
+    "angleNote": "Les récits politiques soulignent la possibilité d’une alternance et le parcours d’un candidat extérieur aux partis traditionnels. D’autres cadrages rapprochent le scrutin des explosions meurtrières et du contexte sécuritaire. Les publications convergent sur son statut de favori, sans préjuger du vote ni attribuer les mêmes attentes à tous les étudiants ou électeurs.",
+    "id": 616,
+    "endAt": null,
+    "created_at": "2026-12-27T01:58:42.284Z",
+    "updatedAt": "2026-12-27T01:58:42.284Z",
+    "review_import_id": "review-2026-12-26-serbie-presidentielle-saicic"
+  },
+  {
+    "startAt": "2026-12-26",
+    "category": "societe",
+    "editorialStatus": "published",
+    "title": "Le cabinet Darrois confirme une cyberattaque et informe ses clients",
+    "slug": "cabinet-avocats-cyberattaque-decembre-2026",
+    "summary": "Le 26 décembre, le cabinet d’avocats Darrois Villey Maillot Brochier confirme un incident de cybersécurité, indique avoir informé ses clients et déposé plainte. Des pirates revendiquent des documents confidentiels. L’étendue exacte de la fuite reste à établir ; le fait que des personnalités figurent parmi les clients ne prouve pas que tous leurs dossiers ont été dérobés.",
+    "angleNote": "Les récits généralistes mettent en avant la notoriété des clients, tandis que le cadrage juridique et technique souligne la confidentialité et les mesures de protection. Les publications convergent sur l’incident confirmé, sans transformer les revendications des pirates en inventaire vérifié ni attribuer une responsabilité personnelle aux clients du cabinet.",
+    "id": 617,
+    "endAt": null,
+    "created_at": "2026-12-27T01:58:42.284Z",
+    "updatedAt": "2026-12-27T01:58:42.284Z",
+    "review_import_id": "review-2026-12-26-cabinet-avocats-cyberattaque"
+  },
+  {
+    "startAt": "2026-12-24",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Au Tchad, l’armée annonce cinquante-six soldats tués dans des combats avec Boko Haram",
+    "slug": "tchad-boko-haram-combats-decembre-2026",
+    "summary": "L’armée tchadienne annonce cinquante-six militaires tués et cent quarante-cinq blessés lors d’une attaque et de combats avec Boko Haram le 24 décembre dans la région du lac Tchad. Le président rend hommage aux soldats et promet la poursuite des opérations. Le bilan est attribué à l’état-major ; les pertes revendiquées dans le camp adverse ne sont pas indépendamment confirmées.",
+    "angleNote": "Les récits internationaux privilégient les pertes militaires et les hommages, tandis que le discours officiel insiste sur la poursuite de l’opération et la riposte. La convergence porte sur la gravité des combats. Les publications ne permettent pas de confondre les chiffres communiqués par l’armée avec des vérifications indépendantes ni de résumer l’opinion de tous les Tchadiens.",
+    "id": 618,
+    "endAt": null,
+    "created_at": "2026-12-27T01:58:42.284Z",
+    "updatedAt": "2026-12-27T01:58:42.284Z",
+    "review_import_id": "review-2026-12-26-tchad-boko-haram-combats"
+  },
+  {
+    "startAt": "2026-12-26",
+    "category": "environnement",
+    "editorialStatus": "published",
+    "title": "À Pau, une campagne de plantation d’arbres vise à mieux protéger la ville des canicules",
+    "slug": "pau-arbres-canicules-decembre-2026",
+    "summary": "Un reportage du 26 décembre présente la plantation d’environ un millier d’arbres à Pau pendant l’hiver, pour accroître l’ombre et limiter les effets des fortes chaleurs en ville. Les équipes municipales décrivent l’utilisation des espaces disponibles. Les travaux sont en cours : le nombre prévu ne signifie pas que tous les arbres sont déjà plantés ni que leurs effets sont immédiatement mesurables.",
+    "angleNote": "Les récits locaux et environnementaux valorisent la végétalisation comme adaptation aux canicules, tout en montrant les contraintes de l’espace urbain. Les diffusions reprennent le même reportage, sans confirmations indépendantes supplémentaires. Le corpus ne documente pas de débat contradictoire assez fourni pour établir une position de tous les habitants sur le programme.",
+    "id": 619,
+    "endAt": null,
+    "created_at": "2026-12-27T01:58:42.284Z",
+    "updatedAt": "2026-12-27T01:58:42.284Z",
+    "review_import_id": "review-2026-12-26-pau-arbres-canicules"
+  },
+  {
+    "startAt": "2026-11-18",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "À La Réunion, un homme mis en examen après la mort de son ancienne compagne à Saint-Joseph",
+    "slug": "reunion-feminicide-saint-joseph-decembre-2026",
+    "summary": "Le 26 décembre, un homme est mis en examen et placé en détention provisoire dans l’enquête sur la mort d’une enseignante retrouvée le 18 novembre à Saint-Joseph, à La Réunion. Le parquet rapporte qu’il a reconnu les faits. Les aveux rapportés et la mise en examen restent distingués d’une condamnation ; les circonstances et responsabilités relèvent de la procédure judiciaire.",
+    "angleNote": "Les récits judiciaires suivent l’interpellation, les déclarations du suspect et la détention. Le cadrage des violences faites aux femmes inscrit l’affaire dans le suivi des féminicides présumés. La convergence porte sur l’avancée de l’enquête ; le corpus ne documente pas de positions collectives opposées assez établies pour fabriquer un clivage politique.",
+    "id": 620,
+    "endAt": null,
+    "created_at": "2026-12-27T01:58:42.284Z",
+    "updatedAt": "2026-12-27T01:58:42.284Z",
+    "review_import_id": "review-2026-12-26-reunion-feminicide-saint-joseph"
+  },
+  {
+    "startAt": "2026-12-24",
+    "category": "economie",
+    "editorialStatus": "published",
+    "title": "Renault demande l’immobilisation de plus de mille Alpine A390 pour un risque d’incendie",
+    "slug": "alpine-a390-rappel-decembre-2026",
+    "summary": "Renault indique avoir demandé aux propriétaires de 1 152 Alpine A390 de cesser de conduire leur véhicule après l’identification d’un défaut pouvant provoquer un incendie. Les clients concernés ont été prévenus les 24 et 25 décembre, selon les publications du 26. Le signalement porte sur des véhicules identifiés ; il ne signifie pas que toutes les voitures électriques présentent ce défaut.",
+    "angleNote": "Les récits économiques et automobiles mettent en avant la campagne de rappel et les conséquences pour les propriétaires. Le cadrage de sécurité privilégie le défaut signalé par le constructeur et les mesures immédiates. Les publications convergent sur cette alerte ciblée, sans permettre une généralisation à une motorisation entière ni un jugement sur les responsabilités avant enquête.",
+    "id": 621,
+    "endAt": null,
+    "created_at": "2026-12-27T01:58:42.284Z",
+    "updatedAt": "2026-12-27T01:58:42.284Z",
+    "review_import_id": "review-2026-12-26-alpine-a390-rappel"
+  },
+  {
+    "startAt": "2026-12-26",
+    "category": "environnement",
+    "editorialStatus": "published",
+    "title": "Une commune italienne prépare la reconnaissance de droits écologiques aux abeilles",
+    "slug": "abeilles-droits-italie-decembre-2026",
+    "summary": "À Sant’Angelo Limosano, en Italie, le conseil municipal doit examiner le 29 décembre un texte visant à reconnaître les abeilles comme des êtres sensibles et à protéger leurs droits écologiques. Les publications présentent l’initiative comme une possible première européenne. Le vote reste à venir : le projet local ne constitue pas encore une loi nationale ni un statut applicable dans toute l’Union.",
+    "angleNote": "Les récits environnementaux valorisent la pollinisation et le développement des droits de la nature. Le cadrage institutionnel précise le caractère municipal et le vote attendu. Les publications convergent sur l’intérêt de l’initiative, sans réaction contradictoire assez documentée pour parler au nom de tous les habitants, agriculteurs ou apiculteurs italiens.",
+    "id": 622,
+    "endAt": null,
+    "created_at": "2026-12-27T01:58:42.284Z",
+    "updatedAt": "2026-12-27T01:58:42.284Z",
+    "review_import_id": "review-2026-12-26-abeilles-droits-italie"
+  },
+  {
+    "startAt": "2026-12-26",
+    "category": "environnement",
+    "editorialStatus": "published",
+    "title": "Dans la Nièvre, trente-trois communes concernées par une restriction de consommation de l’eau",
+    "slug": "nievre-eau-pollution-decembre-2026",
+    "summary": "Un reportage décrit trente-trois communes de la Nièvre où l’eau du robinet fait l’objet d’une restriction de consommation après une teneur en fluor supérieure aux normes. Des habitants racontent les difficultés pour s’approvisionner pendant les fêtes. Le signalement est localisé ; il ne décrit pas une contamination de tous les réseaux du département ou de l’ensemble de la France.",
+    "angleNote": "Le reportage privilégie la vie quotidienne des habitants et l’accès à une eau conforme. Sa diffusion sur plusieurs canaux ne constitue pas autant d’enquêtes indépendantes. Les récits convergent sur les difficultés d’approvisionnement, sans éléments contradictoires assez fournis pour attribuer les responsabilités ou résumer la position de toutes les collectivités concernées.",
+    "id": 623,
+    "endAt": null,
+    "created_at": "2026-12-27T01:58:42.284Z",
+    "updatedAt": "2026-12-27T01:58:42.284Z",
+    "review_import_id": "review-2026-12-26-nievre-eau-pollution"
+  },
+  {
+    "startAt": "2026-12-25",
+    "category": "politique",
+    "editorialStatus": "published",
+    "title": "Une vidéo de vœux de François Hollande entretient les spéculations sur une candidature",
+    "slug": "hollande-video-voeux-decembre-2026",
+    "summary": "François Hollande partage pour Noël une vidéo humoristique inspirée de Retour vers le futur, où il apparaît dans un récit de sauvetage de la France. Les publications y voient des indices de communication présidentielle et soulignent l’usage de l’IA. L’ancien président n’a pas annoncé sa candidature dans cette séquence : les interprétations de campagne restent distinguées d’une déclaration officielle.",
+    "angleNote": "Les récits politiques insistent sur les messages de candidature implicites, tandis que les formats plus légers décrivent la mise en scène et les images générées. La convergence porte sur l’ambiguïté de la communication. Le corpus ne permet pas de mesurer une adhésion collective au projet ni de transformer une vidéo de vœux en entrée formelle dans la course présidentielle.",
+    "id": 624,
+    "endAt": null,
+    "created_at": "2026-12-27T01:58:42.284Z",
+    "updatedAt": "2026-12-27T01:58:42.284Z",
+    "review_import_id": "review-2026-12-26-hollande-video-voeux"
+  },
+  {
+    "startAt": "2026-12-25",
+    "category": "societe",
+    "editorialStatus": "published",
+    "title": "Dans son message de Noël, Charles III appelle à préserver l’humain face aux mutations technologiques",
+    "slug": "charles-ia-noel-decembre-2026",
+    "summary": "Dans son message de Noël du 25 décembre, Charles III appelle à ne pas laisser les développements technologiques effacer la part humaine des relations. Les médias rapprochent cette mise en garde des bouleversements associés à l’intelligence artificielle. Il s’agit d’un appel éthique et social, pas de l’annonce d’une réglementation britannique ni d’un programme technique détaillé.",
+    "angleNote": "Les récits généralistes mettent en avant la dimension humaine et morale du message, tandis que leur cadrage technologique insiste sur l’IA. Les publications convergent sur la prudence face au progrès, sans démontrer une opposition collective à toute innovation. La référence à l’IA relève aussi de la lecture journalistique et ne doit pas être présentée comme chaque mot du discours royal.",
+    "id": 625,
+    "endAt": null,
+    "created_at": "2026-12-27T01:58:42.284Z",
+    "updatedAt": "2026-12-27T01:58:42.284Z",
+    "review_import_id": "review-2026-12-26-charles-ia-noel"
   }
 ]
