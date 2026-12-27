@@ -97,15 +97,15 @@
     "editorialStatus": "published"
   },
   {
-    "title": "Hommages aux victimes de Trappes : reconnaissance du racisme et controverse sur le RN",
+    "title": "La marche contre le racisme arrive à Trappes après les hommages aux victimes de l’attentat",
     "slug": "attentat-trappes-la-verriere-octobre-2026",
-    "summary": "Le 4 décembre, un hommage national est rendu aux Invalides à Pengo Bossio Wangi, tué dans l’attentat raciste du 23 octobre à Trappes et La Verrière. Un hommage citoyen suit à Paris. La présence du RN, contestée par des proches des victimes, et l’absence du président nourrissent la polémique. Des suites judiciaires distinctes accompagnent aussi les échanges politiques.",
-    "angleNote": "Les proches et une partie de la gauche antiraciste demandent un hommage respectant leur refus de la présence du RN. Le parti invoque sa place dans la représentation nationale, tandis que le gouvernement appelle à l’unité. Le clivage est vif sur les conditions de l’hommage et la lutte contre le racisme, au-delà d’une convergence publique dans la condamnation de l’attentat.",
+    "summary": "Partie de Marseille en novembre, une marche contre le racisme rejoint Trappes le 27 décembre après environ huit cents kilomètres. Elle rend hommage à Pengo Bossio Wangi, tué dans l’attentat raciste du 23 octobre à Trappes et La Verrière. Cette mobilisation prolonge les hommages et les controverses sur leur organisation ; elle ne résume pas à elle seule toutes les réactions des proches.",
+    "angleNote": "Les récits de terrain privilégient la fraternité, les rencontres et la mobilisation antiraciste. Ce cadrage converge sur la condamnation du racisme, tandis que les controverses antérieures sur la présence du RN aux hommages demeurent documentées dans le dossier. L’arrivée de la marche n’efface pas ces désaccords et ne démontre pas une unanimité sur les réponses politiques à apporter.",
     "id": 9,
     "startAt": "2026-10-23T00:00:00.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-27T01:58:42.284Z",
+    "updatedAt": "2026-12-27T22:08:03.154Z",
     "review_import_id": "review-2026-11-15-trappes",
     "category": "justice",
     "editorialStatus": "published"
@@ -125,15 +125,15 @@
     "editorialStatus": "published"
   },
   {
-    "title": "Teddy Riner candidat : ses propos sur l’Ukraine relancent le débat sur sa campagne",
+    "title": "En Guadeloupe, Teddy Riner tient son premier meeting pour relancer sa campagne présidentielle",
     "slug": "teddy-riner-candidature-presidentielle-2027",
-    "summary": "Teddy Riner dément début décembre les rumeurs d’un retrait de sa candidature présidentielle et affirme vouloir poursuivre la campagne. Les articles replacent ce message dans les difficultés de son équipe et les controverses sur son programme, son entourage et l’Ukraine. Son intention déclarée ne garantit ni les parrainages nécessaires ni sa présence effective sur les bulletins.",
-    "angleNote": "Le candidat et ses soutiens insistent sur la détermination ; les comptes rendus politiques interrogent la solidité de l’organisation et la crédibilité de la campagne. Le démenti répond à une rumeur précise, sans résoudre tous les sujets du dossier. Les difficultés rapportées ne permettent pas davantage de tenir un retrait pour acquis.",
+    "summary": "Les publications du 27 décembre rendent compte du premier meeting de Teddy Riner en Guadeloupe, après plusieurs semaines de difficultés politiques et de défections rapportées dans son équipe. Il défend sa candidature et répond aux critiques sur son parcours et ses moyens. La tenue de ce rendez-vous atteste la poursuite de sa campagne ; elle ne garantit ni les parrainages ni l’issue électorale.",
+    "angleNote": "Le candidat et ses soutiens valorisent l’ancrage territorial et la détermination. Les comptes rendus politiques interrogent la solidité de l’organisation, les sondages et la crédibilité du projet. Le contraste est net entre récit de relance et diagnostic de fragilité, sans réduire le public guadeloupéen à un soutien unanime ni présenter les difficultés comme un retrait déjà acté.",
     "id": 11,
     "startAt": "2026-11-09T00:00:00.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-16T21:13:27.446Z",
+    "updatedAt": "2026-12-27T22:08:03.154Z",
     "review_import_id": "review-2026-11-15-riner-presidentielle",
     "category": "politique",
     "editorialStatus": "published"
@@ -459,7 +459,7 @@
     "startAt": "2026-11-09T08:12:23.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-25T21:18:08.039Z",
+    "updatedAt": "2026-12-27T22:08:03.154Z",
     "review_import_id": "review-2026-11-15-nvidia-huang",
     "category": "economie",
     "editorialStatus": "published"
@@ -1987,7 +1987,7 @@
     "startAt": "2026-11-22T09:31:44.000Z",
     "endAt": null,
     "created_at": "2026-11-25T02:17:44.297Z",
-    "updatedAt": "2026-12-25T21:18:08.039Z",
+    "updatedAt": "2026-12-27T22:08:03.154Z",
     "review_import_id": "review-2026-11-25-calendrier-presidentielle"
   },
   {
@@ -2203,15 +2203,15 @@
   {
     "category": "international",
     "editorialStatus": "published",
-    "title": "Nétanyahou appelle à une nouvelle manifestation contre le gouvernement Eisenkot",
+    "title": "À Tel-Aviv, une manifestation contre le gouvernement Eisenkot dégénère en affrontements",
     "slug": "coalition-israel-novembre-2026",
-    "summary": "Le 26 décembre, Benyamin Nétanyahou appelle ses partisans à une nouvelle manifestation à Tel-Aviv contre le gouvernement de Gadi Eisenkot, en contestant notamment le soutien de députés arabes à sa coalition. Les autorités préparent un dispositif policier après les violences précédentes. L’appel et les préparatifs ne constituent pas un bilan déjà connu du rassemblement annoncé.",
-    "angleNote": "Les partisans de l’ancien Premier ministre contestent la coalition et la participation de ses soutiens arabes. Le gouvernement et les récits de sécurité insistent sur la prévention des violences et le fonctionnement institutionnel. Le clivage est fort sur la légitimité du pouvoir, sans imputer les débordements passés ou futurs à tous les manifestants annoncés.",
+    "summary": "La manifestation du 26 décembre contre le gouvernement de Gadi Eisenkot à Tel-Aviv donne lieu à de violents heurts avec la police. Les autorités rapportent trente et un policiers blessés et vingt-neuf interpellations. Les récits décrivent aussi des slogans racistes. Ces faits concernent des participants et des scènes documentées, sans caractériser automatiquement tous les manifestants.",
+    "angleNote": "Les partisans de l’ancien Premier ministre contestent le nouveau gouvernement ; les récits policiers et journalistiques soulignent violences, maintien de l’ordre et slogans racistes. Le clivage est fort sur la légitimité du pouvoir et les méthodes de mobilisation. Le corpus ne permet ni d’assimiler chaque opposant aux comportements décrits ni de présenter une guerre civile comme déjà déclenchée.",
     "id": 159,
     "startAt": "2026-11-26T17:02:09.000Z",
     "endAt": null,
     "created_at": "2026-11-27T02:28:50.757Z",
-    "updatedAt": "2026-12-27T01:58:42.284Z",
+    "updatedAt": "2026-12-27T22:08:03.154Z",
     "review_import_id": "review-2026-11-27-coalition-israel"
   },
   {
@@ -2351,7 +2351,7 @@
     "id": 169,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-12-21T21:10:36.531Z",
+    "updatedAt": "2026-12-27T22:08:03.154Z",
     "review_import_id": "review-2026-11-30-canon-biarritz"
   },
   {
@@ -2435,7 +2435,7 @@
     "id": 175,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-12-25T21:18:08.039Z",
+    "updatedAt": "2026-12-27T22:08:03.154Z",
     "review_import_id": "review-2026-11-30-budget-etat-2027"
   },
   {
@@ -2841,7 +2841,7 @@
     "id": 204,
     "endAt": null,
     "created_at": "2026-12-03T21:01:04.554Z",
-    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-27T22:08:03.154Z",
     "review_import_id": "review-2026-12-03-retraite-capitalisation"
   },
   {
@@ -2883,7 +2883,7 @@
     "startAt": "2026-12-01T03:39:09.000Z",
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-08T23:27:36.749Z",
+    "updatedAt": "2026-12-27T22:08:03.154Z",
     "review_import_id": "review-2026-12-04-bilan-macron"
   },
   {
@@ -2911,7 +2911,7 @@
     "id": 209,
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-21T21:10:36.531Z",
+    "updatedAt": "2026-12-27T22:08:03.154Z",
     "review_import_id": "review-2026-12-04-lfi-noel"
   },
   {
@@ -3968,14 +3968,14 @@
     "startAt": "2026-12-04T00:00:00.000Z",
     "category": "international",
     "editorialStatus": "published",
-    "title": "Au Liban, le Hezbollah reprend les blocages vers l’aéroport après la pause de Noël",
+    "title": "Au Liban, le Hezbollah suspend les barrages vers l’aéroport pour les funérailles de son commandant",
     "slug": "heztensions-liban-decembre-2026",
-    "summary": "Le 26 décembre, le Hezbollah reprend des blocages d’axes menant à l’aéroport de Beyrouth après une suspension pendant Noël. La mobilisation prolonge sa contestation des décisions du gouvernement, notamment autour des explosifs saisis et du désarmement. Les perturbations et tensions sont rapportées sans annoncer une fermeture définitive de l’aéroport ni une guerre civile déjà déclenchée.",
-    "angleNote": "Le discours du Hezbollah défend son rôle et conteste les décisions des autorités. Le cadrage gouvernemental et les analyses locales soulignent les risques de paralysie et de dégradation sécuritaire. Le clivage est marqué sur le monopole de la force et la légitimité des pressions, sans assimiler la mobilisation du mouvement à l’opinion de toute la population libanaise.",
+    "summary": "Le 27 décembre, le Hezbollah suspend ses barrages sur les routes de l’aéroport de Beyrouth pour les funérailles d’un commandant tué par une frappe israélienne. L’aéroport avait annoncé une interruption temporaire des vols. Cette pause s’inscrit dans une mobilisation contre des décisions gouvernementales ; elle ne signifie ni fermeture définitive de l’aéroport ni abandon du mouvement.",
+    "angleNote": "Les récits de transport privilégient l’accès à l’aéroport et la suspension des vols ; le discours du Hezbollah lie la pause aux funérailles et maintient la contestation. Le désaccord sur la légitimité des blocages reste documenté dans le dossier. Une interruption annoncée des barrages ne constitue pas, à elle seule, une résolution du conflit entre le mouvement et les autorités.",
     "id": 285,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-27T01:58:42.284Z",
+    "updatedAt": "2026-12-27T22:08:03.154Z",
     "review_import_id": "review-2026-12-05-heztensions-liban"
   },
   {
@@ -4339,7 +4339,7 @@
     "id": 311,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-27T01:58:42.284Z",
+    "updatedAt": "2026-12-27T22:08:03.154Z",
     "review_import_id": "review-2026-12-06-lisnard-campagne"
   },
   {
@@ -4402,14 +4402,14 @@
     "startAt": "2026-12-06T00:00:00.000Z",
     "category": "international",
     "editorialStatus": "published",
-    "title": "En RDC, les autorités sanitaires rapportent plus de sept mille décès dans l’épidémie d’Ebola",
+    "title": "En RDC, les attaques contre les structures de santé fragilisent la réponse à Ebola",
     "slug": "rdc-ebola-decembre-2026",
-    "summary": "Selon les données des autorités sanitaires congolaises rapportées le 26 décembre par l’AFP, l’épidémie d’Ebola en République démocratique du Congo a causé plus de sept mille décès sur près de quatorze mille cas confirmés. Ces chiffres décrivent le bilan communiqué de ce foyer. Ils ne constituent pas à eux seuls une preuve d’une pandémie mondiale ni un risque individuel identique pour toutes les populations.",
-    "angleNote": "Les récits sanitaires privilégient le bilan et la réponse à l’épidémie. Des titres plus alarmants interrogent le risque d’extension, tandis que le cadrage de santé publique demande de localiser et dater les données. La convergence sur la gravité du foyer n’autorise pas à extrapoler les chiffres à tous les pays ni à présenter une propagation internationale comme établie.",
+    "summary": "L’épidémie d’Ebola en RDC a causé plus de sept mille décès selon les données des autorités rapportées le 26 décembre. À Beni, une attaque contre un centre hospitalier le 26 entraîne des interpellations et des dégâts, dans un climat de méfiance envers les soins. Les bilans sanitaires et l’enquête sur ces violences restent distincts ; les accusations ne caractérisent pas toute la population.",
+    "angleNote": "Les récits sanitaires mettent en avant les moyens de lutte contre l’épidémie ; les témoignages locaux décrivent la défiance et les risques pour les structures de soins. La convergence porte sur la fragilité de la réponse publique. Le corpus ne permet pas d’assimiler la méfiance de certains habitants à un rejet unanime des traitements ni d’extrapoler le bilan congolais à une pandémie mondiale.",
     "id": 316,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-27T01:58:42.284Z",
+    "updatedAt": "2026-12-27T22:08:03.154Z",
     "review_import_id": "review-2026-12-06-rdc-ebola"
   },
   {
@@ -4626,14 +4626,14 @@
     "startAt": "2026-12-05T00:00:00.000Z",
     "category": "international",
     "editorialStatus": "published",
-    "title": "Ukraine : diagnostics contrastés sur le front et les perspectives de négociation",
+    "title": "Ukraine : frappes revendiquées, rapport de force et perspectives de négociation",
     "slug": "cia-front-ukraine-decembre-2026",
-    "summary": "Les 5 et 7 décembre, des déclarations du directeur de la CIA et de Volodymyr Zelensky alimentent le débat sur le rapport de force en Ukraine. Le premier souligne la capacité de Vladimir Poutine à prolonger la guerre ; le second insiste sur les fragilités russes. Ces appréciations politiques et de renseignement ne constituent pas un bilan indépendant et définitif de la situation militaire.",
-    "angleNote": "Les médias confrontent résistance ukrainienne, endurance russe et perspectives diplomatiques. Les responsables ukrainiens défendent la poursuite du soutien, tandis que les analyses américaines relayées interrogent les attentes d’une fin rapide de la guerre. La divergence porte sur le diagnostic et la stratégie ; elle ne permet pas de déduire qu’un cessez-le-feu serait acquis ou impossible.",
+    "summary": "Le 27 décembre, Volodymyr Zelensky affirme que l’Ukraine a frappé une usine en Russie avec un missile balistique FP-7. Cette revendication s’ajoute aux analyses du rapport de force et aux débats sur les négociations. La capacité annoncée et les bilans militaires restent attribués à leurs sources ; ils ne constituent pas une vérification indépendante de chaque cible ou dégât.",
+    "angleNote": "Les responsables ukrainiens mettent en avant leurs capacités et la nécessité du soutien occidental. Les analyses diplomatiques discutent du rôle européen et des conditions d’un compromis ; d’autres récits privilégient l’endurance russe. Le désaccord porte sur la stratégie et les perspectives, sans transformer une frappe revendiquée en preuve d’une issue militaire ou d’un cessez-le-feu acquis.",
     "id": 332,
     "endAt": null,
     "created_at": "2026-12-07T21:19:11.991Z",
-    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2026-12-27T22:08:03.154Z",
     "review_import_id": "review-2026-12-07-cia-front-ukraine"
   },
   {
@@ -5557,7 +5557,7 @@
     "id": 398,
     "endAt": null,
     "created_at": "2026-12-11T21:12:21.445Z",
-    "updatedAt": "2026-12-27T01:58:42.284Z",
+    "updatedAt": "2026-12-27T22:08:03.154Z",
     "review_import_id": "review-2026-12-11-cessez-feu-ukraine"
   },
   {
@@ -6789,7 +6789,7 @@
     "id": 486,
     "endAt": null,
     "created_at": "2026-12-17T21:19:16.017Z",
-    "updatedAt": "2026-12-25T21:18:08.039Z",
+    "updatedAt": "2026-12-27T22:08:03.154Z",
     "review_import_id": "review-2026-12-17-hamza-stage-elysee"
   },
   {
@@ -7048,14 +7048,14 @@
     "startAt": "2026-12-18",
     "category": "economie",
     "editorialStatus": "published",
-    "title": "Le BHV annonce une fermeture définitive de ses magasins parisiens et de Parly 2 le 27 décembre",
+    "title": "Le BHV ferme ses portes : salariés et clients racontent la fin du magasin parisien",
     "slug": "bhv-reprise-liquidation-decembre-2026",
-    "summary": "Les publications des 24 et 25 décembre rapportent que le BHV Marais et le magasin de Parly 2 fermeront définitivement le dimanche 27 décembre au soir, après l’échec des dernières pistes de reprise. Salariés et clients témoignent de leur désarroi. La fermeture commerciale annoncée est distinguée de l’état exact des procédures judiciaires et du sort individuel de chaque salarié.",
-    "angleNote": "Les récits sociaux mettent en avant l’emploi et l’avenir des équipes ; les reportages patrimoniaux soulignent la disparition d’une institution commerciale. Les cadrages convergent sur la gravité de la fermeture annoncée, sans permettre d’en attribuer toute la responsabilité à un acteur unique ni de confondre l’émotion des clients avec une issue juridique déjà entièrement réglée.",
+    "summary": "Le BHV Marais ferme le 27 décembre après cent soixante-dix ans d’activité, au terme de difficultés financières et de l’échec des dernières pistes de reprise. Des salariés et clients témoignent de leur tristesse ; les récits signalent aussi des incidents lors de cette dernière journée. La fermeture commerciale reste distinguée de l’issue des procédures judiciaires et du sort individuel des équipes.",
+    "angleNote": "Les récits sociaux mettent en avant l’emploi et la colère des salariés ; le cadrage patrimonial souligne la disparition d’une institution parisienne. Des commentaires politiques interrogent les choix commerciaux et les responsabilités. Les publications convergent sur le choc de la fermeture, sans réduire ses causes à un acteur unique ni confondre critique de gestion et conclusion judiciaire.",
     "id": 505,
     "endAt": null,
     "created_at": "2026-12-18T21:11:12.007Z",
-    "updatedAt": "2026-12-27T01:58:42.284Z",
+    "updatedAt": "2026-12-27T22:08:03.154Z",
     "review_import_id": "review-2026-12-18-bhv-reprise-liquidation"
   },
   {
@@ -7090,14 +7090,14 @@
     "startAt": "2026-12-17",
     "category": "international",
     "editorialStatus": "published",
-    "title": "Les États-Unis annoncent des exercices près de Cuba sur fond de menaces et de sanctions",
+    "title": "Autour de Cuba, les déploiements américains alimentent les craintes d’intervention",
     "slug": "cuba-operation-americaine-decembre-2026",
-    "summary": "Le 22 décembre, Washington annonce des exercices maritimes et amphibies près de Cuba, notamment autour de Guantanamo, alors que les tensions et les sanctions se renforcent. Les déclarations américaines alimentent les interrogations sur une possible opération contre l’île. Ces manœuvres confirmées ne constituent pas à elles seules la preuve d’une invasion décidée ou en cours.",
-    "angleNote": "La communication américaine présente des entraînements militaires, tandis que les récits internationaux les relient aux menaces et au rapport de force avec La Havane. Des analyses soulignent l’isolement militaire cubain. Les cadrages divergent sur le risque d’escalade, sans confondre une démonstration de force, une spéculation sur une attaque et une opération effectivement déclenchée.",
+    "summary": "Les publications du 27 décembre décrivent des mouvements d’avions et de navires américains près de Cuba après plusieurs jours d’exercices et de menaces. La Havane affirme qu’elle résistera ; la Communauté caribéenne propose une médiation. En France, des responsables de gauche dénoncent une possible invasion. Ces déploiements ne prouvent pas qu’une attaque a été décidée ou déclenchée.",
+    "angleNote": "Une partie de la gauche française et les autorités cubaines dénoncent la pression américaine ; les récits diplomatiques mettent en avant médiation et droit international. Les analyses stratégiques interrogent les préparatifs et les contraintes d’une opération. Le clivage est marqué sur l’usage de la force, sans confondre condamnation d’une menace et approbation du pouvoir cubain.",
     "id": 508,
     "endAt": null,
     "created_at": "2026-12-18T21:11:12.007Z",
-    "updatedAt": "2026-12-27T01:58:42.284Z",
+    "updatedAt": "2026-12-27T22:08:03.154Z",
     "review_import_id": "review-2026-12-18-cuba-operation-americaine"
   },
   {
@@ -8245,7 +8245,7 @@
     "id": 591,
     "endAt": null,
     "created_at": "2026-12-25T21:18:08.039Z",
-    "updatedAt": "2026-12-27T01:58:42.284Z",
+    "updatedAt": "2026-12-27T22:08:03.154Z",
     "review_import_id": "review-2026-12-25-paraguay-el-nino-catastrophe"
   },
   {
@@ -8273,7 +8273,7 @@
     "id": 593,
     "endAt": null,
     "created_at": "2026-12-25T21:18:08.039Z",
-    "updatedAt": "2026-12-27T01:58:42.284Z",
+    "updatedAt": "2026-12-27T22:08:03.154Z",
     "review_import_id": "review-2026-12-25-bangladesh-hasina-retour"
   },
   {
@@ -8294,14 +8294,14 @@
     "startAt": "2026-12-23",
     "category": "international",
     "editorialStatus": "published",
-    "title": "Après le missile abattu, la Finlande enquête sur une autre intrusion présumée russe",
+    "title": "La Finlande confirme que l’engin abattu le 23 décembre était un missile russe Kh-101",
     "slug": "finlande-engin-abattu-decembre-2026",
-    "summary": "La Finlande soupçonne un avion militaire russe d’avoir violé son espace aérien près de Porvoo le 25 décembre. L’incident est distinct de l’engin abattu le 23 décembre, décrit comme un probable missile de croisière chargé d’explosifs. Les enquêtes se poursuivent ; ni la nouvelle intrusion présumée ni l’intention du tir antérieur ne sont présentées comme définitivement établies.",
-    "angleNote": "Les récits sécuritaires insistent sur la répétition des alertes et la protection du territoire. Les analyses diplomatiques examinent la prudence des réactions de l’Otan et le risque d’escalade. Le désaccord porte sur l’attribution et la réponse adaptée, sans transformer un soupçon d’intrusion en attaque confirmée ni annoncer l’activation automatique d’une défense collective.",
+    "summary": "La police finlandaise confirme le 27 décembre que l’engin abattu le 23 au-dessus du pays était un missile de croisière russe Kh-101. L’enquête technique précise sa nature, tandis que sa destination et l’intention du tir restent à établir. Une autre intrusion présumée, attribuée à un avion militaire le 25 décembre, fait l’objet de vérifications distinctes.",
+    "angleNote": "Les récits sécuritaires mettent en avant l’identification du missile et la protection du territoire. Dans le débat français, des sociaux-démocrates et des écologistes réclament une réponse plus ferme à Moscou. La convergence sur la gravité de l’incident ne permet pas d’attribuer cette position à toute la gauche, ni de transformer une identification technique en conclusion sur l’intention du tir.",
     "id": 595,
     "endAt": null,
     "created_at": "2026-12-25T21:18:08.039Z",
-    "updatedAt": "2026-12-27T01:58:42.284Z",
+    "updatedAt": "2026-12-27T22:08:03.154Z",
     "review_import_id": "review-2026-12-25-finlande-engin-abattu"
   },
   {
@@ -8343,7 +8343,7 @@
     "id": 598,
     "endAt": null,
     "created_at": "2026-12-25T21:18:08.039Z",
-    "updatedAt": "2026-12-25T21:18:08.039Z",
+    "updatedAt": "2026-12-27T22:08:03.154Z",
     "review_import_id": "review-2026-12-25-forfaits-hospitaliers-hausse"
   },
   {
@@ -8364,14 +8364,14 @@
     "startAt": "2026-12-23",
     "category": "social",
     "editorialStatus": "published",
-    "title": "Grippe, Covid et bronchiolite mettent les hôpitaux sous tension avant les fêtes",
+    "title": "Les urgences restent sous tension pendant les fêtes et réclament des moyens",
     "slug": "grippe-hopitaux-hiver-decembre-2026",
-    "summary": "Les bilans sanitaires et reportages publiés avant Noël décrivent la circulation simultanée de la grippe, du Covid et de la bronchiolite, ainsi qu’une pression accrue sur les appels aux SAMU et les urgences. Les situations varient selon les territoires et les âges. Ces constats portent sur l’activité et l’organisation des soins, sans annoncer un risque individuel identique pour toute la population.",
-    "angleNote": "Les récits hospitaliers mettent en avant les capacités d’accueil et les conditions de travail. Le cadrage sanitaire insiste sur la prévention et la protection des personnes vulnérables. Les publications convergent sur la vigilance, sans documenter une opposition collective sur les mesures ; les données de circulation des virus restent distinguées de la gravité de chaque cas.",
+    "summary": "Les publications du 27 décembre décrivent des hôpitaux sous tension avec la circulation de la grippe, du Covid et de la bronchiolite. Samu-Urgences de France signale des difficultés d’accueil et de régulation ; dans le Lot-et-Garonne, l’accès aux urgences est régulé par le Samu jusqu’à mi-janvier. Les situations locales diffèrent et ne signifient pas une fermeture générale des services.",
+    "angleNote": "Les récits hospitaliers soulignent le manque de lits et les conditions de travail ; les reportages pratiques expliquent les dispositifs locaux de régulation. Les représentants des urgences demandent des mesures gouvernementales. Le corpus converge sur les tensions, sans documenter une opposition collective sur toutes les solutions ni confondre circulation des virus et gravité de chaque cas.",
     "id": 600,
     "endAt": null,
     "created_at": "2026-12-25T21:18:08.039Z",
-    "updatedAt": "2026-12-25T21:18:08.039Z",
+    "updatedAt": "2026-12-27T22:08:03.154Z",
     "review_import_id": "review-2026-12-25-grippe-hopitaux-hiver"
   },
   {
@@ -8441,7 +8441,7 @@
     "id": 605,
     "endAt": null,
     "created_at": "2026-12-25T21:18:08.039Z",
-    "updatedAt": "2026-12-27T01:58:42.284Z",
+    "updatedAt": "2026-12-27T22:08:03.154Z",
     "review_import_id": "review-2026-12-25-aop-fromages-loi-americaine"
   },
   {
@@ -8518,14 +8518,14 @@
     "startAt": "2026-12-24",
     "category": "justice",
     "editorialStatus": "published",
-    "title": "À Grenoble, un homme blessé par des tirs policiers après une course-poursuite ; deux enquêtes sont ouvertes",
+    "title": "À Grenoble, le conducteur blessé par des tirs policiers est placé sous contrôle judiciaire",
     "slug": "grenoble-tirs-police-decembre-2026",
-    "summary": "Le 24 décembre à Grenoble, un conducteur est blessé par des tirs policiers après un refus d’obtempérer et une course-poursuite, selon le parquet et les sources citées. Deux enquêtes sont ouvertes, dont une confiée à l’IGPN sur l’usage des armes. Les circonstances de l’intervention et la légalité des tirs restent à examiner ; les récits policiers ne constituent pas une conclusion judiciaire.",
-    "angleNote": "Les publications consultées privilégient le déroulement de la poursuite et le danger décrit par les sources policières. Le volet judiciaire introduit un contrôle distinct sur l’usage des armes. Le corpus ne documente pas de réactions collectives contradictoires assez établies pour fabriquer un clivage, ni pour présumer la culpabilité du conducteur ou la légitimité définitive des tirs.",
+    "summary": "Après la course-poursuite du 24 décembre à Grenoble, le conducteur blessé par des tirs policiers est placé le 26 sous contrôle judiciaire, malgré les réquisitions du parquet, selon les informations publiées le 27. Son procès est annoncé en février. L’enquête distincte sur l’usage des armes se poursuit ; le placement sous contrôle judiciaire ne vaut ni condamnation ni validation des tirs.",
+    "angleNote": "Les récits policiers mettent en avant le danger de la poursuite ; le suivi judiciaire souligne l’écart entre les réquisitions et la décision sur la détention. L’usage des armes relève d’un contrôle distinct. Le corpus ne documente pas de réactions collectives contradictoires assez établies pour fabriquer un clivage, ni pour présumer la culpabilité du conducteur ou la légitimité des tirs.",
     "id": 611,
     "endAt": null,
     "created_at": "2026-12-25T21:18:08.039Z",
-    "updatedAt": "2026-12-25T21:18:08.039Z",
+    "updatedAt": "2026-12-27T22:08:03.154Z",
     "review_import_id": "review-2026-12-25-grenoble-tirs-police"
   },
   {
@@ -8553,7 +8553,7 @@
     "id": 613,
     "endAt": null,
     "created_at": "2026-12-25T21:18:08.039Z",
-    "updatedAt": "2026-12-25T21:18:08.039Z",
+    "updatedAt": "2026-12-27T22:08:03.154Z",
     "review_import_id": "review-2026-12-25-retailleau-racines-constitution"
   },
   {
@@ -8581,21 +8581,21 @@
     "id": 615,
     "endAt": null,
     "created_at": "2026-12-27T01:58:42.284Z",
-    "updatedAt": "2026-12-27T01:58:42.284Z",
+    "updatedAt": "2026-12-27T22:08:03.154Z",
     "review_import_id": "review-2026-12-26-rer-b-interruption"
   },
   {
     "startAt": "2026-12-26",
     "category": "international",
     "editorialStatus": "published",
-    "title": "En Serbie, Radomir Saicic favori d’une présidentielle encore à venir",
+    "title": "En Serbie, une présidentielle décisive pour la transition après la victoire étudiante",
     "slug": "serbie-presidentielle-saicic-decembre-2026",
-    "summary": "À la veille de la présidentielle serbe du 27 décembre, Radomir Saicic, professeur de chimie soutenu par la Liste étudiante, est présenté comme favori. Le scrutin intervient après la victoire étudiante aux législatives et la désignation d’un candidat au poste de Premier ministre. Les fonctions sont distinctes : ni les pronostics ni les portraits ne constituent un résultat électoral.",
-    "angleNote": "Les récits politiques soulignent la possibilité d’une alternance et le parcours d’un candidat extérieur aux partis traditionnels. D’autres cadrages rapprochent le scrutin des explosions meurtrières et du contexte sécuritaire. Les publications convergent sur son statut de favori, sans préjuger du vote ni attribuer les mêmes attentes à tous les étudiants ou électeurs.",
+    "summary": "Les Serbes votent le 27 décembre pour élire leur président après la victoire du mouvement étudiant aux législatives. Radomir Saicic, professeur de chimie soutenu par cette mouvance, est présenté comme favori. Les reportages soulignent une mobilisation limitée et les inquiétudes sécuritaires après les explosions. Les pronostics du corpus ne constituent pas un résultat proclamé.",
+    "angleNote": "Les récits politiques insistent sur la consolidation d’une transition institutionnelle, tandis que les reportages de terrain interrogent la participation et la sécurité. Les publications convergent sur le statut de favori du candidat étudiant. Ce cadrage ne permet pas de traiter le scrutin comme déjà acquis ni de réduire les attentes de tous les électeurs à celles du mouvement étudiant.",
     "id": 616,
     "endAt": null,
     "created_at": "2026-12-27T01:58:42.284Z",
-    "updatedAt": "2026-12-27T01:58:42.284Z",
+    "updatedAt": "2026-12-27T22:08:03.154Z",
     "review_import_id": "review-2026-12-26-serbie-presidentielle-saicic"
   },
   {
@@ -8721,7 +8721,105 @@
     "id": 625,
     "endAt": null,
     "created_at": "2026-12-27T01:58:42.284Z",
-    "updatedAt": "2026-12-27T01:58:42.284Z",
+    "updatedAt": "2026-12-27T22:08:03.154Z",
     "review_import_id": "review-2026-12-26-charles-ia-noel"
+  },
+  {
+    "startAt": "2026-12-26",
+    "category": "societe",
+    "editorialStatus": "published",
+    "title": "À La Seyne-sur-Mer, une statue de la Vierge dégradée relance la question de la protection des églises",
+    "slug": "seyne-statue-vierge-decembre-2026",
+    "summary": "Une statue de la Vierge à l’Enfant est découverte dégradée le 26 décembre devant l’église Notre-Dame de la Mer à La Seyne-sur-Mer. Des parties des visages et un bras ont été arrachés, selon les sources policières et municipales citées. Une enquête est ouverte ; les faits constatés ne permettent pas encore d’établir l’identité des auteurs ni leur motivation.",
+    "angleNote": "Les récits audiovisuels rapprochent la dégradation de la protection des lieux de culte ; le compte rendu d’agence précise les dégâts et l’enquête. Le corpus converge sur le constat matériel. Il ne documente pas de réactions contradictoires assez établies pour attribuer un mobile politique ou religieux aux auteurs, ni pour assimiler des vols et des dégradations distincts à une campagne organisée.",
+    "id": 626,
+    "endAt": null,
+    "created_at": "2026-12-27T22:08:03.154Z",
+    "updatedAt": "2026-12-27T22:08:03.154Z",
+    "review_import_id": "review-2026-12-27-seyne-statue-vierge"
+  },
+  {
+    "startAt": "2026-12-27",
+    "category": "societe",
+    "editorialStatus": "published",
+    "title": "Mistral AI révèle une cyberattaque de novembre sur certains espaces de travail",
+    "slug": "mistral-cyberattaque-decembre-2026",
+    "summary": "Le 27 décembre, Mistral AI confirme un accès non autorisé à certains espaces de travail de ses services, survenu en novembre. L’entreprise affirme que l’incident a été contenu en quelques heures et que les clients concernés ont été prévenus. Le périmètre et les mesures de sécurisation sont ceux qu’elle communique ; aucune compromission de tous ses services n’est établie.",
+    "angleNote": "Les récits économiques soulignent l’exposition d’un acteur français de l’IA ; les comptes rendus techniques précisent les espaces concernés et la notification des clients. Les publications convergent sur l’incident confirmé, tout en dépendant largement des déclarations de l’entreprise. Le corpus ne documente pas de clivage collectif sur les responsabilités ni un bilan indépendant complet des données touchées.",
+    "id": 627,
+    "endAt": null,
+    "created_at": "2026-12-27T22:08:03.154Z",
+    "updatedAt": "2026-12-27T22:08:03.154Z",
+    "review_import_id": "review-2026-12-27-mistral-cyberattaque"
+  },
+  {
+    "startAt": "2026-12-26",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Au Liban, la mort d’un chef militaire du Hezbollah dans une frappe israélienne ravive les tensions",
+    "slug": "liban-frappes-chef-hezbollah-decembre-2026",
+    "summary": "Après une frappe israélienne le 26 décembre près de Beyrouth, le Hezbollah confirme la mort d’un haut commandant et promet de poursuivre sa mobilisation. De nouvelles frappes ont lieu dans l’est du Liban le 27. Le président libanais dénonce une escalade. Les annonces militaires et les menaces de riposte restent distinguées de leurs conséquences effectivement constatées.",
+    "angleNote": "Les autorités israéliennes présentent les frappes comme des opérations contre le Hezbollah ; le mouvement dénonce l’assassinat et promet des conséquences. Le discours présidentiel libanais privilégie la souveraineté et le risque d’escalade. Le clivage est marqué sur l’usage de la force, tandis que les analyses régionales soulignent aussi l’affaiblissement du mouvement et les tensions internes.",
+    "id": 628,
+    "endAt": null,
+    "created_at": "2026-12-27T22:08:03.154Z",
+    "updatedAt": "2026-12-27T22:08:03.154Z",
+    "review_import_id": "review-2026-12-27-liban-frappes-chef-hezbollah"
+  },
+  {
+    "startAt": "2026-12-26",
+    "category": "politique",
+    "editorialStatus": "published",
+    "title": "À Paris, vingt-huit interpellations annoncées après des rassemblements et dégradations",
+    "slug": "paris-manifestations-26-decembre-decembre-2026",
+    "summary": "La préfecture de police annonce vingt-huit interpellations après des rassemblements non déclarés et des dégradations à Paris le 26 décembre, relayés par des appels sur les réseaux sociaux. Les publications rapprochent ces actions des tensions de fin d’année. Leurs revendications restent peu établies ; l’interpellation ne vaut pas condamnation et ne prouve pas une organisation unique.",
+    "angleNote": "Dans la presse de droite et les récits télévisés consultés, le cadrage dominant est sécuritaire : mobilité des groupes, dégradations et réponse policière. Les qualifications politiques avancées ne s’accompagnent pas de paroles directes des participants suffisamment documentées. La convergence de ce corpus ne démontre ni l’accord de tous les médias ni une opposition collective précisément mesurée.",
+    "id": 629,
+    "endAt": null,
+    "created_at": "2026-12-27T22:08:03.154Z",
+    "updatedAt": "2026-12-27T22:08:03.154Z",
+    "review_import_id": "review-2026-12-27-paris-manifestations-26-decembre"
+  },
+  {
+    "startAt": "2026-12-27",
+    "category": "social",
+    "editorialStatus": "published",
+    "title": "Un déblocage anticipé du PER est ouvert aux parents d’un enfant gravement malade ou handicapé",
+    "slug": "per-parents-handicap-decembre-2026",
+    "summary": "Un décret publié le 27 décembre met en œuvre une possibilité de déblocage anticipé du plan d’épargne retraite pour les parents d’un enfant à charge atteint d’un handicap, d’une affection grave ou victime d’un accident particulièrement grave. L’entrée en vigueur est annoncée pour le 28 décembre. Cette ouverture reste soumise aux conditions prévues ; elle ne concerne pas indistinctement tous les titulaires.",
+    "angleNote": "La presse généraliste et l’audiovisuel présentent la mesure comme un assouplissement destiné aux familles confrontées à une situation grave. Les récits pratiques détaillent l’accès à une épargne normalement immobilisée. Ils convergent sur ce nouveau droit, sans controverse collective documentée sur son principe ; l’éligibilité individuelle demeure distincte de l’annonce générale.",
+    "id": 630,
+    "endAt": null,
+    "created_at": "2026-12-27T22:08:03.154Z",
+    "updatedAt": "2026-12-27T22:08:03.154Z",
+    "review_import_id": "review-2026-12-27-per-parents-handicap"
+  },
+  {
+    "startAt": "2026-12-27",
+    "category": "societe",
+    "editorialStatus": "published",
+    "title": "La Boisserie, ancienne demeure de De Gaulle, est classée monument historique",
+    "slug": "boisserie-monument-historique-decembre-2026",
+    "summary": "La ministre de la Culture annonce le 27 décembre le classement de La Boisserie, ancienne demeure de Charles de Gaulle à Colombey-les-Deux-Églises, au titre des monuments historiques. Le classement couvre aussi le parc, la prairie et les murs de la propriété, avec l’accord des héritiers. Le domaine reste une propriété familiale ; la protection patrimoniale ne constitue pas un transfert à l’État.",
+    "angleNote": "Les récits patrimoniaux insistent sur la protection d’un lieu de mémoire politique ; la presse généraliste explique l’accord familial et le maintien de la propriété privée. Les publications convergent sur la portée symbolique du classement. Le corpus ne documente pas d’opposition collective et ne permet pas de confondre protection publique, nationalisation et simple ouverture aux visiteurs.",
+    "id": 631,
+    "endAt": null,
+    "created_at": "2026-12-27T22:08:03.154Z",
+    "updatedAt": "2026-12-27T22:08:03.154Z",
+    "review_import_id": "review-2026-12-27-boisserie-monument-historique"
+  },
+  {
+    "startAt": "2026-12-26",
+    "category": "environnement",
+    "editorialStatus": "published",
+    "title": "En Bolivie, les autorités attribuent treize décès aux fortes chaleurs liées à El Niño",
+    "slug": "bolivie-chaleur-el-nino-decembre-2026",
+    "summary": "Le président bolivien annonce le 26 décembre treize décès associés aux fortes chaleurs dans le département de Tarija au cours des trois jours précédents. Des inondations touchent aussi d’autres régions et mobilisent les secours. Les bilans sont attribués aux autorités et distingués selon les phénomènes ; ils ne décrivent pas une température ou une situation identique dans tout le pays.",
+    "angleNote": "Les récits internationaux articulent pertes humaines, vulnérabilité des habitants et mobilisation des autorités. Ils convergent sur la gravité des effets d’El Niño, à partir de déclarations et de données largement communes. Le corpus ne documente pas de confrontation collective sur les responsabilités ; plusieurs diffusions ne constituent pas autant d’enquêtes indépendantes.",
+    "id": 632,
+    "endAt": null,
+    "created_at": "2026-12-27T22:08:03.154Z",
+    "updatedAt": "2026-12-27T22:08:03.154Z",
+    "review_import_id": "review-2026-12-27-bolivie-chaleur-el-nino"
   }
 ]
