@@ -105,7 +105,7 @@
     "startAt": "2026-10-23T00:00:00.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-27T22:08:03.154Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
     "review_import_id": "review-2026-11-15-trappes",
     "category": "justice",
     "editorialStatus": "published"
@@ -259,7 +259,7 @@
     "startAt": "2026-11-14T18:29:23.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-11-25T02:17:44.297Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
     "review_import_id": "review-2026-11-15-ukraine-aide-macron-lepen",
     "category": "international",
     "editorialStatus": "published"
@@ -459,7 +459,7 @@
     "startAt": "2026-11-09T08:12:23.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-27T22:08:03.154Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
     "review_import_id": "review-2026-11-15-nvidia-huang",
     "category": "economie",
     "editorialStatus": "published"
@@ -1489,15 +1489,15 @@
   {
     "category": "social",
     "editorialStatus": "published",
-    "title": "Grippe aviaire : la France relève le risque et renforce les mesures de protection",
+    "title": "Un nouveau foyer de grippe aviaire fait perdre à la France son statut indemne",
     "slug": "grippe-aviaire-novembre-2026",
-    "summary": "Un arrêté relève à partir du 20 novembre le niveau de risque lié à la grippe aviaire en métropole, de modéré à élevé. Le ministère de l’Agriculture invoque des foyers dans les basses-cours et la circulation du virus chez les oiseaux sauvages. Des mesures de mise à l’abri des volailles en découlent ; la décision concerne la prévention dans les élevages.",
-    "angleNote": "CNews et Europe 1 détaillent la décision sanitaire et les motifs avancés par le ministère. Convergence autour de la protection des élevages, sans opposition d’organisations agricoles documentée dans ces publications. Le relèvement du risque n’est pas présenté comme une nouvelle obligation de confinement de la population ni comme un bilan d’infections humaines.",
+    "summary": "Un foyer de grippe aviaire est détecté dans les Deux-Sèvres et entraîne l’abattage de vingt mille volailles, selon les publications du 28 décembre. La France perd le statut indemne qu’elle venait de retrouver. Le niveau de risque reste élevé. Ces qualifications portent sur la situation sanitaire et la prévention dans les élevages, sans indiquer que tous les départements sont touchés de la même façon.",
+    "angleNote": "Les récits agricoles et sanitaires décrivent les mesures de protection et leurs conséquences pour les élevages. Les publications convergent sur la perte du statut et distinguent celui-ci du niveau de risque. Le corpus ne documente pas de confrontation collective sur une nouvelle mesure précise, ni une contamination généralisée de toutes les volailles ou de toute la population.",
     "id": 108,
     "startAt": "2026-11-19T07:12:00.000Z",
     "endAt": null,
     "created_at": "2026-11-20T01:43:56.246Z",
-    "updatedAt": "2026-12-25T21:18:08.039Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
     "review_import_id": "review-2026-11-20-grippe-aviaire"
   },
   {
@@ -2211,21 +2211,21 @@
     "startAt": "2026-11-26T17:02:09.000Z",
     "endAt": null,
     "created_at": "2026-11-27T02:28:50.757Z",
-    "updatedAt": "2026-12-27T22:08:03.154Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
     "review_import_id": "review-2026-11-27-coalition-israel"
   },
   {
     "category": "economie",
     "editorialStatus": "published",
-    "title": "Le prix du paracétamol fabriqué en France doit être revalorisé en juillet 2027",
+    "title": "Le paracétamol fabriqué en France doit arriver en pharmacie en juillet 2027",
     "slug": "prix-paracetamol-novembre-2026",
-    "summary": "Le CEPS annonce le 25 novembre une revalorisation envisagée du prix du paracétamol fabriqué en France à compter de juillet 2027. Une hausse d’environ sept centimes par boîte est évoquée, mais le montant final reste à arbitrer. La mesure répond aux demandes des industriels et s’inscrit dans la politique de production nationale des médicaments.",
-    "angleNote": "La couverture met en tension soutien à la production française et pouvoir d’achat. Les industriels défendent une revalorisation après des années de gel ; les articles pratiques détaillent ses effets possibles pour les patients et les finances publiques. Les publications retenues ne montrent pas de camps politiques constitués sur le montant annoncé.",
+    "summary": "Le ministère de l’Industrie annonce le 28 décembre l’arrivée en pharmacie de paracétamol produit à partir du principe actif de l’usine de Roussillon, en Isère, en juillet 2027. Le projet s’inscrit dans la relocalisation de la production de médicaments. Les annonces industrielles et tarifaires restent distinguées d’une disponibilité immédiate des boîtes et d’un surcoût automatiquement payé par chaque patient.",
+    "angleNote": "Le discours public valorise la souveraineté sanitaire et la réduction de la dépendance aux importations ; les récits économiques examinent les conditions industrielles et de prix. Les publications convergent sur l’échéance annoncée. Le corpus ne permet pas de conclure que toute la chaîne des médicaments est relocalisée ni que le financement entraîne une hausse identique pour tous les assurés.",
     "id": 160,
     "startAt": "2026-11-25T15:00:45.000Z",
     "endAt": null,
     "created_at": "2026-11-27T02:28:50.757Z",
-    "updatedAt": "2026-11-27T02:28:50.757Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
     "review_import_id": "review-2026-11-27-prix-paracetamol"
   },
   {
@@ -2869,7 +2869,7 @@
     "id": 206,
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-05T21:57:45.545Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
     "review_import_id": "review-2026-12-04-frappes-ukraine"
   },
   {
@@ -2883,7 +2883,7 @@
     "startAt": "2026-12-01T03:39:09.000Z",
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-27T22:08:03.154Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
     "review_import_id": "review-2026-12-04-bilan-macron"
   },
   {
@@ -2911,7 +2911,7 @@
     "id": 209,
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-27T22:08:03.154Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
     "review_import_id": "review-2026-12-04-lfi-noel"
   },
   {
@@ -3968,14 +3968,14 @@
     "startAt": "2026-12-04T00:00:00.000Z",
     "category": "international",
     "editorialStatus": "published",
-    "title": "Au Liban, le Hezbollah suspend les barrages vers l’aéroport pour les funérailles de son commandant",
+    "title": "Après les funérailles de son commandant, le Hezbollah reprend sa mobilisation au Liban",
     "slug": "heztensions-liban-decembre-2026",
-    "summary": "Le 27 décembre, le Hezbollah suspend ses barrages sur les routes de l’aéroport de Beyrouth pour les funérailles d’un commandant tué par une frappe israélienne. L’aéroport avait annoncé une interruption temporaire des vols. Cette pause s’inscrit dans une mobilisation contre des décisions gouvernementales ; elle ne signifie ni fermeture définitive de l’aéroport ni abandon du mouvement.",
-    "angleNote": "Les récits de transport privilégient l’accès à l’aéroport et la suspension des vols ; le discours du Hezbollah lie la pause aux funérailles et maintient la contestation. Le désaccord sur la légitimité des blocages reste documenté dans le dossier. Une interruption annoncée des barrages ne constitue pas, à elle seule, une résolution du conflit entre le mouvement et les autorités.",
+    "summary": "Après une suspension des barrages pour les funérailles d’un commandant tué par Israël, le Hezbollah reprend sa mobilisation au Liban, selon les publications du 28 décembre. Le mouvement poursuit sa contestation des décisions gouvernementales, notamment autour des explosifs saisis. Cette reprise prolonge le conflit intérieur ; elle ne prouve pas une fermeture permanente de l’aéroport ni une guerre civile déclenchée.",
+    "angleNote": "Le Hezbollah défend sa mobilisation et conteste les décisions des autorités ; les récits gouvernementaux et locaux soulignent les risques de paralysie et de confrontation. Le clivage demeure marqué sur le monopole de la force et la légitimité des blocages. La reprise du mouvement n’est pas assimilée à la position de tous les Libanais, et les tensions intérieures restent distinctes des frappes israéliennes.",
     "id": 285,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-27T22:08:03.154Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
     "review_import_id": "review-2026-12-05-heztensions-liban"
   },
   {
@@ -4332,14 +4332,14 @@
     "startAt": "2026-12-06T00:00:00.000Z",
     "category": "politique",
     "editorialStatus": "published",
-    "title": "Lisnard attire des marques d’intérêt à droite et au centre, sans soutien formel de Bruno Le Maire",
+    "title": "David Lisnard précise son projet institutionnel et éducatif, sur fond de débats sur ses alliances",
     "slug": "lisnard-campagne-decembre-2026",
-    "summary": "Bruno Le Maire annonce qu’il ne sera pas candidat à la présidentielle et salue certaines positions de David Lisnard, tout en lui adressant des réserves sur l’extrême droite et son programme. Le 22 décembre, les débats portent aussi sur la protection sociale, la dette et les alliances. Une appréciation favorable ou un rapprochement envisagé ne constitue pas automatiquement un ralliement électoral.",
-    "angleNote": "Les soutiens libéraux valorisent la rupture, tandis que des critiques centristes et de gauche interrogent la protection sociale et les institutions. Le RN présente aussi Lisnard comme un prolongement du macronisme. Le clivage reste fort sur le modèle de société et les alliances ; les réserves de Bruno Le Maire montrent que l’intérêt porté à sa candidature n’équivaut pas à une adhésion complète.",
+    "summary": "David Lisnard expose fin décembre son projet présidentiel : septennat renouvelable, usage des ordonnances et transformations de l’école. Sur France Inter, il dit renoncer à la privatisation de France 2 pour des raisons de marché publicitaire. Ces annonces s’ajoutent aux débats sur ses soutiens à droite et au centre ; elles sont des propositions de campagne, pas des réformes déjà appliquées.",
+    "angleNote": "Les soutiens libéraux valorisent une rupture de méthode et de modèle ; des critiques de gauche et du centre interrogent les services publics, les institutions et la cohérence des annonces. Les récits politiques examinent aussi les alliances. Le clivage est marqué sur l’exercice du pouvoir et la protection sociale, sans transformer une marque d’intérêt ou un soutien envisagé en ralliement acquis.",
     "id": 311,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-27T22:08:03.154Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
     "review_import_id": "review-2026-12-06-lisnard-campagne"
   },
   {
@@ -4409,7 +4409,7 @@
     "id": 316,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-27T22:08:03.154Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
     "review_import_id": "review-2026-12-06-rdc-ebola"
   },
   {
@@ -4633,7 +4633,7 @@
     "id": 332,
     "endAt": null,
     "created_at": "2026-12-07T21:19:11.991Z",
-    "updatedAt": "2026-12-27T22:08:03.154Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
     "review_import_id": "review-2026-12-07-cia-front-ukraine"
   },
   {
@@ -6299,7 +6299,7 @@
     "id": 451,
     "endAt": null,
     "created_at": "2026-12-15T21:08:21.078Z",
-    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
     "review_import_id": "review-2026-12-15-eure-parite"
   },
   {
@@ -6467,7 +6467,7 @@
     "id": 463,
     "endAt": null,
     "created_at": "2026-12-15T21:08:21.078Z",
-    "updatedAt": "2026-12-23T01:16:27.080Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
     "review_import_id": "review-2026-12-15-ovh-greve"
   },
   {
@@ -6789,7 +6789,7 @@
     "id": 486,
     "endAt": null,
     "created_at": "2026-12-17T21:19:16.017Z",
-    "updatedAt": "2026-12-27T22:08:03.154Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
     "review_import_id": "review-2026-12-17-hamza-stage-elysee"
   },
   {
@@ -7055,7 +7055,7 @@
     "id": 505,
     "endAt": null,
     "created_at": "2026-12-18T21:11:12.007Z",
-    "updatedAt": "2026-12-27T22:08:03.154Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
     "review_import_id": "review-2026-12-18-bhv-reprise-liquidation"
   },
   {
@@ -7090,14 +7090,14 @@
     "startAt": "2026-12-17",
     "category": "international",
     "editorialStatus": "published",
-    "title": "Autour de Cuba, les déploiements américains alimentent les craintes d’intervention",
+    "title": "Les États-Unis frappent Cuba, Washington revendique un succès et les condamnations se multiplient",
     "slug": "cuba-operation-americaine-decembre-2026",
-    "summary": "Les publications du 27 décembre décrivent des mouvements d’avions et de navires américains près de Cuba après plusieurs jours d’exercices et de menaces. La Havane affirme qu’elle résistera ; la Communauté caribéenne propose une médiation. En France, des responsables de gauche dénoncent une possible invasion. Ces déploiements ne prouvent pas qu’une attaque a été décidée ou déclenchée.",
-    "angleNote": "Une partie de la gauche française et les autorités cubaines dénoncent la pression américaine ; les récits diplomatiques mettent en avant médiation et droit international. Les analyses stratégiques interrogent les préparatifs et les contraintes d’une opération. Le clivage est marqué sur l’usage de la force, sans confondre condamnation d’une menace et approbation du pouvoir cubain.",
+    "summary": "Les États-Unis mènent des frappes contre des installations à Cuba le 28 décembre. Donald Trump revendique un succès militaire, invoque un programme de drones et laisse ouverte la possibilité d’autres opérations. La Havane dénonce une agression et affirme son droit à se défendre. Les justifications américaines restent attribuées ; elles ne constituent pas une preuve indépendante de la menace invoquée.",
+    "angleNote": "Les réactions françaises documentées, à gauche comme à droite, convergent dans la condamnation au nom de la souveraineté et du droit international. Washington défend une opération de sécurité ; les autorités cubaines dénoncent une agression, tandis qu’une partie des exilés à Miami la célèbre. Le clivage est fort sur l’usage de la force, sans résumer toute la diaspora ou la population cubaine à un camp.",
     "id": 508,
     "endAt": null,
     "created_at": "2026-12-18T21:11:12.007Z",
-    "updatedAt": "2026-12-27T22:08:03.154Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
     "review_import_id": "review-2026-12-18-cuba-operation-americaine"
   },
   {
@@ -7125,7 +7125,7 @@
     "id": 510,
     "endAt": null,
     "created_at": "2026-12-18T21:11:12.007Z",
-    "updatedAt": "2026-12-23T01:16:27.080Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
     "review_import_id": "review-2026-12-18-mael-tours-lbd-images"
   },
   {
@@ -7650,14 +7650,14 @@
     "startAt": "2026-12-20",
     "category": "politique",
     "editorialStatus": "published",
-    "title": "Un sondage place Le Pen en tête et Lisnard au contact de Mélenchon",
+    "title": "Les sondages de fin d’année placent Le Pen en tête et Lisnard parmi les principaux concurrents",
     "slug": "presidentielle-sondage-decembre-decembre-2026",
-    "summary": "Une enquête Toluna Harris Interactive publiée le 20 décembre place Marine Le Pen en tête des intentions de vote du premier tour et donne des niveaux proches à Jean-Luc Mélenchon et David Lisnard derrière elle. Les configurations varient selon les candidatures testées. Ce sondage est une mesure déclarative à une date donnée, pas un résultat électoral ni une certitude de qualification.",
-    "angleNote": "La presse politique et l’audiovisuel privilégient la progression de Lisnard et le duel pour la deuxième place, tout en rappelant l’avance de Le Pen au premier tour. Les cadrages convergent davantage qu’ils ne s’opposent. Plusieurs articles reprennent la même enquête : ils ne constituent pas des sondages indépendants et les écarts serrés ne garantissent pas l’ordre final.",
+    "summary": "Les enquêtes de fin décembre décrivent Marine Le Pen en tête des intentions de vote du premier tour, avec Jean-Luc Mélenchon et David Lisnard parmi ses principaux concurrents. Un bilan de RFI souligne aussi le recul d’Édouard Philippe. Les configurations, dates et méthodes varient : ces mesures déclaratives ne constituent pas un résultat électoral et ne se confondent pas avec des probabilités de victoire.",
+    "angleNote": "Les récits électoraux privilégient les dynamiques de campagne, les fragilités et les scénarios de qualification. Les commentaires sur la percée libérale ou la recomposition du centre divergent selon les sources. Le corpus permet de comparer ces cadrages, sans additionner des sondages différents comme une seule enquête ni transformer une progression mesurée en accès garanti au second tour.",
     "id": 548,
     "endAt": null,
     "created_at": "2026-12-20T21:14:03.683Z",
-    "updatedAt": "2026-12-21T21:10:36.531Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
     "review_import_id": "review-2026-12-20-presidentielle-sondage-decembre"
   },
   {
@@ -8203,7 +8203,7 @@
     "id": 588,
     "endAt": null,
     "created_at": "2026-12-23T01:16:27.080Z",
-    "updatedAt": "2026-12-23T01:16:27.080Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
     "review_import_id": "review-2026-12-22-crans-montana-enquete"
   },
   {
@@ -8245,7 +8245,7 @@
     "id": 591,
     "endAt": null,
     "created_at": "2026-12-25T21:18:08.039Z",
-    "updatedAt": "2026-12-27T22:08:03.154Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
     "review_import_id": "review-2026-12-25-paraguay-el-nino-catastrophe"
   },
   {
@@ -8266,14 +8266,14 @@
     "startAt": "2026-12-23",
     "category": "international",
     "editorialStatus": "published",
-    "title": "Le retour annoncé de Sheikh Hasina ravive les tensions au Bangladesh",
+    "title": "Sheikh Hasina ne rentre pas au Bangladesh malgré l’annonce de son retour",
     "slug": "bangladesh-hasina-retour-decembre-2026",
-    "summary": "Exilée en Inde et condamnée à mort par contumace au Bangladesh, Sheikh Hasina annonce vouloir rentrer dans son pays. Un retour d’abord annoncé pour le 26 décembre est ensuite présenté par son parti pour le lundi 28. Des violences politiques accompagnent ces annonces ; au 25 décembre, le retour effectif de l’ancienne Première ministre n’est pas établi.",
-    "angleNote": "Les récits internationaux rapprochent le projet de retour des violences et des divisions politiques. Les partisans de l’ancienne dirigeante mettent en avant sa mobilisation, tandis que le cadrage judiciaire rappelle sa condamnation. Le désaccord est marqué sur sa légitimité, sans transformer les chiffres de foule annoncés par son entourage en participation constatée.",
+    "summary": "Le retour de Sheikh Hasina au Bangladesh, annoncé pour le 28 décembre après plusieurs reports, n’a pas lieu. Les publications rapportent qu’elle est refoulée à la frontière indienne. Exilée en Inde et condamnée à mort par contumace dans son pays, l’ancienne Première ministre reste au centre des tensions politiques. L’annonce de retour est distinguée de son passage effectif de la frontière.",
+    "angleNote": "Les partisans de l’ancienne dirigeante valorisent sa capacité de mobilisation ; les récits judiciaires rappellent sa condamnation et les violences de la répression passée. Les analyses politiques soulignent un retour médiatique malgré l’échec du déplacement. Le désaccord reste marqué sur sa légitimité, sans confondre soutien annoncé, foule présente et réintégration effective au pouvoir.",
     "id": 593,
     "endAt": null,
     "created_at": "2026-12-25T21:18:08.039Z",
-    "updatedAt": "2026-12-27T22:08:03.154Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
     "review_import_id": "review-2026-12-25-bangladesh-hasina-retour"
   },
   {
@@ -8294,14 +8294,14 @@
     "startAt": "2026-12-23",
     "category": "international",
     "editorialStatus": "published",
-    "title": "La Finlande confirme que l’engin abattu le 23 décembre était un missile russe Kh-101",
+    "title": "Poutine reconnaît la responsabilité russe pour le missile abattu en Finlande et invoque un défaut technique",
     "slug": "finlande-engin-abattu-decembre-2026",
-    "summary": "La police finlandaise confirme le 27 décembre que l’engin abattu le 23 au-dessus du pays était un missile de croisière russe Kh-101. L’enquête technique précise sa nature, tandis que sa destination et l’intention du tir restent à établir. Une autre intrusion présumée, attribuée à un avion militaire le 25 décembre, fait l’objet de vérifications distinctes.",
-    "angleNote": "Les récits sécuritaires mettent en avant l’identification du missile et la protection du territoire. Dans le débat français, des sociaux-démocrates et des écologistes réclament une réponse plus ferme à Moscou. La convergence sur la gravité de l’incident ne permet pas d’attribuer cette position à toute la gauche, ni de transformer une identification technique en conclusion sur l’intention du tir.",
+    "summary": "Le 28 décembre, Vladimir Poutine reconnaît la responsabilité de la Russie dans l’intrusion du missile Kh-101 abattu en Finlande le 23. Il invoque une défaillance technique, tandis que les autorités finlandaises soulignent la gravité de l’incident. L’identification du missile et cette reconnaissance ne suffisent pas à établir indépendamment l’explication technique ou l’intention du tir.",
+    "angleNote": "Le discours russe présente l’intrusion comme un incident technique ; les autorités finlandaises insistent sur la souveraineté et la prévention d’une répétition. Les analyses européennes la replacent dans une série d’alertes aériennes. Le désaccord porte sur les causes et la réponse adaptée, sans traiter l’explication de Moscou comme une conclusion d’enquête indépendante.",
     "id": 595,
     "endAt": null,
     "created_at": "2026-12-25T21:18:08.039Z",
-    "updatedAt": "2026-12-27T22:08:03.154Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
     "review_import_id": "review-2026-12-25-finlande-engin-abattu"
   },
   {
@@ -8357,7 +8357,7 @@
     "id": 599,
     "endAt": null,
     "created_at": "2026-12-25T21:18:08.039Z",
-    "updatedAt": "2026-12-27T01:58:42.284Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
     "review_import_id": "review-2026-12-25-garantie-emeutes-2027"
   },
   {
@@ -8441,7 +8441,7 @@
     "id": 605,
     "endAt": null,
     "created_at": "2026-12-25T21:18:08.039Z",
-    "updatedAt": "2026-12-27T22:08:03.154Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
     "review_import_id": "review-2026-12-25-aop-fromages-loi-americaine"
   },
   {
@@ -8476,14 +8476,14 @@
     "startAt": "2026-12-25",
     "category": "societe",
     "editorialStatus": "published",
-    "title": "Le télépaiement des amendes suspendu après un soupçon de fuite de données",
+    "title": "Le paiement des amendes en ligne reste suspendu, un délai de tolérance est annoncé",
     "slug": "amendes-telepaiement-cyberattaque-decembre-2026",
-    "summary": "Le 25 décembre, l’accès au service de télépaiement des contraventions est suspendu après une suspicion de cyberattaque et de fuite de données. Des publications évoquent plusieurs millions de références d’amendes ; les vérifications se poursuivent. La suspension est établie, mais le volume exact et la nature de toutes les informations compromises ne sont pas présentés comme confirmés.",
-    "angleNote": "Les récits pratiques soulignent l’interruption d’un service public ; le cadrage de sécurité interroge la protection des données des usagers. Les titres les plus affirmatifs contrastent avec la suspicion encore examinée. Les publications convergent sur la nécessité de vérifier l’incident, sans assimiler toutes les références d’amendes à autant de coordonnées bancaires volées.",
+    "summary": "Après la suspension du site de télépaiement des amendes sur fond de suspicion de cyberattaque, la DGFiP annonce le 28 décembre un délai de tolérance pour éviter de pénaliser les usagers. Sa durée n’est pas précisée. Les services travaillent avec l’ANTAI à la remise en état ; l’indisponibilité et les soupçons ne démontrent pas à eux seuls l’étendue d’une éventuelle fuite de données.",
+    "angleNote": "Les récits de service public mettent en avant les démarches des usagers et les conséquences de la panne. La communication administrative insiste sur la tolérance et la réparation, tandis que le cadrage numérique interroge la sécurité. La convergence porte sur l’interruption constatée, sans permettre de chiffrer un préjudice collectif définitif ni de tenir toutes les revendications de pirates pour vérifiées.",
     "id": 608,
     "endAt": null,
     "created_at": "2026-12-25T21:18:08.039Z",
-    "updatedAt": "2026-12-27T01:58:42.284Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
     "review_import_id": "review-2026-12-25-amendes-telepaiement-cyberattaque"
   },
   {
@@ -8588,14 +8588,14 @@
     "startAt": "2026-12-26",
     "category": "international",
     "editorialStatus": "published",
-    "title": "En Serbie, une présidentielle décisive pour la transition après la victoire étudiante",
+    "title": "En Serbie, Radomir Saicic élu président après la victoire parlementaire du mouvement étudiant",
     "slug": "serbie-presidentielle-saicic-decembre-2026",
-    "summary": "Les Serbes votent le 27 décembre pour élire leur président après la victoire du mouvement étudiant aux législatives. Radomir Saicic, professeur de chimie soutenu par cette mouvance, est présenté comme favori. Les reportages soulignent une mobilisation limitée et les inquiétudes sécuritaires après les explosions. Les pronostics du corpus ne constituent pas un résultat proclamé.",
-    "angleNote": "Les récits politiques insistent sur la consolidation d’une transition institutionnelle, tandis que les reportages de terrain interrogent la participation et la sécurité. Les publications convergent sur le statut de favori du candidat étudiant. Ce cadrage ne permet pas de traiter le scrutin comme déjà acquis ni de réduire les attentes de tous les électeurs à celles du mouvement étudiant.",
+    "summary": "La Commission électorale serbe donne Radomir Saicic largement vainqueur de la présidentielle du 27 décembre, selon des résultats portant sur presque tous les bureaux. Le candidat de la Liste étudiante succède à Aleksandar Vucic après la victoire de ce mouvement aux législatives. La participation est faible. Le vote présidentiel reste distinct de la formation du gouvernement et de ses décisions à venir.",
+    "angleNote": "Les récits politiques soulignent la consolidation du changement institutionnel porté par le mouvement étudiant ; les analyses de terrain insistent sur la faible participation et les attentes après les explosions meurtrières. La convergence porte sur l’ampleur du résultat annoncé, sans transformer ce score en adhésion de tous les électeurs ni en garantie de réussite du futur pouvoir.",
     "id": 616,
     "endAt": null,
     "created_at": "2026-12-27T01:58:42.284Z",
-    "updatedAt": "2026-12-27T22:08:03.154Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
     "review_import_id": "review-2026-12-26-serbie-presidentielle-saicic"
   },
   {
@@ -8623,7 +8623,7 @@
     "id": 618,
     "endAt": null,
     "created_at": "2026-12-27T01:58:42.284Z",
-    "updatedAt": "2026-12-27T01:58:42.284Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
     "review_import_id": "review-2026-12-26-tchad-boko-haram-combats"
   },
   {
@@ -8700,14 +8700,14 @@
     "startAt": "2026-12-25",
     "category": "politique",
     "editorialStatus": "published",
-    "title": "Une vidéo de vœux de François Hollande entretient les spéculations sur une candidature",
+    "title": "François Hollande entretient l’hypothèse présidentielle sans annoncer sa candidature",
     "slug": "hollande-video-voeux-decembre-2026",
-    "summary": "François Hollande partage pour Noël une vidéo humoristique inspirée de Retour vers le futur, où il apparaît dans un récit de sauvetage de la France. Les publications y voient des indices de communication présidentielle et soulignent l’usage de l’IA. L’ancien président n’a pas annoncé sa candidature dans cette séquence : les interprétations de campagne restent distinguées d’une déclaration officielle.",
-    "angleNote": "Les récits politiques insistent sur les messages de candidature implicites, tandis que les formats plus légers décrivent la mise en scène et les images générées. La convergence porte sur l’ambiguïté de la communication. Le corpus ne permet pas de mesurer une adhésion collective au projet ni de transformer une vidéo de vœux en entrée formelle dans la course présidentielle.",
+    "summary": "Après sa vidéo de Noël, François Hollande affirme vouloir prendre part au débat présidentiel et consulte plusieurs sensibilités politiques, selon les publications de fin décembre. Il entretient l’hypothèse d’une candidature tout en repoussant une décision formelle. Ses déclarations et sa communication ne constituent pas une annonce officielle, ni un rassemblement déjà acquis de la gauche et du centre.",
+    "angleNote": "Les récits politiques analysent une tentative d’occuper l’espace entre gauche réformiste et centre. Les commentaires divergent sur la crédibilité du projet et sa cohérence, certains y voyant une stratégie électorale avant un programme. La convergence porte sur l’ambiguïté entretenue, sans attribuer aux électeurs modérés un soutien uniforme ni transformer les consultations en coalition constituée.",
     "id": 624,
     "endAt": null,
     "created_at": "2026-12-27T01:58:42.284Z",
-    "updatedAt": "2026-12-27T01:58:42.284Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
     "review_import_id": "review-2026-12-26-hollande-video-voeux"
   },
   {
@@ -8735,7 +8735,7 @@
     "id": 626,
     "endAt": null,
     "created_at": "2026-12-27T22:08:03.154Z",
-    "updatedAt": "2026-12-27T22:08:03.154Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
     "review_import_id": "review-2026-12-27-seyne-statue-vierge"
   },
   {
@@ -8749,7 +8749,7 @@
     "id": 627,
     "endAt": null,
     "created_at": "2026-12-27T22:08:03.154Z",
-    "updatedAt": "2026-12-27T22:08:03.154Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
     "review_import_id": "review-2026-12-27-mistral-cyberattaque"
   },
   {
@@ -8791,7 +8791,7 @@
     "id": 630,
     "endAt": null,
     "created_at": "2026-12-27T22:08:03.154Z",
-    "updatedAt": "2026-12-27T22:08:03.154Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
     "review_import_id": "review-2026-12-27-per-parents-handicap"
   },
   {
@@ -8805,7 +8805,7 @@
     "id": 631,
     "endAt": null,
     "created_at": "2026-12-27T22:08:03.154Z",
-    "updatedAt": "2026-12-27T22:08:03.154Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
     "review_import_id": "review-2026-12-27-boisserie-monument-historique"
   },
   {
@@ -8821,5 +8821,173 @@
     "created_at": "2026-12-27T22:08:03.154Z",
     "updatedAt": "2026-12-27T22:08:03.154Z",
     "review_import_id": "review-2026-12-27-bolivie-chaleur-el-nino"
+  },
+  {
+    "startAt": "2026-12-23",
+    "category": "societe",
+    "editorialStatus": "published",
+    "title": "Bercy annonce une intrusion et un vol de données sur le service du cadastre",
+    "slug": "fisc-cadastre-donnees-decembre-2026",
+    "summary": "Le ministère de l’Économie annonce le 28 décembre une intrusion et un vol de données sur le service de consultation du plan cadastral, survenus dans la nuit du 23 au 24. Le nombre de contribuables concernés n’est pas précisé. Bercy alerte sur de possibles tentatives d’escroquerie ; cette annonce ne démontre pas que tous les dossiers fiscaux ou toutes les données bancaires ont été compromis.",
+    "angleNote": "Les récits généralistes mettent en avant la répétition des incidents touchant les services publics ; le cadrage pratique souligne les conséquences possibles pour les usagers. Les publications convergent sur l’annonce ministérielle. Le corpus ne permet ni d’établir l’ampleur exacte du vol ni de confondre cet incident avec les autres attaques contre des administrations distinctes.",
+    "id": 633,
+    "endAt": null,
+    "created_at": "2026-12-28T22:09:24.513Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
+    "review_import_id": "review-2026-12-28-fisc-cadastre-donnees"
+  },
+  {
+    "startAt": "2026-12-28",
+    "category": "social",
+    "editorialStatus": "published",
+    "title": "Budget 2027 : certaines familles devront choisir entre APL et avantage fiscal pour un enfant étudiant",
+    "slug": "aides-logement-etudiants-fiscalite-decembre-2026",
+    "summary": "Les publications du 28 décembre décrivent une mesure du budget 2027 mettant fin, pour certaines familles, au cumul entre aide au logement de l’étudiant et avantage fiscal parental. L’application est annoncée pour septembre 2027 et le gouvernement évoque environ 173 000 étudiants concernés. Les critères de revenus et la situation fiscale restent déterminants ; tous les étudiants ne perdent pas leurs aides.",
+    "angleNote": "Le cadrage gouvernemental présente une économie ciblée sur les foyers les plus aisés ; les récits pratiques expliquent les arbitrages pour les familles et les étudiants. Les publications convergent sur la modification annoncée du cumul. Le corpus ne documente pas encore de réactions collectives contradictoires assez précises pour mesurer le clivage ou chiffrer une perte identique pour chacun.",
+    "id": 634,
+    "endAt": null,
+    "created_at": "2026-12-28T22:09:24.513Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
+    "review_import_id": "review-2026-12-28-aides-logement-etudiants-fiscalite"
+  },
+  {
+    "startAt": "2026-12-27",
+    "category": "societe",
+    "editorialStatus": "published",
+    "title": "Après la mort d’une fillette à La Grande-Motte, le contrôle des manèges en question",
+    "slug": "grande-motte-manege-securite-decembre-2026",
+    "summary": "Une fillette meurt le 27 décembre après un accident de manège au marché de Noël de La Grande-Motte. Une enquête pour homicide involontaire est ouverte et des gardes à vue sont annoncées. Les reportages du lendemain interrogent les contrôles et les dispositifs de sécurité. Les circonstances techniques restent à établir ; l’ouverture de l’enquête ne vaut pas condamnation des exploitants.",
+    "angleNote": "Les témoignages locaux décrivent le choc et les craintes des familles ; les explications techniques et réglementaires portent sur la fréquence des contrôles et les obligations des exploitants. Le corpus converge sur la nécessité de comprendre le drame. Il ne documente pas encore de confrontation collective sur une réforme précise ni une défaillance identique de toutes les fêtes foraines.",
+    "id": 635,
+    "endAt": null,
+    "created_at": "2026-12-28T22:09:24.513Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
+    "review_import_id": "review-2026-12-28-grande-motte-manege-securite"
+  },
+  {
+    "startAt": "2026-12-25",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Le Soudan accuse l’Éthiopie après des attaques transfrontalières, l’ONU appelle à l’arrêt des combats",
+    "slug": "soudan-ethiopie-frontiere-decembre-2026",
+    "summary": "Après des combats dans l’est du Soudan depuis le 25 décembre, Khartoum accuse l’Éthiopie d’avoir permis aux paramilitaires des Forces de soutien rapide de franchir la frontière. Des milliers de personnes fuient les violences. Le 28, le secrétaire général de l’ONU demande l’arrêt des attaques transfrontalières ; les accusations d’ingérence restent attribuées à leurs auteurs.",
+    "angleNote": "Les autorités soudanaises dénoncent une atteinte à leur souveraineté ; les récits humanitaires décrivent les déplacements et les dangers pour les civils. Le discours onusien privilégie la désescalade. Le clivage porte sur l’ingérence et la responsabilité des attaques, sans transformer une accusation de passage autorisé en preuve indépendante d’une participation directe de l’armée éthiopienne.",
+    "id": 636,
+    "endAt": null,
+    "created_at": "2026-12-28T22:09:24.513Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
+    "review_import_id": "review-2026-12-28-soudan-ethiopie-frontiere"
+  },
+  {
+    "startAt": "2026-12-28",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "À Beyrouth, l’armée enquête sur des explosions après un incendie dans la banlieue sud",
+    "slug": "beyrouth-explosions-enquete-decembre-2026",
+    "summary": "Trois puissantes explosions secouent la banlieue sud de Beyrouth dans la nuit du 27 au 28 décembre. L’armée libanaise évoque, selon ses premières informations, un incendie dans un bâtiment et ouvre une enquête. Des habitants racontent avoir craint une nouvelle attaque. Le contexte des frappes israéliennes récentes ne constitue pas une preuve de leur implication dans cet incident.",
+    "angleNote": "Les récits de terrain privilégient la peur et la mémoire de la guerre ; le cadrage militaire et technique cherche à établir l’origine de l’incendie et des explosions. Les publications distinguent les premières craintes d’une attaque des explications disponibles. Le corpus ne démontre pas une frappe extérieure et ne permet pas de transformer un témoignage sur le bruit en attribution militaire.",
+    "id": 637,
+    "endAt": null,
+    "created_at": "2026-12-28T22:09:24.513Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
+    "review_import_id": "review-2026-12-28-beyrouth-explosions-enquete"
+  },
+  {
+    "startAt": "2026-12-28",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "Un homme soupçonné du piratage du Grand Orient de France doit être jugé en janvier",
+    "slug": "grand-orient-cyberattaque-proces-decembre-2026",
+    "summary": "Le parquet de Paris annonce le 28 décembre qu’un homme de 22 ans sera jugé le 8 janvier pour des faits liés au piratage du Grand Orient de France. L’obédience affirme que ses systèmes centraux n’ont pas été compromis et relativise la sensibilité des données diffusées. Les poursuites, les revendications du suspect et la défense de l’organisation restent distinguées d’une condamnation.",
+    "angleNote": "Les récits judiciaires privilégient l’interpellation et les poursuites ; le cadrage de cybersécurité s’intéresse aux données et aux systèmes atteints. Les éléments sur les motivations sont attribués au parquet ou au suspect. Le corpus ne démontre pas la responsabilité d’un État étranger et ne permet pas de confondre des attaques visant des obédiences maçonniques différentes.",
+    "id": 638,
+    "endAt": null,
+    "created_at": "2026-12-28T22:09:24.513Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
+    "review_import_id": "review-2026-12-28-grand-orient-cyberattaque-proces"
+  },
+  {
+    "startAt": "2026-12-28",
+    "category": "economie",
+    "editorialStatus": "published",
+    "title": "En Alsace, la redevance R-Pass pour les poids lourds doit entrer en vigueur au Nouvel An",
+    "slug": "alsace-r-pass-poids-lourds-decembre-2026",
+    "summary": "Les publications du 28 décembre présentent l’entrée en vigueur, le 1er janvier 2027, du R-Pass sur de grands axes alsaciens. La redevance kilométrique vise les poids lourds et varie selon les caractéristiques des véhicules. La collectivité entend limiter les nuisances du transit ; des entreprises et transporteurs craignent une hausse des coûts. Le dispositif ne concerne pas toutes les voitures.",
+    "angleNote": "La collectivité défend le financement et la réduction des nuisances routières. Des transporteurs, agriculteurs et entreprises redoutent une charge supplémentaire et un effet sur la compétitivité. Le clivage est documenté sur la répartition des coûts du transit, sans assimiler tous les acteurs économiques à une opposition commune ni annoncer une baisse du trafic déjà mesurée.",
+    "id": 639,
+    "endAt": null,
+    "created_at": "2026-12-28T22:09:24.513Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
+    "review_import_id": "review-2026-12-28-alsace-r-pass-poids-lourds"
+  },
+  {
+    "startAt": "2026-12-26",
+    "category": "societe",
+    "editorialStatus": "published",
+    "title": "Au Cameroun, la bousculade mortelle avant le concert de Tiakola soulève la question des responsabilités",
+    "slug": "tiakola-concert-securite-decembre-2026",
+    "summary": "Une bousculade avant le concert de Tiakola à Yaoundé le 26 décembre cause vingt et un morts et trente et un blessés, selon le bilan des autorités. Le gouvernement annonce avoir appréhendé les organisateurs. Les témoignages mettent en cause les conditions d’accès et de sécurité ; ces récits et interpellations ne constituent pas encore une détermination judiciaire des responsabilités.",
+    "angleNote": "Les annonces gouvernementales mettent en avant les organisateurs interpellés, tandis que des témoignages interrogent aussi les pratiques de sécurité et le rôle de militaires. Les récits convergent sur la gravité du drame mais divergent dans l’attribution des défaillances. Les mises en cause restent distinguées des faits établis et ne permettent pas d’imputer la responsabilité au seul artiste.",
+    "id": 640,
+    "endAt": null,
+    "created_at": "2026-12-28T22:09:24.513Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
+    "review_import_id": "review-2026-12-28-tiakola-concert-securite"
+  },
+  {
+    "startAt": "2026-12-28",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Téhéran confirme un message américain pour des négociations directes mais dénonce une manœuvre",
+    "slug": "iran-etats-unis-negociations-decembre-2026",
+    "summary": "Le 28 décembre, l’Iran confirme avoir reçu un message américain proposant des négociations directes, après des informations sur une démarche du vice-président J.D. Vance. Téhéran dénonce une opération de communication et rappelle les attaques survenues pendant des pourparlers antérieurs. La réception du message ne constitue ni l’ouverture effective d’une négociation ni un accord entre les deux pays.",
+    "angleNote": "Le cadrage américain rapporté présente une offre de dialogue ; les autorités iraniennes dénoncent une pression destinée à inverser la responsabilité du blocage. Les récits diplomatiques soulignent la défiance accumulée et les contacts indirects. Le clivage est marqué sur la crédibilité de l’initiative, sans confondre proposition écrite, discussions engagées et résultat diplomatique acquis.",
+    "id": 641,
+    "endAt": null,
+    "created_at": "2026-12-28T22:09:24.513Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
+    "review_import_id": "review-2026-12-28-iran-etats-unis-negociations"
+  },
+  {
+    "startAt": "2026-12-28",
+    "category": "economie",
+    "editorialStatus": "published",
+    "title": "Bercy confie à quatre économistes une mission sur les réformes étrangères transposables en France",
+    "slug": "bercy-reformes-etranger-decembre-2026",
+    "summary": "Les ministres de l’Économie et des Comptes publics confient à quatre économistes une mission d’analyse des réformes conduites à l’étranger et de leur éventuelle transposition en France. Le rapport est attendu en février 2027, dans un contexte de tensions budgétaires. Cette commande d’expertise ne constitue ni une sélection définitive des mesures ni leur adoption par le Parlement.",
+    "angleNote": "Le cadrage gouvernemental valorise la comparaison internationale et le redressement des comptes ; les récits économiques interrogent les marges de réforme et le calendrier présidentiel. Les publications convergent sur la mission annoncée. Le corpus ne permet pas encore de décrire un clivage collectif sur des recommandations qui restent à produire ni de les présenter comme un programme arrêté.",
+    "id": 642,
+    "endAt": null,
+    "created_at": "2026-12-28T22:09:24.513Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
+    "review_import_id": "review-2026-12-28-bercy-reformes-etranger"
+  },
+  {
+    "startAt": "2026-12-27",
+    "category": "societe",
+    "editorialStatus": "published",
+    "title": "En Californie, six personnes hospitalisées après une fusillade dans un temple sikh",
+    "slug": "temple-sikh-californie-decembre-2026",
+    "summary": "Une fusillade survient le 27 décembre dans un temple sikh de French Camp, en Californie, alors que des familles sont réunies. Six personnes sont hospitalisées et un suspect est interpellé, selon les autorités locales. Le shérif évoque un acte ciblé, sans établir publiquement son mobile à ce stade. L’enquête ne permet pas encore de conclure à une motivation religieuse ou politique.",
+    "angleNote": "Les récits judiciaires suivent l’enquête et la sécurité des personnes présentes ; le cadrage explicatif présente la communauté sikhe et ses lieux de culte. Les messages politiques rapportés expriment leur solidarité. Le corpus ne documente pas d’opposition collective et ne permet pas de transformer le caractère ciblé évoqué par les autorités en qualification définitive de crime de haine.",
+    "id": 643,
+    "endAt": null,
+    "created_at": "2026-12-28T22:09:24.513Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
+    "review_import_id": "review-2026-12-28-temple-sikh-californie"
+  },
+  {
+    "startAt": "2026-12-28",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "Le Japon annonce l’exécution de deux condamnés à mort",
+    "slug": "japon-executions-decembre-decembre-2026",
+    "summary": "Le ministère japonais de la Justice annonce le 28 décembre l’exécution par pendaison de deux condamnés à mort. L’un avait été reconnu coupable du meurtre de dix-neuf personnes handicapées en 2016, l’autre d’un meurtre commis lors d’un vol. Ces exécutions relancent les interrogations sur le maintien de la peine capitale et les conditions de son application dans l’archipel.",
+    "angleNote": "Le discours ministériel met en avant une décision prise après examen ; les récits internationaux rappellent les critiques de la peine de mort et le contexte d’opinion japonais. Le désaccord porte sur la légitimité et les modalités de la sanction. Les soutiens majoritaires rapportés ne signifient pas une unanimité de la population, ni l’absence d’opposition abolitionniste.",
+    "id": 644,
+    "endAt": null,
+    "created_at": "2026-12-28T22:09:24.513Z",
+    "updatedAt": "2026-12-28T22:09:24.513Z",
+    "review_import_id": "review-2026-12-28-japon-executions-decembre"
   }
 ]
