@@ -105,7 +105,7 @@
     "startAt": "2026-10-23T00:00:00.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-28T22:09:24.513Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
     "review_import_id": "review-2026-11-15-trappes",
     "category": "justice",
     "editorialStatus": "published"
@@ -133,7 +133,7 @@
     "startAt": "2026-11-09T00:00:00.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-27T22:08:03.154Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
     "review_import_id": "review-2026-11-15-riner-presidentielle",
     "category": "politique",
     "editorialStatus": "published"
@@ -209,15 +209,15 @@
     "editorialStatus": "published"
   },
   {
-    "title": "Mobilisation lycéenne : exclusions et projet de réforme des conseils de discipline",
+    "title": "Un décret permet aux académies d’engager des procédures disciplinaires dans les lycées",
     "slug": "mobilisations-vie-chere-14-17-novembre-2026",
-    "summary": "Le 16 décembre, le ministère prépare une réforme du cadre des conseils de discipline, qui doit être examinée le lendemain. Des syndicats la critiquent, tandis que de nouvelles exclusions sont rapportées, dont celle de Hamet à Vitry-sur-Seine. Cette séquence suit la suspension judiciaire d’un arrêté sur les rassemblements ; les sanctions individuelles et cette ordonnance restent des décisions distinctes.",
-    "angleNote": "Les autorités mettent en avant la réponse aux troubles et l’organisation disciplinaire. Les organisations mobilisées, la presse sociale et des élus contestent les exclusions et les pressions sur les militants. Le clivage est marqué sur l’ordre scolaire et la liberté de mobilisation, sans assimiler tous les élèves aux violences ni toutes les procédures à une même décision de justice.",
+    "summary": "Les publications du 29 décembre décrivent un décret autorisant les directeurs académiques à engager une procédure disciplinaire contre des lycéens sans dépendre de l’initiative du proviseur. Le texte intervient après les mobilisations et dégradations de l’automne. Des syndicats le contestent ; la nouvelle compétence ne signifie pas une sanction automatique ni la suppression de toute procédure contradictoire.",
+    "angleNote": "Les autorités défendent la capacité d’agir face aux troubles. Des syndicats enseignants et la presse sociale dénoncent une centralisation et des risques pour les élèves mobilisés. Le clivage est marqué sur l’ordre scolaire et les garanties disciplinaires, sans assimiler toute mobilisation à des violences ni confondre cette réforme nationale avec le contentieux distinct des aides régionales.",
     "id": 17,
     "startAt": "2026-11-08T08:37:24.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
     "review_import_id": "review-2026-11-15-mobilisation-novembre",
     "category": "social",
     "editorialStatus": "published"
@@ -459,7 +459,7 @@
     "startAt": "2026-11-09T08:12:23.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-28T22:09:24.513Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
     "review_import_id": "review-2026-11-15-nvidia-huang",
     "category": "economie",
     "editorialStatus": "published"
@@ -2225,7 +2225,7 @@
     "startAt": "2026-11-25T15:00:45.000Z",
     "endAt": null,
     "created_at": "2026-11-27T02:28:50.757Z",
-    "updatedAt": "2026-12-28T22:09:24.513Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
     "review_import_id": "review-2026-11-27-prix-paracetamol"
   },
   {
@@ -2351,7 +2351,7 @@
     "id": 169,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-12-27T22:08:03.154Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
     "review_import_id": "review-2026-11-30-canon-biarritz"
   },
   {
@@ -2372,14 +2372,14 @@
     "startAt": "2026-11-29T00:00:00.000Z",
     "category": "international",
     "editorialStatus": "published",
-    "title": "Espagne : le PP et Vox obtiennent ensemble une majorité, les négociations s’ouvrent",
+    "title": "En Espagne, Feijóo est chargé de former un gouvernement avant une investiture attendue en janvier",
     "slug": "legislatives-espagne-novembre-2026",
-    "summary": "Aux législatives espagnoles du 29 novembre, le Parti populaire arrive en tête et dispose avec Vox de plus de la moitié des sièges. Pedro Sánchez annonce son départ de la direction socialiste après la défaite. Alberto Núñez Feijóo doit encore négocier une majorité et un gouvernement : les résultats électoraux ne valent pas accord de coalition déjà conclu.",
-    "angleNote": "À droite et à l’extrême droite, des réactions saluent une alternance et une possible alliance. Les voix de gauche y voient une normalisation de Vox et un avertissement pour la France. La presse examine aussi les exigences de négociation. Le clivage est fort sur l’entrée de l’extrême droite au pouvoir, au-delà du seul bilan du gouvernement sortant.",
+    "summary": "Le roi Felipe VI charge le 29 décembre Alberto Núñez Feijóo de former un gouvernement après la victoire du Parti populaire aux législatives. Le débat d’investiture est fixé aux 12 et 13 janvier et l’appui de Vox est nécessaire à sa majorité. Cette désignation ouvre une étape institutionnelle ; elle ne vaut pas encore vote d’investiture réussi ni accord définitif sur toutes les modalités de coalition.",
+    "angleNote": "La droite et l’extrême droite négocient les conditions de leur majorité ; les récits de gauche interrogent la normalisation de Vox et les concessions possibles. La presse institutionnelle précise le calendrier et les contraintes parlementaires. Le clivage demeure fort sur les alliances, sans transformer le résultat électoral ou le choix du roi en gouvernement déjà investi.",
     "id": 171,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-12-27T01:58:42.284Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
     "review_import_id": "review-2026-11-30-legislatives-espagne"
   },
   {
@@ -2862,14 +2862,14 @@
     "startAt": "2026-12-01T00:00:00.000Z",
     "category": "international",
     "editorialStatus": "published",
-    "title": "Frappes russes en Ukraine : civils, opéra et représentations diplomatiques touchés",
+    "title": "De nouvelles frappes russes meurtrières touchent Zaporijjia et Soumy entre les fêtes",
     "slug": "frappes-ukraine-decembre-2026",
-    "summary": "Du 1er au 3 décembre, des frappes russes meurtrières touchent Kiev et d’autres villes ukrainiennes. L’ambassade allemande et l’Opéra national sont endommagés ; un musicien est tué. Berlin convoque l’ambassadeur russe. Les bilans évoluent selon les journées et les lieux et ne doivent pas être additionnés sans précaution.",
-    "angleNote": "La presse et les reportages télévisés convergent sur les victimes civiles, mais alternent entre récit du quotidien et risque d’escalade avec les alliés de Kiev. Des responsables pro-ukrainiens y voient une menace européenne directe. Le désaccord porte surtout sur la réponse militaire et diplomatique, sans opposition documentée sur chaque frappe.",
+    "summary": "Le 29 décembre, les autorités ukrainiennes annoncent au moins cinq morts dans des frappes sur Zaporijjia ; d’autres victimes sont rapportées à Soumy. Les récits décrivent aussi les conséquences des attaques sur les services et lieux civils. Les bilans restent attribués, datés et localisés ; ils ne sont pas additionnés sans précaution aux victimes d’attaques différentes des jours précédents.",
+    "angleNote": "Les récits de terrain privilégient les victimes et les infrastructures touchées. Les réactions européennes dénoncent l’intensification des attaques, en contraste avec les annonces de trêve et d’échange. Le clivage porte sur les responsabilités et le respect des engagements, sans transformer chaque bilan local en total indépendant confirmé ni confondre dommages observés et intentions militaires démontrées.",
     "id": 206,
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-28T22:09:24.513Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
     "review_import_id": "review-2026-12-04-frappes-ukraine"
   },
   {
@@ -2883,7 +2883,7 @@
     "startAt": "2026-12-01T03:39:09.000Z",
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-28T22:09:24.513Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
     "review_import_id": "review-2026-12-04-bilan-macron"
   },
   {
@@ -3687,15 +3687,15 @@
   {
     "category": "environnement",
     "editorialStatus": "published",
-    "title": "Centres de données : Plaine Commune suspend les nouvelles installations, les tensions énergétiques persistent",
+    "title": "En France, les projets de centres de données contestés sur l’énergie, l’eau et l’aménagement",
     "slug": "datacenters-decembre-2026",
-    "summary": "Le 16 décembre, les publications rapportent le moratoire voté par Plaine Commune sur les nouvelles installations de centres de données dans ses huit communes. D’autres projets continuent de susciter des interrogations sur l’électricité, l’eau et l’usage des sols. Cette suspension locale ne constitue ni une interdiction nationale ni la fermeture des infrastructures déjà présentes.",
-    "angleNote": "Les élus locaux et la presse écologique interrogent l’accès aux ressources et l’équilibre territorial. Les récits économiques et spécialisés mettent en avant la course aux capacités numériques et les besoins de souveraineté. Le clivage concerne les conditions de développement des infrastructures, sans assimiler toutes les communes ou tous les projets à une même situation.",
+    "summary": "Après le moratoire de Plaine Commune, les publications de fin décembre décrivent des contestations de centres de données en Île-de-France et à Marseille. France Nature Environnement met en cause la multiplication des projets et leurs besoins en ressources. Les décisions locales et les mobilisations restent distinctes : un gel municipal ne constitue pas une interdiction nationale de tous les centres.",
+    "angleNote": "Les porteurs de projets et le discours numérique valorisent les capacités et l’investissement ; les associations environnementales interrogent l’énergie, l’eau et les choix d’aménagement. Les récits locaux montrent des situations différentes. Le clivage est documenté sur les usages des ressources, sans attribuer une position uniforme à tous les habitants ni confondre projet annoncé et équipement construit.",
     "id": 265,
     "startAt": "2026-12-03T07:53:11.000Z",
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-19T21:10:38.700Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
     "review_import_id": "review-2026-12-04-datacenters"
   },
   {
@@ -4269,7 +4269,7 @@
     "id": 306,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-25T21:18:08.039Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
     "review_import_id": "review-2026-12-06-lepen-candidature"
   },
   {
@@ -4339,7 +4339,7 @@
     "id": 311,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-28T22:09:24.513Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
     "review_import_id": "review-2026-12-06-lisnard-campagne"
   },
   {
@@ -4549,7 +4549,7 @@
     "id": 326,
     "endAt": null,
     "created_at": "2026-12-07T21:19:11.991Z",
-    "updatedAt": "2026-12-25T21:18:08.039Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
     "review_import_id": "review-2026-12-07-saxe-anhalt"
   },
   {
@@ -5550,14 +5550,14 @@
     "startAt": "2026-12-11",
     "category": "international",
     "editorialStatus": "published",
-    "title": "En Ukraine, les bombardements reprennent après la fin de la trêve de Noël",
+    "title": "Une trêve de Nouvel An et un échange de prisonniers sont annoncés entre l’Ukraine et la Russie",
     "slug": "cessez-feu-ukraine-decembre-2026",
-    "summary": "Après l’expiration de la trêve de Noël, des frappes russes touchent notamment Kiev et Zaporijjia dans la nuit du 25 au 26 décembre. Des morts, des blessés et des coupures de chauffage sont rapportés par les autorités locales. Volodymyr Zelensky appelle à la désescalade et alerte sur d’autres attaques possibles. La reprise des bombardements est distinguée des avertissements sur des opérations futures.",
-    "angleNote": "Les reportages privilégient les conséquences pour les civils et le contraste entre l’accalmie et le retour des frappes. Les communications des belligérants continuent de s’opposer sur le respect des accords. Le clivage est marqué sur les responsabilités, sans faire d’une proposition de désescalade la preuve d’une nouvelle trêve conclue ni confondre tous les bilans locaux.",
+    "summary": "Après la reprise des frappes entre les fêtes, les parties et Donald Trump annoncent le 29 décembre un échange de prisonniers pour les 30 et 31, dans le cadre d’une trêve de Nouvel An. Les publications évoquent jusqu’à 1 400 personnes au total. L’accord sur les listes et l’échéance annoncée ne prouvent pas que tous les transferts ont eu lieu ni que les combats ont déjà cessé sur tout le front.",
+    "angleNote": "Les discours diplomatiques valorisent la médiation et la perspective de retrouvailles. Les récits de terrain soulignent la poursuite des frappes entre les trêves et la défiance sur leur respect. Le contraste porte sur l’écart entre annonces et effets constatés, sans confondre sept cents prisonniers par camp avec un total identique ni présenter l’échange comme une paix durable acquise.",
     "id": 398,
     "endAt": null,
     "created_at": "2026-12-11T21:12:21.445Z",
-    "updatedAt": "2026-12-27T22:08:03.154Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
     "review_import_id": "review-2026-12-11-cessez-feu-ukraine"
   },
   {
@@ -5893,7 +5893,7 @@
     "id": 422,
     "endAt": null,
     "created_at": "2026-12-12T21:19:11.039Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
     "review_import_id": "review-2026-12-12-dpe-reclassements"
   },
   {
@@ -6467,7 +6467,7 @@
     "id": 463,
     "endAt": null,
     "created_at": "2026-12-15T21:08:21.078Z",
-    "updatedAt": "2026-12-28T22:09:24.513Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
     "review_import_id": "review-2026-12-15-ovh-greve"
   },
   {
@@ -6516,14 +6516,14 @@
     "startAt": "2026-12-16",
     "category": "justice",
     "editorialStatus": "published",
-    "title": "Une remise en liberté après un délai judiciaire dépassé provoque une inspection administrative",
+    "title": "Mouez Kattoursi disparaît après sa remise en liberté liée à un délai judiciaire dépassé",
     "slug": "liberation-erreur-calendrier-decembre-2026",
-    "summary": "Les publications du 16 décembre révèlent la remise en liberté d’un homme condamné pour trafic de stupéfiants et ayant fait appel, après une décision rendue hors délai sur sa détention. Il est placé sous bracelet électronique et assigné à résidence, selon les récits consultés. Le ministre de la Justice demande une inspection ; la mesure ne vaut ni acquittement ni disparition des contraintes judiciaires.",
-    "angleNote": "Les récits sécuritaires insistent sur la gravité du profil et le dysfonctionnement. Les explications juridiques rappellent que les délais encadrent la détention et que la libération résulte ici de leur application. Le contraste porte sur l’efficacité judiciaire et ses garanties, sans présenter la personne comme libre de toute obligation ou déjà définitivement jugée en appel.",
+    "summary": "Mouez Kattoursi, remis en liberté surveillée en décembre après une décision de justice hors délai, ne respecte plus son assignation et est recherché. Les publications du 29 rapportent sa disparition malgré un bracelet électronique et un mandat d’arrêt. La remise en liberté initiale n’était pas un acquittement ; les défaillances de procédure et la fuite font l’objet de vérifications distinctes.",
+    "angleNote": "Les récits sécuritaires soulignent la dangerosité du profil et les conséquences du dysfonctionnement. Les explications judiciaires rappellent les délais de détention, les moyens de suivi et les outils d’alerte. Le clivage porte sur l’efficacité et les garanties de la justice, sans réduire la situation à une libération sans conditions ni imputer à tous les magistrats une faute identique.",
     "id": 467,
     "endAt": null,
     "created_at": "2026-12-16T21:13:27.446Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
     "review_import_id": "review-2026-12-16-liberation-erreur-calendrier"
   },
   {
@@ -7048,14 +7048,14 @@
     "startAt": "2026-12-18",
     "category": "economie",
     "editorialStatus": "published",
-    "title": "Le BHV ferme ses portes : salariés et clients racontent la fin du magasin parisien",
+    "title": "Après la fermeture du BHV, son président doit être jugé pour travail dissimulé en 2027",
     "slug": "bhv-reprise-liquidation-decembre-2026",
-    "summary": "Le BHV Marais ferme le 27 décembre après cent soixante-dix ans d’activité, au terme de difficultés financières et de l’échec des dernières pistes de reprise. Des salariés et clients témoignent de leur tristesse ; les récits signalent aussi des incidents lors de cette dernière journée. La fermeture commerciale reste distinguée de l’issue des procédures judiciaires et du sort individuel des équipes.",
-    "angleNote": "Les récits sociaux mettent en avant l’emploi et la colère des salariés ; le cadrage patrimonial souligne la disparition d’une institution parisienne. Des commentaires politiques interrogent les choix commerciaux et les responsabilités. Les publications convergent sur le choc de la fermeture, sans réduire ses causes à un acteur unique ni confondre critique de gestion et conclusion judiciaire.",
+    "summary": "Après la fermeture du BHV le 27 décembre, les publications du 29 annoncent que son président et sa société seront jugés pour travail dissimulé le 20 septembre 2027. Les poursuites concernent notamment des déclarations préalables à l’embauche. Ce volet s’ajoute à la crise sociale et commerciale, sans constituer une condamnation ni établir à lui seul les causes de la fermeture.",
+    "angleNote": "Les récits sociaux mettent en avant l’emploi et l’avenir des salariés ; le suivi judiciaire examine des obligations d’employeur distinctes de la liquidation. Les commentaires sur la gestion relient ces séquences, sans pouvoir les confondre. Le contraste porte sur les responsabilités économiques et juridiques, avec une culpabilité qui reste à examiner devant le tribunal.",
     "id": 505,
     "endAt": null,
     "created_at": "2026-12-18T21:11:12.007Z",
-    "updatedAt": "2026-12-28T22:09:24.513Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
     "review_import_id": "review-2026-12-18-bhv-reprise-liquidation"
   },
   {
@@ -7090,14 +7090,14 @@
     "startAt": "2026-12-17",
     "category": "international",
     "editorialStatus": "published",
-    "title": "Les États-Unis frappent Cuba, Washington revendique un succès et les condamnations se multiplient",
+    "title": "À l’ONU, les frappes américaines sur Cuba suscitent des appels à la retenue et des accusations opposées",
     "slug": "cuba-operation-americaine-decembre-2026",
-    "summary": "Les États-Unis mènent des frappes contre des installations à Cuba le 28 décembre. Donald Trump revendique un succès militaire, invoque un programme de drones et laisse ouverte la possibilité d’autres opérations. La Havane dénonce une agression et affirme son droit à se défendre. Les justifications américaines restent attribuées ; elles ne constituent pas une preuve indépendante de la menace invoquée.",
-    "angleNote": "Les réactions françaises documentées, à gauche comme à droite, convergent dans la condamnation au nom de la souveraineté et du droit international. Washington défend une opération de sécurité ; les autorités cubaines dénoncent une agression, tandis qu’une partie des exilés à Miami la célèbre. Le clivage est fort sur l’usage de la force, sans résumer toute la diaspora ou la population cubaine à un camp.",
+    "summary": "Le Conseil de sécurité de l’ONU se réunit le 29 décembre après les frappes américaines sur Cuba. Washington invoque une menace militaire ; La Havane demande d’empêcher une nouvelle attaque et plusieurs pays appellent à la retenue. Des ONG rapportent aussi des arrestations d’opposants sur l’île. Ces débats et signalements restent distingués d’une condamnation formellement adoptée par le Conseil.",
+    "angleNote": "La condamnation de l’usage de la force rassemble plusieurs camps français, mais leur rapport au régime cubain les oppose : une partie de la gauche défend l’anti-impérialisme, tandis que des voix du centre et de droite critiquent les soutiens à La Havane. À l’international, Washington invoque la sécurité et ses critiques la souveraineté. Le clivage est fort, sans opinion cubaine ou diaspora uniformes.",
     "id": 508,
     "endAt": null,
     "created_at": "2026-12-18T21:11:12.007Z",
-    "updatedAt": "2026-12-28T22:09:24.513Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
     "review_import_id": "review-2026-12-18-cuba-operation-americaine"
   },
   {
@@ -7489,7 +7489,7 @@
     "id": 536,
     "endAt": null,
     "created_at": "2026-12-20T21:14:03.683Z",
-    "updatedAt": "2026-12-25T21:18:08.039Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
     "review_import_id": "review-2026-12-20-mers-cas-chine"
   },
   {
@@ -7853,7 +7853,7 @@
     "id": 562,
     "endAt": null,
     "created_at": "2026-12-21T21:10:36.531Z",
-    "updatedAt": "2026-12-21T21:10:36.531Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
     "review_import_id": "review-2026-12-21-agents-ia-mariage"
   },
   {
@@ -8203,7 +8203,7 @@
     "id": 588,
     "endAt": null,
     "created_at": "2026-12-23T01:16:27.080Z",
-    "updatedAt": "2026-12-28T22:09:24.513Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
     "review_import_id": "review-2026-12-22-crans-montana-enquete"
   },
   {
@@ -8259,21 +8259,21 @@
     "id": 592,
     "endAt": null,
     "created_at": "2026-12-25T21:18:08.039Z",
-    "updatedAt": "2026-12-27T01:58:42.284Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
     "review_import_id": "review-2026-12-25-pantin-infanticide"
   },
   {
     "startAt": "2026-12-23",
     "category": "international",
     "editorialStatus": "published",
-    "title": "Sheikh Hasina ne rentre pas au Bangladesh malgré l’annonce de son retour",
+    "title": "Le retour avorté de Sheikh Hasina ravive les tensions diplomatiques entre le Bangladesh et l’Inde",
     "slug": "bangladesh-hasina-retour-decembre-2026",
-    "summary": "Le retour de Sheikh Hasina au Bangladesh, annoncé pour le 28 décembre après plusieurs reports, n’a pas lieu. Les publications rapportent qu’elle est refoulée à la frontière indienne. Exilée en Inde et condamnée à mort par contumace dans son pays, l’ancienne Première ministre reste au centre des tensions politiques. L’annonce de retour est distinguée de son passage effectif de la frontière.",
-    "angleNote": "Les partisans de l’ancienne dirigeante valorisent sa capacité de mobilisation ; les récits judiciaires rappellent sa condamnation et les violences de la répression passée. Les analyses politiques soulignent un retour médiatique malgré l’échec du déplacement. Le désaccord reste marqué sur sa légitimité, sans confondre soutien annoncé, foule présente et réintégration effective au pouvoir.",
+    "summary": "Après l’échec du retour annoncé de Sheikh Hasina au Bangladesh le 28 décembre, Dacca accuse l’Inde d’avoir facilité sa venue à la frontière. New Delhi dément et invoque des précautions de protection sur son territoire. Les déclarations de son entourage prolongent la controverse. Ces accusations diplomatiques ne démontrent ni un retour effectif dans son pays ni une responsabilité indienne définitivement établie.",
+    "angleNote": "Le gouvernement bangladais dénonce une ingérence ; les autorités indiennes défendent leur conduite et les proches de l’ancienne dirigeante contestent la marginalisation de son parti. Les analyses relient ces échanges aux divisions politiques internes. Le clivage est marqué sur sa légitimité et la souveraineté, sans réduire tous les habitants des deux pays aux positions de leurs responsables.",
     "id": 593,
     "endAt": null,
     "created_at": "2026-12-25T21:18:08.039Z",
-    "updatedAt": "2026-12-28T22:09:24.513Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
     "review_import_id": "review-2026-12-25-bangladesh-hasina-retour"
   },
   {
@@ -8301,7 +8301,7 @@
     "id": 595,
     "endAt": null,
     "created_at": "2026-12-25T21:18:08.039Z",
-    "updatedAt": "2026-12-28T22:09:24.513Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
     "review_import_id": "review-2026-12-25-finlande-engin-abattu"
   },
   {
@@ -8371,7 +8371,7 @@
     "id": 600,
     "endAt": null,
     "created_at": "2026-12-25T21:18:08.039Z",
-    "updatedAt": "2026-12-27T22:08:03.154Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
     "review_import_id": "review-2026-12-25-grippe-hopitaux-hiver"
   },
   {
@@ -8441,7 +8441,7 @@
     "id": 605,
     "endAt": null,
     "created_at": "2026-12-25T21:18:08.039Z",
-    "updatedAt": "2026-12-28T22:09:24.513Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
     "review_import_id": "review-2026-12-25-aop-fromages-loi-americaine"
   },
   {
@@ -8483,7 +8483,7 @@
     "id": 608,
     "endAt": null,
     "created_at": "2026-12-25T21:18:08.039Z",
-    "updatedAt": "2026-12-28T22:09:24.513Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
     "review_import_id": "review-2026-12-25-amendes-telepaiement-cyberattaque"
   },
   {
@@ -8707,7 +8707,7 @@
     "id": 624,
     "endAt": null,
     "created_at": "2026-12-27T01:58:42.284Z",
-    "updatedAt": "2026-12-28T22:09:24.513Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
     "review_import_id": "review-2026-12-26-hollande-video-voeux"
   },
   {
@@ -8833,7 +8833,7 @@
     "id": 633,
     "endAt": null,
     "created_at": "2026-12-28T22:09:24.513Z",
-    "updatedAt": "2026-12-28T22:09:24.513Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
     "review_import_id": "review-2026-12-28-fisc-cadastre-donnees"
   },
   {
@@ -8847,21 +8847,21 @@
     "id": 634,
     "endAt": null,
     "created_at": "2026-12-28T22:09:24.513Z",
-    "updatedAt": "2026-12-28T22:09:24.513Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
     "review_import_id": "review-2026-12-28-aides-logement-etudiants-fiscalite"
   },
   {
     "startAt": "2026-12-27",
     "category": "societe",
     "editorialStatus": "published",
-    "title": "Après la mort d’une fillette à La Grande-Motte, le contrôle des manèges en question",
+    "title": "À La Grande-Motte, trois personnes mises en examen après la mort d’une fillette dans un manège",
     "slug": "grande-motte-manege-securite-decembre-2026",
-    "summary": "Une fillette meurt le 27 décembre après un accident de manège au marché de Noël de La Grande-Motte. Une enquête pour homicide involontaire est ouverte et des gardes à vue sont annoncées. Les reportages du lendemain interrogent les contrôles et les dispositifs de sécurité. Les circonstances techniques restent à établir ; l’ouverture de l’enquête ne vaut pas condamnation des exploitants.",
-    "angleNote": "Les témoignages locaux décrivent le choc et les craintes des familles ; les explications techniques et réglementaires portent sur la fréquence des contrôles et les obligations des exploitants. Le corpus converge sur la nécessité de comprendre le drame. Il ne documente pas encore de confrontation collective sur une réforme précise ni une défaillance identique de toutes les fêtes foraines.",
+    "summary": "Le 29 décembre, trois personnes sont mises en examen pour homicide involontaire après la mort d’une fillette dans un accident de manège à La Grande-Motte, le 27. Deux adultes sont placés sous contrôle judiciaire ; une employée mineure est aussi concernée par la procédure. Ces actes judiciaires ne constituent pas une condamnation ni une expertise définitive de la cause technique de l’accident.",
+    "angleNote": "Les récits judiciaires précisent les poursuites et les mesures de contrôle ; les reportages locaux interrogent toujours la sécurité des attractions et l’expérience des familles. Les publications convergent sur l’avancée de l’enquête. Le corpus ne permet ni de présumer la culpabilité des exploitants ni de transformer un accident documenté en défaillance identique de tous les manèges.",
     "id": 635,
     "endAt": null,
     "created_at": "2026-12-28T22:09:24.513Z",
-    "updatedAt": "2026-12-28T22:09:24.513Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
     "review_import_id": "review-2026-12-28-grande-motte-manege-securite"
   },
   {
@@ -8945,7 +8945,7 @@
     "id": 641,
     "endAt": null,
     "created_at": "2026-12-28T22:09:24.513Z",
-    "updatedAt": "2026-12-28T22:09:24.513Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
     "review_import_id": "review-2026-12-28-iran-etats-unis-negociations"
   },
   {
@@ -8989,5 +8989,201 @@
     "created_at": "2026-12-28T22:09:24.513Z",
     "updatedAt": "2026-12-28T22:09:24.513Z",
     "review_import_id": "review-2026-12-28-japon-executions-decembre"
+  },
+  {
+    "startAt": "2026-12-28",
+    "category": "social",
+    "editorialStatus": "published",
+    "title": "Une panne de TGV Paris-Toulon provoque une nuit d’attente et des perturbations dans le Sud-Est",
+    "slug": "sncf-panne-sud-est-decembre-2026",
+    "summary": "Une panne sur un TGV Paris-Toulon le 28 décembre immobilise des voyageurs pendant la nuit et perturbe encore le réseau Sud-Est le lendemain. Les passagers changent de rame et certains arrivent avec près de huit heures de retard. La SNCF annonce un remboursement exceptionnel. L’incident et ses conséquences sont distingués d’un arrêt de toutes les circulations ou d’une cause définitivement expertisée.",
+    "angleNote": "Les témoignages de voyageurs mettent en avant l’attente, l’information et les conditions de prise en charge. La communication ferroviaire décrit les contraintes techniques, les détournements et l’indemnisation. Le contraste porte sur la continuité du service et l’expérience des usagers, sans permettre d’attribuer une responsabilité technique définitive ni de généraliser la panne à tout le réseau.",
+    "id": 645,
+    "endAt": null,
+    "created_at": "2026-12-29T22:09:51.280Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
+    "review_import_id": "review-2026-12-29-sncf-panne-sud-est"
+  },
+  {
+    "startAt": "2026-12-29",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "Un réseau soupçonné d’exploitation sexuelle démantelé entre l’Europe et la Colombie",
+    "slug": "reseau-prostitution-international-decembre-2026",
+    "summary": "La police espagnole annonce le 29 décembre quatorze interpellations en Espagne, en France et en Colombie dans une enquête sur un réseau soupçonné d’exploitation sexuelle. Au moins cinquante femmes sont identifiées comme victimes présumées, selon le communiqué. Les faits décrits relèvent de la traite et de la contrainte alléguées ; les arrestations ne constituent pas des condamnations.",
+    "angleNote": "Les récits judiciaires suivent la coopération policière et les interpellations ; le cadrage social décrit le recrutement et l’exploitation présumée des femmes. Les publications convergent sur l’annonce des autorités, à partir de sources largement communes. Le corpus ne permet pas de conclure à la culpabilité de chaque personne arrêtée ni d’assimiler toute migration à un réseau criminel.",
+    "id": 646,
+    "endAt": null,
+    "created_at": "2026-12-29T22:09:51.280Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
+    "review_import_id": "review-2026-12-29-reseau-prostitution-international"
+  },
+  {
+    "startAt": "2026-12-29",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "L’intronisation d’un jeune chef bouddhiste en Mongolie ravive les tensions avec Pékin",
+    "slug": "mongolie-chef-bouddhiste-decembre-2026",
+    "summary": "Un garçon de 11 ans est intronisé le 29 décembre à Oulan-Bator comme chef spirituel du bouddhisme mongol, après sa reconnaissance par le dalaï-lama. Les publications replacent cette cérémonie dans les tensions entre la Chine et les autorités religieuses tibétaines. Le statut spirituel de l’enfant ne lui confère pas la direction politique du pays et ne constitue pas une rupture diplomatique déjà actée.",
+    "angleNote": "Les récits religieux soulignent la transmission d’une lignée ; les analyses diplomatiques examinent l’influence de Pékin et la place du dalaï-lama dans les reconnaissances spirituelles. La convergence porte sur la sensibilité politique de la cérémonie. Le corpus ne permet pas de confondre risque de tension, réaction officielle constatée et opposition de tous les fidèles ou habitants chinois.",
+    "id": 647,
+    "endAt": null,
+    "created_at": "2026-12-29T22:09:51.280Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
+    "review_import_id": "review-2026-12-29-mongolie-chef-bouddhiste"
+  },
+  {
+    "startAt": "2026-12-24",
+    "category": "societe",
+    "editorialStatus": "published",
+    "title": "Google annonce le vol de copies du code de deux modèles Gemini dans un environnement de test",
+    "slug": "google-gemini-piratage-decembre-2026",
+    "summary": "Google annonce le 29 décembre une intrusion survenue les 24 et 25 dans un environnement de test hébergeant des modèles Gemini. L’entreprise indique que des copies du code de deux modèles ont été dérobées et que l’accès a été bloqué. Ces informations décrivent le périmètre qu’elle communique ; elles ne démontrent pas une compromission de tous les services ou des données de tous les utilisateurs.",
+    "angleNote": "Les récits technologiques détaillent le périmètre et les mesures annoncées ; le cadrage généraliste insiste sur la vulnérabilité d’un géant de l’IA. Les publications convergent sur l’incident déclaré, en dépendant largement de la communication de Google. Le corpus ne fournit pas un audit indépendant complet et ne permet pas d’assimiler code dérobé, données clients et fonctionnement de tous les modèles.",
+    "id": 648,
+    "endAt": null,
+    "created_at": "2026-12-29T22:09:51.280Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
+    "review_import_id": "review-2026-12-29-google-gemini-piratage"
+  },
+  {
+    "startAt": "2026-12-29",
+    "category": "politique",
+    "editorialStatus": "published",
+    "title": "Le Congrès américain annonce des auditions de dirigeants de l’IA pour le 9 février",
+    "slug": "ia-congres-auditions-decembre-2026",
+    "summary": "Un parlementaire américain annonce le 29 décembre que les dirigeants de grandes entreprises de l’intelligence artificielle seront entendus au Congrès le 9 février. Les échanges doivent porter sur la régulation et la responsabilité des industriels. La programmation de ces auditions ne constitue ni une loi adoptée ni la preuve d’un accord entre élus et entreprises sur les règles à instaurer.",
+    "angleNote": "Le discours parlementaire met en avant la nécessité de règles et de responsabilités ; les récits technologiques soulignent le poids des entreprises appelées à témoigner. Les publications convergent sur le rendez-vous annoncé, sans établir encore leurs positions détaillées. Le corpus ne permet pas de présenter une audition à venir comme un compromis déjà conclu ou une sanction décidée.",
+    "id": 649,
+    "endAt": null,
+    "created_at": "2026-12-29T22:09:51.280Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
+    "review_import_id": "review-2026-12-29-ia-congres-auditions"
+  },
+  {
+    "startAt": "2026-12-29",
+    "category": "social",
+    "editorialStatus": "published",
+    "title": "Un décret officialise une plateforme d’information et de suivi pour les malades du Covid long",
+    "slug": "covid-long-plateforme-decembre-2026",
+    "summary": "Un décret publié le 29 décembre prévoit une plateforme gratuite de référencement et de prise en charge des personnes présentant des symptômes persistants après le Covid. La mesure met en œuvre un dispositif prévu par la loi de 2022 et doit faciliter l’information et le suivi. L’officialisation du cadre ne garantit pas, à elle seule, une consultation ou un traitement immédiat pour chaque patient.",
+    "angleNote": "Les récits sanitaires mettent en avant la reconnaissance et l’orientation des patients ; la presse généraliste souligne le délai écoulé depuis la loi. Les publications convergent sur l’intérêt d’un meilleur suivi, sans documenter une opposition collective au dispositif. L’annonce administrative reste distinguée de son fonctionnement effectif et des résultats futurs sur l’accès aux soins.",
+    "id": 650,
+    "endAt": null,
+    "created_at": "2026-12-29T22:09:51.280Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
+    "review_import_id": "review-2026-12-29-covid-long-plateforme"
+  },
+  {
+    "startAt": "2026-12-24",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "À Erstein, des menaces racistes contre un habitant entraînent une saisine de la justice",
+    "slug": "erstein-menaces-racistes-decembre-2026",
+    "summary": "Un habitant d’Erstein reçoit le 24 décembre une lettre anonyme raciste lui ordonnant de quitter la commune, après de précédentes inscriptions sur son domicile. Les publications du 29 rapportent que la ministre chargée de la lutte contre les discriminations saisit la justice. Le caractère raciste des messages est documenté ; l’identité et les responsabilités de leurs auteurs restent à établir.",
+    "angleNote": "Les récits de terrain soulignent la répétition des menaces et les conséquences pour la famille. Le cadrage institutionnel met en avant la réaction ministérielle et la réponse judiciaire. Les publications convergent sur la gravité des faits, sans documenter un désaccord collectif sur leur condamnation ni permettre d’attribuer ces messages anonymes à toute une commune ou à un camp politique.",
+    "id": 651,
+    "endAt": null,
+    "created_at": "2026-12-29T22:09:51.280Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
+    "review_import_id": "review-2026-12-29-erstein-menaces-racistes"
+  },
+  {
+    "startAt": "2026-12-29",
+    "category": "social",
+    "editorialStatus": "published",
+    "title": "France Travail pourra suspendre des allocations sur des indices sérieux de fraude",
+    "slug": "france-travail-suspensions-fraude-decembre-2026",
+    "summary": "Un décret publié le 29 décembre permet à France Travail de suspendre temporairement des allocations en présence d’indices sérieux de fraude, avec une application annoncée au 30 décembre. Les publications évoquent une interruption pouvant durer trois mois pendant les vérifications. Le soupçon administratif reste distinct d’une fraude établie ou d’une condamnation du demandeur d’emploi.",
+    "angleNote": "La presse sociale consultée insiste sur le risque de priver des demandeurs d’emploi de ressources avant que la fraude soit démontrée. Le cadre administratif est présenté comme un outil de contrôle. Le désaccord porte sur la prévention des abus et les garanties des allocataires ; ce corpus critique ne permet pas de résumer l’avis de tous les usagers ou de tous les syndicats.",
+    "id": 652,
+    "endAt": null,
+    "created_at": "2026-12-29T22:09:51.280Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
+    "review_import_id": "review-2026-12-29-france-travail-suspensions-fraude"
+  },
+  {
+    "startAt": "2026-12-29",
+    "category": "economie",
+    "editorialStatus": "published",
+    "title": "En 2027, les prix Inoui augmentent tandis que certains tarifs ferroviaires restent gelés",
+    "slug": "sncf-tarifs-2027-decembre-2026",
+    "summary": "La SNCF annonce le 29 décembre une hausse moyenne de 1,5 % des billets TGV Inoui pour 2027, tandis que Ouigo et certaines cartes restent stables. Le gouvernement reconduit aussi le gel des tarifs de deux lignes Intercités, Paris-Clermont-Ferrand et Paris-Orléans-Limoges-Toulouse. Ces décisions varient selon les offres ; elles ne décrivent pas une hausse ou un gel identique pour tous les trajets.",
+    "angleNote": "La communication de la SNCF met en avant une évolution moyenne contenue et la stabilité de plusieurs offres. Le discours public sur les Intercités relie le gel aux difficultés de service sur des lignes précises. Les récits pratiques comparent les effets pour les voyageurs, sans documenter une confrontation collective sur chaque tarif ni confondre moyenne nationale et prix individuel d’un billet.",
+    "id": 653,
+    "endAt": null,
+    "created_at": "2026-12-29T22:09:51.280Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
+    "review_import_id": "review-2026-12-29-sncf-tarifs-2027"
+  },
+  {
+    "startAt": "2026-12-29",
+    "category": "societe",
+    "editorialStatus": "published",
+    "title": "À Saint-Béat, une déviation refermée après dix jours relance les questions sur les travaux publics",
+    "slug": "saint-beat-deviation-malfacons-decembre-2026",
+    "summary": "Un reportage du 29 décembre décrit la déviation de Saint-Béat, en Haute-Garonne, attendue depuis des décennies puis refermée après dix jours d’ouverture en raison de malfaçons. Les camions continuent de traverser le village et les habitants dénoncent les conséquences. Le constat rapporté soulève des enjeux de coût et de sécurité ; il ne détermine pas à lui seul les responsabilités contractuelles.",
+    "angleNote": "Le reportage privilégie les nuisances subies par les riverains et l’écart entre l’attente du chantier et son résultat. Le cadrage des travaux publics interroge la qualité et l’emploi de l’argent. Les diffusions reprennent le même travail, sans constituer des enquêtes indépendantes ; le corpus ne permet pas d’imputer définitivement les défauts à un élu, une entreprise ou un service précis.",
+    "id": 654,
+    "endAt": null,
+    "created_at": "2026-12-29T22:09:51.280Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
+    "review_import_id": "review-2026-12-29-saint-beat-deviation-malfacons"
+  },
+  {
+    "startAt": "2026-12-26",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "Des tags antisémites à Calais conduisent à une saisine du procureur",
+    "slug": "calais-tags-antisemites-decembre-2026",
+    "summary": "Des inscriptions, pour la plupart antisémites selon les sources citées, sont découvertes le 26 décembre sur des cabanons de plage à Calais. La maire est aussi visée par des insultes. Le 29, la ministre chargée de la lutte contre les discriminations annonce une saisine du procureur. L’enquête doit identifier les auteurs ; les pistes évoquées ne constituent pas une attribution politique établie.",
+    "angleNote": "Les récits locaux et sécuritaires mettent en avant les inscriptions et la protection des personnes visées. Les déclarations institutionnelles privilégient la condamnation et les suites judiciaires. Le corpus converge sur la gravité des faits, sans permettre de désigner leurs auteurs ni de transformer une hypothèse sur leur appartenance en responsabilité collective d’un mouvement.",
+    "id": 655,
+    "endAt": null,
+    "created_at": "2026-12-29T22:09:51.280Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
+    "review_import_id": "review-2026-12-29-calais-tags-antisemites"
+  },
+  {
+    "startAt": "2026-12-29",
+    "category": "societe",
+    "editorialStatus": "published",
+    "title": "Les places de stationnement en amont des passages piétons doivent disparaître au 1er janvier",
+    "slug": "stationnement-passages-pietons-decembre-2026",
+    "summary": "Les reportages du 29 décembre rappellent l’échéance du 1er janvier 2027 pour supprimer le stationnement dans les cinq mètres en amont des passages piétons. La mesure vise à améliorer la visibilité, mais des communes ont pris du retard dans les aménagements. La règle concerne ces emplacements précis ; elle ne supprime pas toutes les places autour des carrefours ni le stationnement dans toutes les rues.",
+    "angleNote": "Le cadrage de sécurité routière privilégie la visibilité et la protection des piétons. Des récits locaux décrivent les difficultés d’aménagement et la perte de places pour les automobilistes. Le contraste porte sur l’application et ses contraintes, sans opposer tous les conducteurs à tous les piétons ni présenter le retard d’une commune comme une opposition générale à la mesure.",
+    "id": 656,
+    "endAt": null,
+    "created_at": "2026-12-29T22:09:51.280Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
+    "review_import_id": "review-2026-12-29-stationnement-passages-pietons"
+  },
+  {
+    "startAt": "2026-12-27",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Les formulations de Trump sur Taïwan suscitent des inquiétudes sur la position américaine",
+    "slug": "trump-taiwan-statut-decembre-2026",
+    "summary": "Dans une publication du 27 décembre sur les restrictions aux exportations de puces, Donald Trump emploie une formulation présentant Taïwan comme faisant partie de la Chine. Les analyses du 29 replacent ces propos dans le rapprochement avec Pékin et les inquiétudes taïwanaises. Une expression présidentielle ne suffit pas à établir une modification formelle et complète de tous les engagements américains.",
+    "angleNote": "Les récits diplomatiques interrogent les concessions à Pékin et l’incertitude pour Taïwan. Le cadrage économique relie les propos au commerce des semi-conducteurs. Les publications convergent sur la portée politique de la formulation, sans permettre d’annoncer un changement juridique entièrement acté, un retrait de toute garantie américaine ou une opération militaire imminente.",
+    "id": 657,
+    "endAt": null,
+    "created_at": "2026-12-29T22:09:51.280Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
+    "review_import_id": "review-2026-12-29-trump-taiwan-statut"
+  },
+  {
+    "startAt": "2026-12-29",
+    "category": "environnement",
+    "editorialStatus": "published",
+    "title": "Les douanes publient le bilan d’une opération contre le trafic d’espèces sauvages",
+    "slug": "trafic-especes-operation-decembre-2026",
+    "summary": "Les douanes françaises présentent le 29 décembre le bilan de l’opération internationale Thunder, menée de mi-septembre à mi-octobre avec Interpol et l’Organisation mondiale des douanes. Elles annoncent 1 207 spécimens et produits saisis en France, sur plus de soixante mille dans le monde. Ces chiffres couvrent la période de l’opération, pas tout le trafic annuel ni uniquement des animaux vivants.",
+    "angleNote": "Le discours douanier insiste sur l’expansion des trafics et le renforcement des contrôles ; les récits environnementaux illustrent la diversité des espèces et produits concernés. Les publications convergent sur le bilan communiqué, sans vérification indépendante exhaustive. Le nombre de saisies ne suffit pas à mesurer tout le marché clandestin ni à établir une hausse proportionnelle du trafic.",
+    "id": 658,
+    "endAt": null,
+    "created_at": "2026-12-29T22:09:51.280Z",
+    "updatedAt": "2026-12-29T22:09:51.280Z",
+    "review_import_id": "review-2026-12-29-trafic-especes-operation"
   }
 ]
