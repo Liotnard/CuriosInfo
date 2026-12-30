@@ -217,7 +217,7 @@
     "startAt": "2026-11-08T08:37:24.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-29T22:09:51.280Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
     "review_import_id": "review-2026-11-15-mobilisation-novembre",
     "category": "social",
     "editorialStatus": "published"
@@ -881,7 +881,7 @@
     "startAt": "2026-11-17T16:55:18.000Z",
     "endAt": null,
     "created_at": "2026-11-18T21:09:06.095Z",
-    "updatedAt": "2026-11-25T02:17:44.297Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
     "review_import_id": "review-2026-11-18-rougeole-etats-unis"
   },
   {
@@ -2211,21 +2211,21 @@
     "startAt": "2026-11-26T17:02:09.000Z",
     "endAt": null,
     "created_at": "2026-11-27T02:28:50.757Z",
-    "updatedAt": "2026-12-28T22:09:24.513Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
     "review_import_id": "review-2026-11-27-coalition-israel"
   },
   {
     "category": "economie",
     "editorialStatus": "published",
-    "title": "Le paracétamol fabriqué en France doit arriver en pharmacie en juillet 2027",
+    "title": "Le paracétamol annoncé fabriqué en France suscite un débat sur la portée réelle de la relocalisation",
     "slug": "prix-paracetamol-novembre-2026",
-    "summary": "Le ministère de l’Industrie annonce le 28 décembre l’arrivée en pharmacie de paracétamol produit à partir du principe actif de l’usine de Roussillon, en Isère, en juillet 2027. Le projet s’inscrit dans la relocalisation de la production de médicaments. Les annonces industrielles et tarifaires restent distinguées d’une disponibilité immédiate des boîtes et d’un surcoût automatiquement payé par chaque patient.",
-    "angleNote": "Le discours public valorise la souveraineté sanitaire et la réduction de la dépendance aux importations ; les récits économiques examinent les conditions industrielles et de prix. Les publications convergent sur l’échéance annoncée. Le corpus ne permet pas de conclure que toute la chaîne des médicaments est relocalisée ni que le financement entraîne une hausse identique pour tous les assurés.",
+    "summary": "L’arrivée annoncée de paracétamol au principe actif produit en France en juillet 2027 suscite des critiques industrielles. Un dirigeant du secteur conteste la portée de la relocalisation en soulignant des étapes de fabrication encore dépendantes de la Chine. L’annonce gouvernementale et cette critique décrivent des périmètres différents ; elles ne démontrent ni autonomie complète ni absence de production française.",
+    "angleNote": "Le discours public valorise la souveraineté sanitaire et les engagements d’achat ; des industriels interrogent la profondeur de la chaîne relocalisée et dénoncent un affichage politique. Le clivage porte sur ce que recouvre le « fabriqué en France », sans assimiler tous les acteurs du secteur à une position commune ni transformer une critique de périmètre en échec technique déjà établi.",
     "id": 160,
     "startAt": "2026-11-25T15:00:45.000Z",
     "endAt": null,
     "created_at": "2026-11-27T02:28:50.757Z",
-    "updatedAt": "2026-12-29T22:09:51.280Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
     "review_import_id": "review-2026-11-27-prix-paracetamol"
   },
   {
@@ -2428,14 +2428,14 @@
     "startAt": "2026-11-29T00:00:00.000Z",
     "category": "politique",
     "editorialStatus": "published",
-    "title": "Les budgets de l’État et de la Sécurité sociale adoptés après le rejet des censures",
+    "title": "Le Conseil constitutionnel valide l’essentiel des budgets 2027 mais censure plusieurs mesures",
     "slug": "budget-etat-2027-novembre-2026",
-    "summary": "Le 18 décembre, le rejet des dernières motions de censure permet l’adoption définitive au Parlement des budgets de l’État et de la Sécurité sociale pour 2027, après les recours au 49.3. Sébastien Lecornu annonce une saisine du Conseil constitutionnel. L’adoption parlementaire ne préjuge pas de la validation de chaque disposition ni de la promulgation.",
-    "angleNote": "Le gouvernement met en avant la sortie du blocage et la nécessité d’un budget. Des critiques de gauche et de droite contestent les coupes, les prélèvements ou la trajectoire des comptes. La presse économique rapproche ce compromis des risques de croissance faible. Le clivage reste marqué sur la répartition de l’effort, sans confondre rejet d’une censure et soutien à toutes les mesures.",
+    "summary": "Le 30 décembre, le Conseil constitutionnel valide l’essentiel des budgets de l’État et de la Sécurité sociale pour 2027. Il censure notamment la pénalité prévue pour les rendez-vous médicaux non honorés, tandis que la fiscalisation contestée de certaines indemnités de licenciement est maintenue. Cette étape porte sur les dispositions examinées ; elle reste distincte de leur promulgation et de leurs dates d’application.",
+    "angleNote": "Le gouvernement met en avant la sécurisation des textes après le parcours parlementaire. Les critiques de gauche et de droite discutent toujours les prélèvements, les coupes et la répartition des efforts ; le cadrage juridique explique les censures ciblées. Le clivage reste marqué sur le contenu, sans assimiler validation constitutionnelle et approbation politique de toutes les mesures.",
     "id": 175,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-12-27T22:08:03.154Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
     "review_import_id": "review-2026-11-30-budget-etat-2027"
   },
   {
@@ -2883,7 +2883,7 @@
     "startAt": "2026-12-01T03:39:09.000Z",
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-29T22:09:51.280Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
     "review_import_id": "review-2026-12-04-bilan-macron"
   },
   {
@@ -4633,7 +4633,7 @@
     "id": 332,
     "endAt": null,
     "created_at": "2026-12-07T21:19:11.991Z",
-    "updatedAt": "2026-12-28T22:09:24.513Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
     "review_import_id": "review-2026-12-07-cia-front-ukraine"
   },
   {
@@ -5550,14 +5550,14 @@
     "startAt": "2026-12-11",
     "category": "international",
     "editorialStatus": "published",
-    "title": "Une trêve de Nouvel An et un échange de prisonniers sont annoncés entre l’Ukraine et la Russie",
+    "title": "L’Ukraine et la Russie échangent des prisonniers et envisagent de nouveaux pourparlers en janvier",
     "slug": "cessez-feu-ukraine-decembre-2026",
-    "summary": "Après la reprise des frappes entre les fêtes, les parties et Donald Trump annoncent le 29 décembre un échange de prisonniers pour les 30 et 31, dans le cadre d’une trêve de Nouvel An. Les publications évoquent jusqu’à 1 400 personnes au total. L’accord sur les listes et l’échéance annoncée ne prouvent pas que tous les transferts ont eu lieu ni que les combats ont déjà cessé sur tout le front.",
-    "angleNote": "Les discours diplomatiques valorisent la médiation et la perspective de retrouvailles. Les récits de terrain soulignent la poursuite des frappes entre les trêves et la défiance sur leur respect. Le contraste porte sur l’écart entre annonces et effets constatés, sans confondre sept cents prisonniers par camp avec un total identique ni présenter l’échange comme une paix durable acquise.",
+    "summary": "Le 30 décembre, Moscou et Kiev procèdent à un échange de trois cent cinquante prisonniers de chaque camp, selon les annonces rapportées, dans la séquence des trêves de fin d’année. Le Kremlin évoque aussi de possibles discussions sous médiation américaine en janvier à Abou Dhabi. Une étape réalisée de l’échange reste distincte du total annoncé pour plusieurs jours et d’un accord de paix encore absent.",
+    "angleNote": "Les récits diplomatiques valorisent l’échange et les médiations ; les analyses du front interrogent les effets des trêves et la poursuite des attaques. Le contraste porte sur les avancées ponctuelles et les limites des engagements, sans transformer un transfert de prisonniers en paix acquise ni confondre des pourparlers envisagés avec une négociation déjà conclue.",
     "id": 398,
     "endAt": null,
     "created_at": "2026-12-11T21:12:21.445Z",
-    "updatedAt": "2026-12-29T22:09:51.280Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
     "review_import_id": "review-2026-12-11-cessez-feu-ukraine"
   },
   {
@@ -5893,7 +5893,7 @@
     "id": 422,
     "endAt": null,
     "created_at": "2026-12-12T21:19:11.039Z",
-    "updatedAt": "2026-12-29T22:09:51.280Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
     "review_import_id": "review-2026-12-12-dpe-reclassements"
   },
   {
@@ -6523,7 +6523,7 @@
     "id": 467,
     "endAt": null,
     "created_at": "2026-12-16T21:13:27.446Z",
-    "updatedAt": "2026-12-29T22:09:51.280Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
     "review_import_id": "review-2026-12-16-liberation-erreur-calendrier"
   },
   {
@@ -6803,7 +6803,7 @@
     "id": 487,
     "endAt": null,
     "created_at": "2026-12-17T21:19:16.017Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
     "review_import_id": "review-2026-12-17-alencon-refus-obtemperer"
   },
   {
@@ -7069,7 +7069,7 @@
     "id": 506,
     "endAt": null,
     "created_at": "2026-12-18T21:11:12.007Z",
-    "updatedAt": "2026-12-25T21:18:08.039Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
     "review_import_id": "review-2026-12-18-finul-missions-2027"
   },
   {
@@ -7097,7 +7097,7 @@
     "id": 508,
     "endAt": null,
     "created_at": "2026-12-18T21:11:12.007Z",
-    "updatedAt": "2026-12-29T22:09:51.280Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
     "review_import_id": "review-2026-12-18-cuba-operation-americaine"
   },
   {
@@ -7510,14 +7510,14 @@
     "startAt": "2026-12-17",
     "category": "justice",
     "editorialStatus": "published",
-    "title": "Dans le Morbihan, un accueil chez une tante annoncé pour l’enfant placé après les tensions",
+    "title": "Dans le Morbihan, la justice confirme le placement de l’enfant chez sa tante",
     "slug": "bretagne-placement-enfant-decembre-2026",
-    "summary": "Le 23 décembre, un accueil chez une tante à partir du jeudi 24 est annoncé pour l’enfant placé dans le Morbihan. La mesure suit plusieurs nuits de tensions autour de Pontivy et une contestation familiale du placement. Les autorités avaient rapporté des violences dénoncées par le mineur. L’évolution de son hébergement ne permet pas de conclure que les faits signalés sont infirmés.",
-    "angleNote": "Les récits judiciaires distinguent protection de l’enfant, choix d’hébergement et enquêtes sur les violences. Les cadrages centrés sur l’ordre public interrogent l’effet des tensions sur la décision. Le désaccord porte sur la légitimité et les conditions du placement, sans permettre d’attribuer des actes individuels à l’ensemble des gens du voyage.",
+    "summary": "Le tribunal de Lorient confirme le placement chez sa tante d’un enfant retiré à ses parents après des signalements de violences, selon les publications du 30 décembre. Ses parents conservent des visites médiatisées. Cette décision suit les blocages qui avaient accompagné la mesure initiale ; elle organise la protection de l’enfant sans trancher définitivement la responsabilité pénale des adultes.",
+    "angleNote": "Les récits judiciaires mettent en avant le placement familial et les conditions de visite. Le suivi des mobilisations rappelle les contestations de la mesure initiale, sans leur attribuer un effet causal établi sur le jugement. Le corpus ne permet pas d’assimiler les parents aux positions de toute la communauté des gens du voyage ni de confondre protection et condamnation.",
     "id": 538,
     "endAt": null,
     "created_at": "2026-12-20T21:14:03.683Z",
-    "updatedAt": "2026-12-25T21:18:08.039Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
     "review_import_id": "review-2026-12-20-bretagne-placement-enfant"
   },
   {
@@ -7776,14 +7776,14 @@
     "startAt": "2026-12-21",
     "category": "societe",
     "editorialStatus": "published",
-    "title": "Cancer du pancréas : un accès accéléré au Rasonque annoncé pour janvier, sous condition du feu vert sanitaire",
+    "title": "La Haute Autorité de santé donne un avis favorable à l’accès remboursé au Rasonque",
     "slug": "pancreas-daraxonrasib-plainte-decembre-2026",
-    "summary": "Après la mobilisation de patients, Emmanuel Macron annonce un accord pour un accès accéléré au Rasonque, nom commercial du daraxonrasib. La ministre précise le 25 décembre une disponibilité début janvier si la Haute Autorité de santé donne son feu vert. Cette annonce ne signifie pas que tous les patients peuvent déjà recevoir le traitement ni qu’il guérit le cancer du pancréas.",
-    "angleNote": "Les récits de patients valorisent un espoir concret et la mobilisation qui a rendu visible l’attente. Le cadrage sanitaire précise les conditions d’accès et la procédure encore nécessaire. La convergence sur l’avancée annoncée n’efface pas les questions de délai et de prix ; les bénéfices rapportés ne doivent pas être confondus avec une guérison garantie.",
+    "summary": "La Haute Autorité de santé se prononce favorablement sur la prise en charge du Rasonque contre certaines formes de cancer du pancréas, selon les publications du 30 décembre. Cette étape suit l’annonce d’un accès accéléré pour janvier. Les spécialistes distinguent le ralentissement de la maladie d’une guérison ; l’avis ne signifie pas que tous les patients peuvent déjà recevoir ce traitement.",
+    "angleNote": "Les patients mobilisés et les récits médicaux valorisent un espoir et une avancée d’accès. Le cadrage sanitaire précise l’éligibilité, les délais et la différence entre bénéfice observé et guérison. La convergence sur l’intérêt du traitement ne constitue pas une promesse individuelle de résultat, ni la preuve d’une disponibilité immédiate pour chaque situation clinique.",
     "id": 557,
     "endAt": null,
     "created_at": "2026-12-21T21:10:36.531Z",
-    "updatedAt": "2026-12-27T01:58:42.284Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
     "review_import_id": "review-2026-12-21-pancreas-daraxonrasib-plainte"
   },
   {
@@ -7923,7 +7923,7 @@
     "id": 567,
     "endAt": null,
     "created_at": "2026-12-21T21:10:36.531Z",
-    "updatedAt": "2026-12-23T01:16:27.080Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
     "review_import_id": "review-2026-12-21-libye-haftar-succession"
   },
   {
@@ -8203,7 +8203,7 @@
     "id": 588,
     "endAt": null,
     "created_at": "2026-12-23T01:16:27.080Z",
-    "updatedAt": "2026-12-29T22:09:51.280Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
     "review_import_id": "review-2026-12-22-crans-montana-enquete"
   },
   {
@@ -8301,7 +8301,7 @@
     "id": 595,
     "endAt": null,
     "created_at": "2026-12-25T21:18:08.039Z",
-    "updatedAt": "2026-12-29T22:09:51.280Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
     "review_import_id": "review-2026-12-25-finlande-engin-abattu"
   },
   {
@@ -8350,28 +8350,28 @@
     "startAt": "2026-12-23",
     "category": "economie",
     "editorialStatus": "published",
-    "title": "Une garantie d’assurance contre les émeutes doit entrer en vigueur au 1er janvier 2027",
+    "title": "La nomination de Didier Lallement à la commission des émeutes suscite une controverse",
     "slug": "garantie-emeutes-2027-decembre-2026",
-    "summary": "Un décret publié le 23 décembre précise le dispositif de garantie contre les dommages d’émeutes, prévu pour entrer en vigueur au 1er janvier 2027. Une commission doit qualifier les événements répondant aux critères du texte. La mesure concerne notamment les commerces et collectivités assurés ; elle ne signifie pas que tout dommage en manifestation sera automatiquement indemnisé sans examen.",
-    "angleNote": "Les récits économiques et pratiques soulignent la sécurisation de l’indemnisation après les dégradations. Le cadrage réglementaire précise les critères et la procédure de qualification. Les publications convergent sur l’annonce mais documentent peu de positions opposées ; elles ne permettent pas d’établir un accord de tous les assureurs ou de promettre une couverture sans conditions.",
+    "summary": "Didier Lallement est nommé expert au sein de la commission chargée de qualifier les événements ouvrant droit à la nouvelle garantie contre les dommages d’émeutes. Le dispositif doit s’appliquer au 1er janvier 2027. Les publications du 30 décembre rapportent les justifications du ministère et les critiques de cette nomination ; la qualification d’un événement reste soumise à une procédure.",
+    "angleNote": "Le ministère invoque l’expérience en sécurité publique ; la presse de gauche critique le rôle passé du préfet dans le maintien de l’ordre. Le RN conteste aussi le dispositif de garantie pour des raisons différentes. Les désaccords portent sur la légitimité de l’expertise et le financement de l’indemnisation, sans ramener ces critiques à une opposition unique de tous les acteurs.",
     "id": 599,
     "endAt": null,
     "created_at": "2026-12-25T21:18:08.039Z",
-    "updatedAt": "2026-12-28T22:09:24.513Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
     "review_import_id": "review-2026-12-25-garantie-emeutes-2027"
   },
   {
     "startAt": "2026-12-23",
     "category": "social",
     "editorialStatus": "published",
-    "title": "Les urgences restent sous tension pendant les fêtes et réclament des moyens",
+    "title": "La grippe ralentit à Noël, mais les hôpitaux restent vigilants avant la rentrée",
     "slug": "grippe-hopitaux-hiver-decembre-2026",
-    "summary": "Les publications du 27 décembre décrivent des hôpitaux sous tension avec la circulation de la grippe, du Covid et de la bronchiolite. Samu-Urgences de France signale des difficultés d’accueil et de régulation ; dans le Lot-et-Garonne, l’accès aux urgences est régulé par le Samu jusqu’à mi-janvier. Les situations locales diffèrent et ne signifient pas une fermeture générale des services.",
-    "angleNote": "Les récits hospitaliers soulignent le manque de lits et les conditions de travail ; les reportages pratiques expliquent les dispositifs locaux de régulation. Les représentants des urgences demandent des mesures gouvernementales. Le corpus converge sur les tensions, sans documenter une opposition collective sur toutes les solutions ni confondre circulation des virus et gravité de chaque cas.",
+    "summary": "Le bilan de Santé publique France publié le 30 décembre décrit une diminution des recours aux soins pour syndrome grippal en ville et une stabilisation à l’hôpital, tandis que le Covid recule. La bronchiolite continue de progresser et une reprise après les fêtes reste redoutée. Ce ralentissement national ne signifie pas la fin de l’épidémie ni un retour à la normale dans tous les services.",
+    "angleNote": "Le cadrage sanitaire suit les tendances mesurées, tandis que les récits hospitaliers maintiennent l’attention sur les capacités d’accueil et la rentrée. Les publications convergent sur un répit partiel, sans contradiction nécessaire entre baisse d’un indicateur et tensions locales. Les données collectives restent distinctes du risque et de la prise en charge de chaque patient.",
     "id": 600,
     "endAt": null,
     "created_at": "2026-12-25T21:18:08.039Z",
-    "updatedAt": "2026-12-29T22:09:51.280Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
     "review_import_id": "review-2026-12-25-grippe-hopitaux-hiver"
   },
   {
@@ -8441,7 +8441,7 @@
     "id": 605,
     "endAt": null,
     "created_at": "2026-12-25T21:18:08.039Z",
-    "updatedAt": "2026-12-29T22:09:51.280Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
     "review_import_id": "review-2026-12-25-aop-fromages-loi-americaine"
   },
   {
@@ -8469,21 +8469,21 @@
     "id": 607,
     "endAt": null,
     "created_at": "2026-12-25T21:18:08.039Z",
-    "updatedAt": "2026-12-27T01:58:42.284Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
     "review_import_id": "review-2026-12-25-meta-lunettes-pays-bas"
   },
   {
     "startAt": "2026-12-25",
     "category": "societe",
     "editorialStatus": "published",
-    "title": "Le paiement des amendes en ligne reste suspendu, un délai de tolérance est annoncé",
+    "title": "Le paiement des amendes en ligne rouvre après sa suspension liée à une suspicion de cyberattaque",
     "slug": "amendes-telepaiement-cyberattaque-decembre-2026",
-    "summary": "Après la suspension du site de télépaiement des amendes sur fond de suspicion de cyberattaque, la DGFiP annonce le 28 décembre un délai de tolérance pour éviter de pénaliser les usagers. Sa durée n’est pas précisée. Les services travaillent avec l’ANTAI à la remise en état ; l’indisponibilité et les soupçons ne démontrent pas à eux seuls l’étendue d’une éventuelle fuite de données.",
-    "angleNote": "Les récits de service public mettent en avant les démarches des usagers et les conséquences de la panne. La communication administrative insiste sur la tolérance et la réparation, tandis que le cadrage numérique interroge la sécurité. La convergence porte sur l’interruption constatée, sans permettre de chiffrer un préjudice collectif définitif ni de tenir toutes les revendications de pirates pour vérifiées.",
+    "summary": "Le service de paiement des amendes en ligne est de nouveau accessible le 30 décembre, après une suspension conservatoire depuis le 24 sur fond de suspicion de cyberattaque. Un délai de tolérance est annoncé pour les usagers concernés. La réouverture ne démontre ni l’absence de données compromises ni la fin de toutes les vérifications, et la durée exacte de la tolérance reste à préciser.",
+    "angleNote": "Les récits pratiques privilégient le retour du service et les démarches des usagers. La communication administrative insiste sur la remise en état et l’absence de pénalisation liée à la suspension ; les analyses numériques interrogent la sécurité. La convergence sur la reprise ne permet pas de confondre disponibilité du site, bilan définitif de l’incident et garanties absolues sur les données.",
     "id": 608,
     "endAt": null,
     "created_at": "2026-12-25T21:18:08.039Z",
-    "updatedAt": "2026-12-29T22:09:51.280Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
     "review_import_id": "review-2026-12-25-amendes-telepaiement-cyberattaque"
   },
   {
@@ -8672,14 +8672,14 @@
     "startAt": "2026-12-26",
     "category": "environnement",
     "editorialStatus": "published",
-    "title": "Une commune italienne prépare la reconnaissance de droits écologiques aux abeilles",
+    "title": "Une commune italienne adopte une résolution reconnaissant des droits écologiques aux abeilles",
     "slug": "abeilles-droits-italie-decembre-2026",
-    "summary": "À Sant’Angelo Limosano, en Italie, le conseil municipal doit examiner le 29 décembre un texte visant à reconnaître les abeilles comme des êtres sensibles et à protéger leurs droits écologiques. Les publications présentent l’initiative comme une possible première européenne. Le vote reste à venir : le projet local ne constitue pas encore une loi nationale ni un statut applicable dans toute l’Union.",
-    "angleNote": "Les récits environnementaux valorisent la pollinisation et le développement des droits de la nature. Le cadrage institutionnel précise le caractère municipal et le vote attendu. Les publications convergent sur l’intérêt de l’initiative, sans réaction contradictoire assez documentée pour parler au nom de tous les habitants, agriculteurs ou apiculteurs italiens.",
+    "summary": "Le conseil municipal de Sant’Angelo Limosano, en Italie, adopte le 29 décembre une résolution reconnaissant le rôle et des droits écologiques aux abeilles, avec une entrée en vigueur annoncée le 30. Le projet présenté les jours précédents devient une décision locale. Ce texte municipal ne constitue ni une loi italienne générale ni un statut applicable dans toute l’Union européenne.",
+    "angleNote": "Les récits environnementaux mettent en avant la pollinisation et le développement des droits de la nature. Le cadrage institutionnel précise le vote municipal et sa portée locale. Les publications convergent sur l’intérêt symbolique et écologique de la mesure, sans réaction contradictoire assez documentée pour parler au nom de tous les habitants, agriculteurs ou apiculteurs.",
     "id": 622,
     "endAt": null,
     "created_at": "2026-12-27T01:58:42.284Z",
-    "updatedAt": "2026-12-27T01:58:42.284Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
     "review_import_id": "review-2026-12-26-abeilles-droits-italie"
   },
   {
@@ -8707,7 +8707,7 @@
     "id": 624,
     "endAt": null,
     "created_at": "2026-12-27T01:58:42.284Z",
-    "updatedAt": "2026-12-29T22:09:51.280Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
     "review_import_id": "review-2026-12-26-hollande-video-voeux"
   },
   {
@@ -8861,7 +8861,7 @@
     "id": 635,
     "endAt": null,
     "created_at": "2026-12-28T22:09:24.513Z",
-    "updatedAt": "2026-12-29T22:09:51.280Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
     "review_import_id": "review-2026-12-28-grande-motte-manege-securite"
   },
   {
@@ -9043,7 +9043,7 @@
     "id": 648,
     "endAt": null,
     "created_at": "2026-12-29T22:09:51.280Z",
-    "updatedAt": "2026-12-29T22:09:51.280Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
     "review_import_id": "review-2026-12-29-google-gemini-piratage"
   },
   {
@@ -9071,7 +9071,7 @@
     "id": 650,
     "endAt": null,
     "created_at": "2026-12-29T22:09:51.280Z",
-    "updatedAt": "2026-12-29T22:09:51.280Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
     "review_import_id": "review-2026-12-29-covid-long-plateforme"
   },
   {
@@ -9099,7 +9099,7 @@
     "id": 652,
     "endAt": null,
     "created_at": "2026-12-29T22:09:51.280Z",
-    "updatedAt": "2026-12-29T22:09:51.280Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
     "review_import_id": "review-2026-12-29-france-travail-suspensions-fraude"
   },
   {
@@ -9113,7 +9113,7 @@
     "id": 653,
     "endAt": null,
     "created_at": "2026-12-29T22:09:51.280Z",
-    "updatedAt": "2026-12-29T22:09:51.280Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
     "review_import_id": "review-2026-12-29-sncf-tarifs-2027"
   },
   {
@@ -9127,7 +9127,7 @@
     "id": 654,
     "endAt": null,
     "created_at": "2026-12-29T22:09:51.280Z",
-    "updatedAt": "2026-12-29T22:09:51.280Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
     "review_import_id": "review-2026-12-29-saint-beat-deviation-malfacons"
   },
   {
@@ -9185,5 +9185,215 @@
     "created_at": "2026-12-29T22:09:51.280Z",
     "updatedAt": "2026-12-29T22:09:51.280Z",
     "review_import_id": "review-2026-12-29-trafic-especes-operation"
+  },
+  {
+    "startAt": "2026-12-30",
+    "category": "politique",
+    "editorialStatus": "published",
+    "title": "Une unité française financée par Londres doit renforcer la lutte contre les passeurs en Normandie",
+    "slug": "normandie-police-passeurs-decembre-2026",
+    "summary": "Le gouvernement britannique annonce le 30 décembre financer une nouvelle unité de police française en Normandie pour empêcher des départs de migrants par la Manche. Le dispositif répond au déplacement des activités de passeurs et prolonge la coopération entre Paris et Londres. L’annonce de financement et de déploiement ne constitue pas encore une mesure de ses effets sur les traversées ou leur dangerosité.",
+    "angleNote": "Le cadrage officiel et sécuritaire met en avant la lutte contre les réseaux et l’adaptation des contrôles. Les récits généralistes expliquent le financement britannique et le déplacement vers l’ouest des côtes surveillées. Le corpus documente surtout cette présentation institutionnelle, sans parole contradictoire assez fournie pour résumer l’avis des associations ou des migrants.",
+    "id": 659,
+    "endAt": null,
+    "created_at": "2026-12-30T23:40:51.432Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
+    "review_import_id": "review-2026-12-30-normandie-police-passeurs"
+  },
+  {
+    "startAt": "2026-12-30",
+    "category": "societe",
+    "editorialStatus": "published",
+    "title": "La tempête Eric annoncée pour le Nouvel An entraîne des suspensions préventives de trains",
+    "slug": "tempete-eric-transports-decembre-2026",
+    "summary": "La SNCF annonce le 30 décembre des suspensions de trains pour le 1er janvier en Normandie et dans les Pays de la Loire, ainsi que des perturbations ailleurs, à l’approche de la tempête Eric. Les prévisions évoquent de fortes rafales, des pluies et localement de la neige. Les mesures de précaution et la reprise envisagée restent distinguées de dégâts déjà constatés ou d’une fermeture de tout le réseau.",
+    "angleNote": "Les récits de service public privilégient la sécurité et l’anticipation des interruptions ; les informations pratiques décrivent les conséquences pour les voyageurs. Le cadrage météorologique souligne les incertitudes locales. Le corpus converge sur la préparation, sans documenter un clivage politique collectif ni permettre de transformer chaque prévision en impact déjà survenu.",
+    "id": 660,
+    "endAt": null,
+    "created_at": "2026-12-30T23:40:51.432Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
+    "review_import_id": "review-2026-12-30-tempete-eric-transports"
+  },
+  {
+    "startAt": "2026-12-30",
+    "category": "politique",
+    "editorialStatus": "published",
+    "title": "Face à la vague de cyberattaques, le gouvernement annonce une accélération de la sécurisation de l’État",
+    "slug": "cyberattaques-securisation-etat-decembre-2026",
+    "summary": "Après une série d’attaques visant des administrations et entreprises, Sébastien Lecornu annonce le 30 décembre de nouvelles exigences de sécurisation des systèmes de l’État pour janvier. Il prévient que des interruptions temporaires de services pourront être nécessaires. Les déclarations sur l’ampleur de la vague et les réponses attendues ne constituent pas encore un bilan d’efficacité des mesures.",
+    "angleNote": "Le discours gouvernemental privilégie la résilience et l’accélération des protections. Les analyses techniques interrogent les moyens, les failles anciennes et le rôle de l’IA dans l’industrialisation des attaques. Le contraste porte sur l’urgence et la capacité d’exécution, sans attribuer chaque incident à l’IA ni présenter une interruption préventive comme la preuve d’un vol de données.",
+    "id": 661,
+    "endAt": null,
+    "created_at": "2026-12-30T23:40:51.432Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
+    "review_import_id": "review-2026-12-30-cyberattaques-securisation-etat"
+  },
+  {
+    "startAt": "2026-12-30",
+    "category": "justice",
+    "editorialStatus": "published",
+    "title": "Condamné pour chantage à la sextape, Gaël Perdriau est remis en liberté sous contrôle judiciaire",
+    "slug": "perdriau-liberation-controle-decembre-2026",
+    "summary": "L’ancien maire de Saint-Étienne Gaël Perdriau, condamné en appel à quatre ans de prison ferme dans l’affaire de chantage à la sextape, est remis en liberté sous contrôle judiciaire le 30 décembre. Il a formé un pourvoi en cassation. L’acceptation de sa demande de libération porte sur la détention dans l’attente de cette étape ; elle ne constitue ni une relaxe ni l’annulation de sa condamnation.",
+    "angleNote": "Les récits judiciaires distinguent la condamnation, le contrôle judiciaire et le pourvoi. Les publications politiques replacent la décision dans une affaire ayant atteint un ancien exécutif municipal. La convergence porte sur la nouvelle étape procédurale, sans réactions collectives contradictoires assez établies pour fabriquer un clivage ni assimiler libération et innocence proclamée.",
+    "id": 662,
+    "endAt": null,
+    "created_at": "2026-12-30T23:40:51.432Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
+    "review_import_id": "review-2026-12-30-perdriau-liberation-controle"
+  },
+  {
+    "startAt": "2026-12-30",
+    "category": "politique",
+    "editorialStatus": "published",
+    "title": "Le site de l’Assemblée nationale visé par une cyberattaque, des vols de données revendiqués",
+    "slug": "assemblee-cyberattaque-decembre-2026",
+    "summary": "Le site de l’Assemblée nationale est modifié et rendu inaccessible dans la nuit du 29 au 30 décembre. Un pirate revendique aussi le vol et la vente de données liées à plusieurs services, dont le portail électoral. Les pages touchées sont mises en maintenance. L’altération visible d’un site ne démontre pas à elle seule l’ampleur d’une fuite ; les volumes revendiqués restent à vérifier.",
+    "angleNote": "Les récits institutionnels soulignent la continuité du service et la protection des données ; les analyses numériques distinguent défaçage et intrusion plus profonde. Les interviews du pirate renseignent ses revendications, sans les valider. La convergence porte sur la vulnérabilité exposée, sans permettre une attribution étatique ni un bilan indépendant complet des données dérobées.",
+    "id": 663,
+    "endAt": null,
+    "created_at": "2026-12-30T23:40:51.432Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
+    "review_import_id": "review-2026-12-30-assemblee-cyberattaque"
+  },
+  {
+    "startAt": "2026-12-30",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "À Gaza, des morts encore rapportées malgré le cessez-le-feu et un bilan dépassant 75 000 tués",
+    "slug": "gaza-bilan-cessez-feu-decembre-2026",
+    "summary": "Les publications du 30 décembre rapportent que le bilan des morts à Gaza depuis le 7 octobre 2023 dépasse soixante-quinze mille personnes, alors que des victimes continuent d’être signalées malgré le cessez-le-feu. Elles interrogent la situation après l’arrivée du nouveau gouvernement israélien. Le bilan relayé ne constitue pas un décompte indépendant de chaque victime ni la preuve d’une cessation effective des violences.",
+    "angleNote": "Les récits de terrain et les reprises internationales soulignent l’écart entre le terme de cessez-le-feu et la poursuite des morts. Le cadrage politique examine la continuité après le changement de gouvernement israélien. Le corpus converge sur cet écart, sans comparer toutes les positions officielles ni permettre d’attribuer un statut civil ou combattant à chacune des victimes recensées.",
+    "id": 664,
+    "endAt": null,
+    "created_at": "2026-12-30T23:40:51.432Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
+    "review_import_id": "review-2026-12-30-gaza-bilan-cessez-feu"
+  },
+  {
+    "startAt": "2026-12-30",
+    "category": "economie",
+    "editorialStatus": "published",
+    "title": "Un fonds de 110 millions d’euros ouvre pour alléger les charges bancaires agricoles après la sécheresse",
+    "slug": "agriculteurs-secheresse-fonds-decembre-2026",
+    "summary": "Le ministère de l’Agriculture annonce le 30 décembre l’ouverture d’un fonds de 110 millions d’euros destiné à alléger des charges bancaires d’exploitations fragilisées par la sécheresse de 2026. Le dispositif vise notamment des prêts de trésorerie et, pour les jeunes agriculteurs, le réaménagement d’emprunts. L’ouverture des demandes ne signifie pas que toutes les exploitations ont déjà reçu une aide.",
+    "angleNote": "Le discours ministériel met en avant le soutien à la trésorerie après la sécheresse ; les récits économiques expliquent les prêts et publics concernés. Les publications convergent sur l’ouverture du dispositif, sans documenter de confrontation collective précise sur son montant. Les crédits annoncés ne se confondent pas avec des sommes déjà versées ni une compensation de toutes les pertes agricoles.",
+    "id": 665,
+    "endAt": null,
+    "created_at": "2026-12-30T23:40:51.432Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
+    "review_import_id": "review-2026-12-30-agriculteurs-secheresse-fonds"
+  },
+  {
+    "startAt": "2026-12-30",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "La Turquie annonce le retrait des S-400 russes, une étape dans le rapprochement avec Washington",
+    "slug": "turquie-systemes-s400-decembre-2026",
+    "summary": "La Turquie annonce le 30 décembre que les systèmes antiaériens S-400 de fabrication russe ont quitté son territoire. Cet équipement était au cœur de son différend avec Washington et de son exclusion du programme F-35. Les publications y voient une avancée diplomatique ; le retrait annoncé ne signifie pas qu’une réintégration ou la livraison de nouveaux avions sont déjà réalisées.",
+    "angleNote": "Les récits diplomatiques mettent en avant le réchauffement avec les États-Unis et les alliés de l’Otan. Le cadrage industriel et militaire rappelle les conditions d’accès au programme F-35. La convergence porte sur une étape de rapprochement, sans preuve d’un règlement de tous les différends ni d’une rupture complète entre Ankara et Moscou.",
+    "id": 666,
+    "endAt": null,
+    "created_at": "2026-12-30T23:40:51.432Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
+    "review_import_id": "review-2026-12-30-turquie-systemes-s400"
+  },
+  {
+    "startAt": "2026-12-30",
+    "category": "medias",
+    "editorialStatus": "published",
+    "title": "La famille de Christophe Gleizes relance les appels pour sa libération en Algérie",
+    "slug": "gleizes-journaliste-detention-decembre-2026",
+    "summary": "Dans les publications du 30 décembre, le frère du journaliste sportif Christophe Gleizes, détenu en Algérie et condamné à sept ans de prison, décrit l’impasse de la mobilisation pour sa libération. Il évoque des relais possibles et l’hypothèse d’une grâce présidentielle. Ces appels ne constituent pas l’annonce d’une mesure de clémence ni la confirmation d’une intervention diplomatique aboutie.",
+    "angleNote": "Les récits familiaux et les défenseurs de la liberté de la presse mettent en avant l’attente et les conditions de détention. Les échanges audiovisuels interrogent les relais diplomatiques ou sportifs possibles. Le corpus converge sur la mobilisation pour sa libération, sans documenter une réponse officielle complète ni transformer un espoir de médiation en résultat acquis.",
+    "id": 667,
+    "endAt": null,
+    "created_at": "2026-12-30T23:40:51.432Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
+    "review_import_id": "review-2026-12-30-gleizes-journaliste-detention"
+  },
+  {
+    "startAt": "2026-12-30",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "L’embargo européen sur le gaz naturel liquéfié russe doit s’appliquer au 1er janvier",
+    "slug": "gnl-russe-embargo-decembre-2026",
+    "summary": "Les publications du 30 décembre décrivent l’interdiction européenne d’importer du gaz naturel liquéfié russe à partir du 1er janvier 2027. Les approvisionnements alternatifs doivent limiter les risques de pénurie, tandis que les analyses interrogent les recettes de Moscou et les prix. Cette échéance concerne le GNL ; elle ne démontre pas la fin de toutes les dépendances énergétiques européennes.",
+    "angleNote": "Le cadrage européen valorise la réduction de la dépendance russe ; les analyses économiques examinent les fournisseurs alternatifs, les coûts et les pertes de revenus possibles pour Moscou. Les récits convergent sur le changement annoncé, sans garantir une facture identique pour tous ni transformer une estimation de recettes futures en perte déjà comptabilisée.",
+    "id": 668,
+    "endAt": null,
+    "created_at": "2026-12-30T23:40:51.432Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
+    "review_import_id": "review-2026-12-30-gnl-russe-embargo"
+  },
+  {
+    "startAt": "2026-12-30",
+    "category": "economie",
+    "editorialStatus": "published",
+    "title": "Huawei met en vente son usine de Brumath sans y avoir lancé la production annoncée",
+    "slug": "huawei-usine-brumath-decembre-2026",
+    "summary": "L’usine construite pour Huawei à Brumath, près de Strasbourg, est proposée à la vente alors que la production de composants télécoms annoncée pour 2026 n’a pas débuté. Les publications du 30 décembre décrivent l’abandon d’un projet industriel emblématique dans un contexte de restrictions sur les équipements chinois. La mise en vente ne signifie pas qu’un repreneur ou une nouvelle activité sont déjà trouvés.",
+    "angleNote": "Les récits locaux examinent l’écart entre les promesses industrielles et le bâtiment livré sans production. Le cadrage économique et géopolitique rappelle les restrictions de sécurité visant Huawei. Le contraste porte sur la réindustrialisation et ses contraintes, sans attribuer tout l’échec à une cause unique ni présenter la vente annoncée comme une reconversion achevée.",
+    "id": 669,
+    "endAt": null,
+    "created_at": "2026-12-30T23:40:51.432Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
+    "review_import_id": "review-2026-12-30-huawei-usine-brumath"
+  },
+  {
+    "startAt": "2026-12-29",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Au Congo-Brazzaville, deux figures de l’opposition sont libérées après dix ans de détention",
+    "slug": "congo-opposants-liberes-decembre-2026",
+    "summary": "Jean-Marie Michel Mokoko et André Okombi Salissa, anciens candidats à la présidentielle congolaise de 2016, sont libérés le 29 décembre après une dizaine d’années de détention. Ils avaient été condamnés à de longues peines dans des procédures contestées par leurs soutiens. La libération rapportée ne signifie pas à elle seule une réhabilitation judiciaire ni une transformation du système politique.",
+    "angleNote": "Les récits internationaux rapprochent la mesure du pouvoir durable de Denis Sassou Nguesso et du traitement de ses opposants. Les soutiens des détenus soulignent la portée politique de leur emprisonnement. Les publications convergent sur leur sortie de prison, sans permettre d’annoncer un accord général entre camps ni une ouverture démocratique déjà mesurée.",
+    "id": 670,
+    "endAt": null,
+    "created_at": "2026-12-30T23:40:51.432Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
+    "review_import_id": "review-2026-12-30-congo-opposants-liberes"
+  },
+  {
+    "startAt": "2026-12-30",
+    "category": "societe",
+    "editorialStatus": "published",
+    "title": "Le Vatican accepte la démission de l’archevêque de Rabat, visé par des accusations de violences sexuelles",
+    "slug": "rabat-archeveque-demission-decembre-2026",
+    "summary": "Le Vatican annonce le 30 décembre accepter la démission de l’archevêque de Rabat, Cristobal Lopez Romero. Le cardinal s’était mis en retrait après des accusations de violences sexuelles formulées par plusieurs femmes et l’ouverture d’une enquête. Il conteste les faits. La décision sur sa charge pastorale ne constitue pas une condamnation pénale ni une conclusion définitive sur les accusations.",
+    "angleNote": "Les récits institutionnels suivent la décision du pape ; la presse sociale et religieuse rappelle les témoignages et les mécanismes de contrôle. Les publications convergent sur la démission acceptée, avec des cadrages différents sur la responsabilité de l’institution. Le corpus ne permet pas de confondre mesure administrative, enquête canonique et culpabilité pénale établie.",
+    "id": 671,
+    "endAt": null,
+    "created_at": "2026-12-30T23:40:51.432Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
+    "review_import_id": "review-2026-12-30-rabat-archeveque-demission"
+  },
+  {
+    "startAt": "2026-12-30",
+    "category": "environnement",
+    "editorialStatus": "published",
+    "title": "L’Union européenne commence à appliquer son règlement contre la déforestation importée",
+    "slug": "deforestation-importations-ue-decembre-2026",
+    "summary": "Après plusieurs reports, le règlement européen contre la déforestation importée entre partiellement en application le 30 décembre. Il encadre la commercialisation de matières premières et de produits liés à la destruction des forêts, avec des obligations de traçabilité. Les échéances et dérogations varient ; le texte ne constitue pas une interdiction générale de tout café, cacao ou cuir importé.",
+    "angleNote": "Les récits environnementaux valorisent la protection des forêts et une avancée réglementaire. Les cadrages économiques relaient les contraintes de producteurs et de négociants, ainsi que les assouplissements du dispositif. Le clivage porte sur l’ambition écologique et les conditions d’application, sans confondre entrée en vigueur partielle et disparition immédiate des filières de déforestation.",
+    "id": 672,
+    "endAt": null,
+    "created_at": "2026-12-30T23:40:51.432Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
+    "review_import_id": "review-2026-12-30-deforestation-importations-ue"
+  },
+  {
+    "startAt": "2026-12-30",
+    "category": "social",
+    "editorialStatus": "published",
+    "title": "Après un cancer du sein, le tatouage réparateur de l’aréole entre dans le parcours remboursé",
+    "slug": "tatouage-areole-remboursement-decembre-2026",
+    "summary": "Un texte publié le 30 décembre précise la prise en charge par l’Assurance maladie de la dermopigmentation réparatrice après une reconstruction mammaire liée à un cancer du sein. Le dispositif s’inscrit dans une loi de 2025 et un parcours de soins prescrit. Cette ouverture ne concerne pas indistinctement tous les tatouages ni toutes les interventions esthétiques.",
+    "angleNote": "Les récits de santé publique et la presse sociale mettent en avant la reconstruction et le reste à charge des patientes. Le cadrage réglementaire précise les conditions d’accès et le délai depuis la loi. Les publications convergent sur l’avancée, sans opposition collective documentée ; la prise en charge annoncée ne garantit pas une disponibilité immédiate partout.",
+    "id": 673,
+    "endAt": null,
+    "created_at": "2026-12-30T23:40:51.432Z",
+    "updatedAt": "2026-12-30T23:40:51.432Z",
+    "review_import_id": "review-2026-12-30-tatouage-areole-remboursement"
   }
 ]
