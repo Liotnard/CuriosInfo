@@ -209,15 +209,15 @@
     "editorialStatus": "published"
   },
   {
-    "title": "Un décret permet aux académies d’engager des procédures disciplinaires dans les lycées",
+    "title": "À Paris, des rassemblements près de lycées et universités sont interdits pour la rentrée",
     "slug": "mobilisations-vie-chere-14-17-novembre-2026",
-    "summary": "Les publications du 29 décembre décrivent un décret autorisant les directeurs académiques à engager une procédure disciplinaire contre des lycéens sans dépendre de l’initiative du proviseur. Le texte intervient après les mobilisations et dégradations de l’automne. Des syndicats le contestent ; la nouvelle compétence ne signifie pas une sanction automatique ni la suppression de toute procédure contradictoire.",
-    "angleNote": "Les autorités défendent la capacité d’agir face aux troubles. Des syndicats enseignants et la presse sociale dénoncent une centralisation et des risques pour les élèves mobilisés. Le clivage est marqué sur l’ordre scolaire et les garanties disciplinaires, sans assimiler toute mobilisation à des violences ni confondre cette réforme nationale avec le contentieux distinct des aides régionales.",
+    "summary": "La préfecture de police interdit les rassemblements non déclarés près de vingt lycées et quinze sites universitaires parisiens à partir du lundi 4 janvier, invoquant les blocages et débordements de fin d’année. Des enquêtes sont également rapportées après des menaces visant une figure du mouvement lycéen. Ces mesures locales prolongent le conflit scolaire sans constituer une interdiction de toute manifestation en France.",
+    "angleNote": "Le discours préfectoral met en avant la continuité des cours et la sécurité ; une partie de la presse de gauche dénonce une restriction de la mobilisation étudiante. Les récits judiciaires suivent aussi les menaces contre un lycéen. Le clivage porte sur l’équilibre entre maintien de l’ordre et liberté de manifester, sans assimiler tous les élèves aux mêmes actions ou positions.",
     "id": 17,
     "startAt": "2026-11-08T08:37:24.000Z",
     "endAt": null,
     "created_at": "2026-11-15T21:29:38.181Z",
-    "updatedAt": "2026-12-30T23:40:51.432Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
     "review_import_id": "review-2026-11-15-mobilisation-novembre",
     "category": "social",
     "editorialStatus": "published"
@@ -713,7 +713,7 @@
     "startAt": "2026-11-16T14:21:05.000Z",
     "endAt": null,
     "created_at": "2026-11-17T00:29:05.272Z",
-    "updatedAt": "2026-11-25T02:17:44.297Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
     "review_import_id": "review-2026-11-17-armes-autonomes"
   },
   {
@@ -1987,7 +1987,7 @@
     "startAt": "2026-11-22T09:31:44.000Z",
     "endAt": null,
     "created_at": "2026-11-25T02:17:44.297Z",
-    "updatedAt": "2026-12-27T22:08:03.154Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
     "review_import_id": "review-2026-11-25-calendrier-presidentielle"
   },
   {
@@ -2428,14 +2428,14 @@
     "startAt": "2026-11-29T00:00:00.000Z",
     "category": "politique",
     "editorialStatus": "published",
-    "title": "Le Conseil constitutionnel valide l’essentiel des budgets 2027 mais censure plusieurs mesures",
+    "title": "Les budgets 2027 sont promulgués après validation de l’essentiel des textes par les Sages",
     "slug": "budget-etat-2027-novembre-2026",
-    "summary": "Le 30 décembre, le Conseil constitutionnel valide l’essentiel des budgets de l’État et de la Sécurité sociale pour 2027. Il censure notamment la pénalité prévue pour les rendez-vous médicaux non honorés, tandis que la fiscalisation contestée de certaines indemnités de licenciement est maintenue. Cette étape porte sur les dispositions examinées ; elle reste distincte de leur promulgation et de leurs dates d’application.",
-    "angleNote": "Le gouvernement met en avant la sécurisation des textes après le parcours parlementaire. Les critiques de gauche et de droite discutent toujours les prélèvements, les coupes et la répartition des efforts ; le cadrage juridique explique les censures ciblées. Le clivage reste marqué sur le contenu, sans assimiler validation constitutionnelle et approbation politique de toutes les mesures.",
+    "summary": "Après la décision du Conseil constitutionnel du 30 décembre, les budgets de l’État et de la Sécurité sociale sont promulgués le 31. L’essentiel des textes est validé, avec des censures ciblées dont la taxe sur les rendez-vous médicaux non honorés. Le durcissement fiscal concernant certaines indemnités de rupture est maintenu. La promulgation ne signifie pas que toutes les dispositions s’appliquent à la même date.",
+    "angleNote": "Le gouvernement met en avant la sécurisation des budgets ; les analyses juridiques précisent les censures et le calendrier. Les critiques sociales contestent la taxation de certaines indemnités, tandis que la presse économique explique ses effets. Le désaccord reste marqué sur la répartition des efforts, sans assimiler conformité constitutionnelle et approbation politique de chaque mesure.",
     "id": 175,
     "endAt": null,
     "created_at": "2026-11-30T21:01:03.910Z",
-    "updatedAt": "2026-12-30T23:40:51.432Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
     "review_import_id": "review-2026-11-30-budget-etat-2027"
   },
   {
@@ -2875,15 +2875,15 @@
   {
     "category": "politique",
     "editorialStatus": "published",
-    "title": "Bilan de Macron et avenir politique : les déclarations de fin de mandat divisent",
+    "title": "Les derniers vœux de Macron ravivent le débat sur le bilan de ses deux mandats",
     "slug": "bilan-macron-decembre-2026",
-    "summary": "Emmanuel Macron défend son bilan dans des entretiens à la presse étrangère et n’exclut pas un retour ultérieur à l’Élysée. Édouard Philippe critique durement son second quinquennat, suscitant des réactions dans le camp présidentiel. La Constitution interdit un troisième mandat consécutif ; ces déclarations ne constituent pas une candidature pour 2032.",
-    "angleNote": "Les soutiens du président mettent en avant l’action menée et les crises traversées. Ses opposants de droite comme de gauche contestent le bilan, avec des arguments différents sur la dette, les réformes ou l’exercice du pouvoir. La presse souligne aussi les calculs de succession : le clivage sur l’héritage se double d’une bataille électorale.",
+    "summary": "Emmanuel Macron présente ses derniers vœux présidentiels le 31 décembre. Il défend son action, reconnaît des objectifs non atteints et évoque la prochaine présidentielle. Le lendemain, les réactions et analyses reviennent sur ses deux mandats et sur sa place après l’Élysée. Les déclarations de fidélité à la France ne constituent pas l’annonce d’une fonction future ou d’une candidature.",
+    "angleNote": "Le camp présidentiel défend le bilan et l’appel à l’unité ; des responsables de gauche comme de droite dénoncent l’autosatisfaction ou l’absence d’apaisement. Les publications écologistes insistent sur l’inaction climatique. Le clivage est marqué sur l’héritage des mandats, tandis que les formats explicatifs et les influenceurs documentés résument aussi le discours sans prouver leur adhésion.",
     "id": 207,
     "startAt": "2026-12-01T03:39:09.000Z",
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-30T23:40:51.432Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
     "review_import_id": "review-2026-12-04-bilan-macron"
   },
   {
@@ -3331,7 +3331,7 @@
     "startAt": "2026-12-01T09:42:59.000Z",
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-04T15:48:17.283Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
     "review_import_id": "review-2026-12-04-surpopulation-prisons"
   },
   {
@@ -3394,14 +3394,14 @@
     "startAt": "2026-11-27T00:00:00.000Z",
     "category": "social",
     "editorialStatus": "published",
-    "title": "Guadeloupe : une panne du réseau d’eau ravive une crise chronique",
+    "title": "Guadeloupe : la crise de l’eau potable reste au cœur des critiques sur les services publics ultramarins",
     "slug": "eau-guadeloupe-decembre-2026",
-    "summary": "Une casse sur le réseau prive environ 20 000 habitants d’eau en Guadeloupe et entraîne des fermetures d’écoles à partir du 27 novembre. Les difficultés de distribution s’inscrivent aussi dans la campagne présidentielle, lors d’un déplacement du RN. Les promesses de rénovation ne valent pas rétablissement du service ni travaux déjà financés.",
-    "angleNote": "La presse nationale décrit les conséquences concrètes des coupures et la vétusté du réseau. La couverture politique rapporte les promesses du RN sur l’eau et le coût de la vie. Ces cadrages relient service public et campagne, sans suffire à comparer tous les programmes ni à attribuer la panne aux seuls responsables mis en cause par un candidat.",
+    "summary": "Les coupures et les défaillances du réseau d’eau en Guadeloupe nourrissent une crise durable d’accès à l’eau potable. Le 1er janvier, Bon Pote relaye une enquête sur les outre-mer, incluant la Guadeloupe, et appelle les candidats à la présidentielle à traiter cette question. Ce message élargit la discussion aux inégalités de service public ; il ne signale pas une nouvelle panne précisément localisée.",
+    "angleNote": "Les récits locaux décrivent les coupures et leurs conséquences quotidiennes ; les analyses écologistes les relient au manque d’investissement et aux inégalités ultramarines. Le message documenté de Bon Pote interpelle les candidats sur l’écologie et la justice sociale. La convergence sur l’urgence ne suffit pas à établir les réponses de tous les responsables politiques ni une position commune des habitants.",
     "id": 244,
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
     "review_import_id": "review-2026-12-04-eau-guadeloupe"
   },
   {
@@ -3527,7 +3527,7 @@
     "id": 253,
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-17T21:19:16.017Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
     "review_import_id": "review-2026-12-04-indemnisation-essais-nucleaires"
   },
   {
@@ -3569,7 +3569,7 @@
     "startAt": "2026-12-02T15:40:00.000Z",
     "endAt": null,
     "created_at": "2026-12-04T15:48:17.283Z",
-    "updatedAt": "2026-12-25T21:18:08.039Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
     "review_import_id": "review-2026-12-04-incinerateur-vitry"
   },
   {
@@ -3975,7 +3975,7 @@
     "id": 285,
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-28T22:09:24.513Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
     "review_import_id": "review-2026-12-05-heztensions-liban"
   },
   {
@@ -4101,7 +4101,7 @@
     "startAt": "2026-12-04T06:00:00.000Z",
     "endAt": null,
     "created_at": "2026-12-05T21:57:45.545Z",
-    "updatedAt": "2026-12-18T21:11:12.007Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
     "review_import_id": "review-2026-12-05-jouets-ia"
   },
   {
@@ -4339,7 +4339,7 @@
     "id": 311,
     "endAt": null,
     "created_at": "2026-12-06T21:29:42.183Z",
-    "updatedAt": "2026-12-29T22:09:51.280Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
     "review_import_id": "review-2026-12-06-lisnard-campagne"
   },
   {
@@ -5263,7 +5263,7 @@
     "id": 377,
     "endAt": null,
     "created_at": "2026-12-09T21:16:29.042Z",
-    "updatedAt": "2026-12-09T21:16:29.042Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
     "review_import_id": "review-2026-12-09-mamdani-taxe"
   },
   {
@@ -5522,14 +5522,14 @@
     "startAt": "2026-12-10",
     "category": "environnement",
     "editorialStatus": "published",
-    "title": "Loups : hausse annoncée du plafond de tirs après la progression estimée de la population",
+    "title": "Le plafond de tirs de loups autorise davantage d’abattages en 2027",
     "slug": "loups-france-decembre-2026",
-    "summary": "Le 12 décembre, le préfet référent annonce le relèvement de 21 à 23 % du plafond de loups pouvant être abattus en 2026, avec un arrêté attendu le lendemain. Cette annonce suit une estimation de population en hausse de 25 %. Les attaques sur les troupeaux sont décrites comme stables ; annonce réglementaire, nombre estimé et tirs effectivement réalisés restent distincts.",
-    "angleNote": "Les autorités et une organisation d’éleveurs invoquent la protection des troupeaux et l’atteinte du plafond précédent. Les médias rapprochent cette décision de la hausse estimée de la population et des incertitudes du comptage. Le débat associe conservation et prédation ; le corpus ne permet pas de présenter tous les éleveurs ou écologistes comme un camp uniforme.",
+    "summary": "Un arrêté fixe pour 2027 un plafond de destruction de loups correspondant à 21 % de la population estimée, soit 285 animaux, avec une possibilité de relèvement prévue par le dispositif. La hausse du nombre autorisé accompagne celle de la population évaluée. Les publications écologistes contestent ces tirs ; le plafond réglementaire ne constitue pas un bilan d’animaux déjà abattus.",
+    "angleNote": "Le cadrage réglementaire explique le calcul du quota et les enjeux de protection des élevages. La presse écologiste et une partie de la presse de gauche interrogent la place donnée au prédateur et la politique d’abattage. Le clivage porte sur la coexistence et les moyens de protection, sans supposer que tous les éleveurs ou défenseurs de la biodiversité soutiennent une même solution.",
     "id": 396,
     "endAt": null,
     "created_at": "2026-12-10T21:17:17.020Z",
-    "updatedAt": "2026-12-12T21:19:11.039Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
     "review_import_id": "review-2026-12-10-loups-france"
   },
   {
@@ -6145,7 +6145,7 @@
     "id": 440,
     "endAt": null,
     "created_at": "2026-12-14T21:09:34.861Z",
-    "updatedAt": "2026-12-27T01:58:42.284Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
     "review_import_id": "review-2026-12-14-billets-euros"
   },
   {
@@ -6691,7 +6691,7 @@
     "id": 479,
     "endAt": null,
     "created_at": "2026-12-16T21:13:27.446Z",
-    "updatedAt": "2026-12-16T21:13:27.446Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
     "review_import_id": "review-2026-12-16-bbc-financement"
   },
   {
@@ -7069,7 +7069,7 @@
     "id": 506,
     "endAt": null,
     "created_at": "2026-12-18T21:11:12.007Z",
-    "updatedAt": "2026-12-30T23:40:51.432Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
     "review_import_id": "review-2026-12-18-finul-missions-2027"
   },
   {
@@ -7090,14 +7090,14 @@
     "startAt": "2026-12-17",
     "category": "international",
     "editorialStatus": "published",
-    "title": "À l’ONU, les frappes américaines sur Cuba suscitent des appels à la retenue et des accusations opposées",
+    "title": "Après les frappes américaines sur Cuba, les drones, la souveraineté et les intérêts économiques en débat",
     "slug": "cuba-operation-americaine-decembre-2026",
-    "summary": "Le Conseil de sécurité de l’ONU se réunit le 29 décembre après les frappes américaines sur Cuba. Washington invoque une menace militaire ; La Havane demande d’empêcher une nouvelle attaque et plusieurs pays appellent à la retenue. Des ONG rapportent aussi des arrestations d’opposants sur l’île. Ces débats et signalements restent distingués d’une condamnation formellement adoptée par le Conseil.",
-    "angleNote": "La condamnation de l’usage de la force rassemble plusieurs camps français, mais leur rapport au régime cubain les oppose : une partie de la gauche défend l’anti-impérialisme, tandis que des voix du centre et de droite critiquent les soutiens à La Havane. À l’international, Washington invoque la sécurité et ses critiques la souveraineté. Le clivage est fort, sans opinion cubaine ou diaspora uniformes.",
+    "summary": "Cuba reconnaît le 1er janvier fabriquer des drones qualifiés de défensifs sur les sites frappés par les États-Unis. L’Iran dément lui avoir fourni des armes. Les réactions cubaines et les analyses sur les objectifs américains prolongent la crise ouverte par l’attaque sur La Havane. Ces déclarations opposées ne suffisent pas à vérifier indépendamment toutes les capacités militaires ou les motifs de l’intervention.",
+    "angleNote": "Les discours officiels opposent sécurité invoquée par Washington et défense de la souveraineté cubaine. Une partie de la presse indépendante insiste sur les intérêts économiques et les effets sociaux ; des analyses libérales mettent en cause le système communiste. Le clivage est marqué sur les causes de la crise et la légitimité de l’intervention, sans réduire la société cubaine à ses dirigeants.",
     "id": 508,
     "endAt": null,
     "created_at": "2026-12-18T21:11:12.007Z",
-    "updatedAt": "2026-12-30T23:40:51.432Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
     "review_import_id": "review-2026-12-18-cuba-operation-americaine"
   },
   {
@@ -8196,14 +8196,14 @@
     "startAt": "2026-01-01",
     "category": "justice",
     "editorialStatus": "published",
-    "title": "Incendie de Crans-Montana : le parquet promet de faire avancer l’enquête malgré les inquiétudes sur les délais",
+    "title": "Un an après l’incendie de Crans-Montana, les familles demandent toujours vérité et justice",
     "slug": "crans-montana-enquete-decembre-2026",
-    "summary": "Le 22 décembre, près d’un an après l’incendie meurtrier du bar Le Constellation à Crans-Montana, le parquet valaisan assure poursuivre activement l’instruction. Des avocats de victimes s’inquiètent d’une procédure pouvant durer plusieurs années, alors que des expertises restent attendues. La promesse de célérité ne fixe pas une date de procès et ne tranche pas les responsabilités encore examinées.",
-    "angleNote": "Les représentants de victimes insistent sur l’attente de réponses et les délais, tandis que le parquet invoque le temps nécessaire pour établir les faits. Les récits judiciaires rendent visible cette tension sans opposer automatiquement rapidité et rigueur. Le désaccord porte sur le rythme de la procédure, pas sur une culpabilité déjà jugée ni sur un calendrier définitif annoncé.",
+    "summary": "Un an après l’incendie du Constellation à Crans-Montana, les familles et les rescapés participent le 1er janvier à des hommages en Suisse. Le président suisse leur promet vérité et justice, alors que les attentes concernant l’enquête restent vives. La commémoration et ces engagements institutionnels ne constituent pas une décision sur les responsabilités ni la clôture de la procédure judiciaire.",
+    "angleNote": "Les récits de terrain et audiovisuels mettent en avant la mémoire et les séquelles des survivants. Les paroles institutionnelles insistent sur le droit à la justice, tandis que les familles attendent des réponses concrètes. La convergence sur l’hommage laisse ouverte la question des délais et des responsabilités, sans présenter toute émotion exprimée comme une prise de position politique.",
     "id": 588,
     "endAt": null,
     "created_at": "2026-12-23T01:16:27.080Z",
-    "updatedAt": "2026-12-30T23:40:51.432Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
     "review_import_id": "review-2026-12-22-crans-montana-enquete"
   },
   {
@@ -8259,7 +8259,7 @@
     "id": 592,
     "endAt": null,
     "created_at": "2026-12-25T21:18:08.039Z",
-    "updatedAt": "2026-12-29T22:09:51.280Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
     "review_import_id": "review-2026-12-25-pantin-infanticide"
   },
   {
@@ -8350,14 +8350,14 @@
     "startAt": "2026-12-23",
     "category": "economie",
     "editorialStatus": "published",
-    "title": "La nomination de Didier Lallement à la commission des émeutes suscite une controverse",
+    "title": "La garantie émeutes entre en vigueur sur fond de controverse autour de Didier Lallement",
     "slug": "garantie-emeutes-2027-decembre-2026",
-    "summary": "Didier Lallement est nommé expert au sein de la commission chargée de qualifier les événements ouvrant droit à la nouvelle garantie contre les dommages d’émeutes. Le dispositif doit s’appliquer au 1er janvier 2027. Les publications du 30 décembre rapportent les justifications du ministère et les critiques de cette nomination ; la qualification d’un événement reste soumise à une procédure.",
-    "angleNote": "Le ministère invoque l’expérience en sécurité publique ; la presse de gauche critique le rôle passé du préfet dans le maintien de l’ordre. Le RN conteste aussi le dispositif de garantie pour des raisons différentes. Les désaccords portent sur la légitimité de l’expertise et le financement de l’indemnisation, sans ramener ces critiques à une opposition unique de tous les acteurs.",
+    "summary": "La nouvelle garantie contre les dommages d’émeutes entre en vigueur au 1er janvier et doit être financée par une contribution sur les contrats d’assurance. La nomination de Didier Lallement comme expert dans la commission de qualification des événements suscite des critiques, notamment à gauche. Le financement du dispositif et la procédure d’indemnisation restent distincts de la controverse sur cette nomination.",
+    "angleNote": "Le cadrage assurantiel met en avant la mutualisation des dommages ; les récits critiques soulignent le coût pour les assurés. À gauche, des responsables contestent le choix d’un ancien préfet associé à un maintien de l’ordre controversé. Les désaccords portent sur le financement et la légitimité de l’expertise, sans confondre toutes les critiques du dispositif ou parler au nom de l’ensemble des victimes.",
     "id": 599,
     "endAt": null,
     "created_at": "2026-12-25T21:18:08.039Z",
-    "updatedAt": "2026-12-30T23:40:51.432Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
     "review_import_id": "review-2026-12-25-garantie-emeutes-2027"
   },
   {
@@ -8385,7 +8385,7 @@
     "id": 601,
     "endAt": null,
     "created_at": "2026-12-25T21:18:08.039Z",
-    "updatedAt": "2026-12-27T01:58:42.284Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
     "review_import_id": "review-2026-12-25-lisieux-agression-raciste"
   },
   {
@@ -8574,14 +8574,14 @@
     "startAt": "2026-12-26",
     "category": "social",
     "editorialStatus": "published",
-    "title": "Au sud de Paris, la reprise du trafic du RER B reste incertaine après un incendie",
+    "title": "Après deux semaines d’interruption, la reprise du RER B au sud de Paris est annoncée pour samedi",
     "slug": "rer-b-interruption-decembre-2026",
-    "summary": "Les publications du 26 décembre rapportent que la reprise du RER B sur une portion au sud de Paris est repoussée à une date indéterminée après un incendie. Une remise en service avait été envisagée au plus tôt le 28 décembre. Les informations concernent le tronçon affecté et les réparations ; elles ne signifient pas que toute la ligne est à l’arrêt ni qu’une nouvelle échéance est garantie.",
-    "angleNote": "Les récits de service public mettent en avant les conséquences pour les voyageurs et l’incertitude du calendrier technique. Ils convergent sur le report de la reprise, sans confrontation politique collective suffisamment documentée. L’enjeu est la continuité des déplacements et l’information des usagers, sans attribution définitive de la responsabilité du sinistre.",
+    "summary": "La circulation du RER B au sud de Paris doit reprendre le samedi 2 janvier après une interruption liée à l’incendie d’un local technique à Massy-Palaiseau. Les publications du 1er janvier annoncent le retour des trains et précisent l’indemnisation envisagée pour les usagers concernés. Cette annonce ne constitue pas encore le constat d’un trafic normal sur tout le tronçon à la date des articles.",
+    "angleNote": "Les récits de transport privilégient le calendrier de reprise et les démarches de dédommagement. La communication des opérateurs souligne les réparations ; le suivi des usagers rappelle la durée des perturbations. Les éléments convergent sur la reprise annoncée, sans bilan contradictoire assez documenté pour attribuer les responsabilités de l’incendie ou garantir l’absence de nouveaux retards.",
     "id": 615,
     "endAt": null,
     "created_at": "2026-12-27T01:58:42.284Z",
-    "updatedAt": "2026-12-27T22:08:03.154Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
     "review_import_id": "review-2026-12-26-rer-b-interruption"
   },
   {
@@ -8707,7 +8707,7 @@
     "id": 624,
     "endAt": null,
     "created_at": "2026-12-27T01:58:42.284Z",
-    "updatedAt": "2026-12-30T23:40:51.432Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
     "review_import_id": "review-2026-12-26-hollande-video-voeux"
   },
   {
@@ -8875,7 +8875,7 @@
     "id": 636,
     "endAt": null,
     "created_at": "2026-12-28T22:09:24.513Z",
-    "updatedAt": "2026-12-28T22:09:24.513Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
     "review_import_id": "review-2026-12-28-soudan-ethiopie-frontiere"
   },
   {
@@ -8945,7 +8945,7 @@
     "id": 641,
     "endAt": null,
     "created_at": "2026-12-28T22:09:24.513Z",
-    "updatedAt": "2026-12-29T22:09:51.280Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
     "review_import_id": "review-2026-12-28-iran-etats-unis-negociations"
   },
   {
@@ -9099,7 +9099,7 @@
     "id": 652,
     "endAt": null,
     "created_at": "2026-12-29T22:09:51.280Z",
-    "updatedAt": "2026-12-30T23:40:51.432Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
     "review_import_id": "review-2026-12-29-france-travail-suspensions-fraude"
   },
   {
@@ -9169,7 +9169,7 @@
     "id": 657,
     "endAt": null,
     "created_at": "2026-12-29T22:09:51.280Z",
-    "updatedAt": "2026-12-29T22:09:51.280Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
     "review_import_id": "review-2026-12-29-trump-taiwan-statut"
   },
   {
@@ -9204,28 +9204,28 @@
     "startAt": "2026-12-30",
     "category": "societe",
     "editorialStatus": "published",
-    "title": "La tempête Eric annoncée pour le Nouvel An entraîne des suspensions préventives de trains",
+    "title": "La tempête Eric provoque inondations, coupures d’électricité et perturbations des transports",
     "slug": "tempete-eric-transports-decembre-2026",
-    "summary": "La SNCF annonce le 30 décembre des suspensions de trains pour le 1er janvier en Normandie et dans les Pays de la Loire, ainsi que des perturbations ailleurs, à l’approche de la tempête Eric. Les prévisions évoquent de fortes rafales, des pluies et localement de la neige. Les mesures de précaution et la reprise envisagée restent distinguées de dégâts déjà constatés ou d’une fermeture de tout le réseau.",
-    "angleNote": "Les récits de service public privilégient la sécurité et l’anticipation des interruptions ; les informations pratiques décrivent les conséquences pour les voyageurs. Le cadrage météorologique souligne les incertitudes locales. Le corpus converge sur la préparation, sans documenter un clivage politique collectif ni permettre de transformer chaque prévision en impact déjà survenu.",
+    "summary": "La tempête Eric traverse la France le 1er janvier, avec de fortes pluies, des rafales et des inondations dans le Sud-Ouest. Les autorités signalent des blessés, tandis que le nombre de foyers privés d’électricité augmente au fil des bilans. Des trains et des vols sont perturbés. Les vigilances et mesures préventives restent distinguées des dégâts constatés ; la reprise dépend des conditions locales.",
+    "angleNote": "Les récits de terrain et les informations pratiques décrivent les dégâts et les interruptions ; les autorités insistent sur la prudence. Les analyses environnementales interrogent la prévention, la culture du risque et le rôle du climat. La convergence sur la gravité ne constitue pas un clivage politique établi ni une attribution climatique de chaque impact, et les bilans évoluent dans le temps.",
     "id": 660,
     "endAt": null,
     "created_at": "2026-12-30T23:40:51.432Z",
-    "updatedAt": "2026-12-30T23:40:51.432Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
     "review_import_id": "review-2026-12-30-tempete-eric-transports"
   },
   {
     "startAt": "2026-12-30",
     "category": "politique",
     "editorialStatus": "published",
-    "title": "Face à la vague de cyberattaques, le gouvernement annonce une accélération de la sécurisation de l’État",
+    "title": "Face aux cyberattaques, des services publics ferment préventivement avant une réunion de crise",
     "slug": "cyberattaques-securisation-etat-decembre-2026",
-    "summary": "Après une série d’attaques visant des administrations et entreprises, Sébastien Lecornu annonce le 30 décembre de nouvelles exigences de sécurisation des systèmes de l’État pour janvier. Il prévient que des interruptions temporaires de services pourront être nécessaires. Les déclarations sur l’ampleur de la vague et les réponses attendues ne constituent pas encore un bilan d’efficacité des mesures.",
-    "angleNote": "Le discours gouvernemental privilégie la résilience et l’accélération des protections. Les analyses techniques interrogent les moyens, les failles anciennes et le rôle de l’IA dans l’industrialisation des attaques. Le contraste porte sur l’urgence et la capacité d’exécution, sans attribuer chaque incident à l’IA ni présenter une interruption préventive comme la preuve d’un vol de données.",
+    "summary": "Plusieurs services publics en ligne, dont des sites fiscaux et administratifs, sont suspendus préventivement au tournant de l’année face à la vague de cyberattaques. Sébastien Lecornu annonce une cellule interministérielle pour lundi 4 janvier. Les autorités examinent une possible origine commune à plusieurs incidents. Une fermeture conservatoire ne démontre pas à elle seule un vol de données sur le service concerné.",
+    "angleNote": "La communication gouvernementale privilégie la protection et la remise en sécurité ; les analyses numériques interrogent les dépendances, les moyens et les conséquences pour les usagers. Les publications distinguent de façon inégale indisponibilité, piratage et fuite revendiquée. Le contraste porte sur la capacité de protection publique, sans attribution judiciaire définitive de chaque incident.",
     "id": 661,
     "endAt": null,
     "created_at": "2026-12-30T23:40:51.432Z",
-    "updatedAt": "2026-12-30T23:40:51.432Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
     "review_import_id": "review-2026-12-30-cyberattaques-securisation-etat"
   },
   {
@@ -9260,14 +9260,14 @@
     "startAt": "2026-12-30",
     "category": "international",
     "editorialStatus": "published",
-    "title": "À Gaza, des morts encore rapportées malgré le cessez-le-feu et un bilan dépassant 75 000 tués",
+    "title": "À Gaza, de nouvelles frappes meurtrières sont rapportées malgré le cessez-le-feu",
     "slug": "gaza-bilan-cessez-feu-decembre-2026",
-    "summary": "Les publications du 30 décembre rapportent que le bilan des morts à Gaza depuis le 7 octobre 2023 dépasse soixante-quinze mille personnes, alors que des victimes continuent d’être signalées malgré le cessez-le-feu. Elles interrogent la situation après l’arrivée du nouveau gouvernement israélien. Le bilan relayé ne constitue pas un décompte indépendant de chaque victime ni la preuve d’une cessation effective des violences.",
-    "angleNote": "Les récits de terrain et les reprises internationales soulignent l’écart entre le terme de cessez-le-feu et la poursuite des morts. Le cadrage politique examine la continuité après le changement de gouvernement israélien. Le corpus converge sur cet écart, sans comparer toutes les positions officielles ni permettre d’attribuer un statut civil ou combattant à chacune des victimes recensées.",
+    "summary": "De nouvelles frappes et des tirs israéliens font des morts à Gaza dès le 1er janvier, dont des enfants, selon les secours et les publications consultées. Les bilans varient au cours de la journée. Les articles rapportent aussi un ultimatum israélien sur le désarmement du Hamas. La poursuite des violences reste distinguée d’une annonce de reprise générale de la guerre ou d’un bilan indépendant exhaustif.",
+    "angleNote": "Les récits humanitaires et de terrain soulignent l’écart entre le cessez-le-feu et les victimes persistantes. Le cadrage diplomatique suit les exigences de désarmement et les intentions du gouvernement israélien. Le corpus documente cette tension, sans voix contradictoires assez complètes pour comparer toutes les positions ni permettre de déterminer le statut de chaque victime recensée.",
     "id": 664,
     "endAt": null,
     "created_at": "2026-12-30T23:40:51.432Z",
-    "updatedAt": "2026-12-30T23:40:51.432Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
     "review_import_id": "review-2026-12-30-gaza-bilan-cessez-feu"
   },
   {
@@ -9316,14 +9316,14 @@
     "startAt": "2026-12-30",
     "category": "international",
     "editorialStatus": "published",
-    "title": "L’embargo européen sur le gaz naturel liquéfié russe doit s’appliquer au 1er janvier",
+    "title": "L’Union européenne commence à interdire les importations de gaz naturel liquéfié russe",
     "slug": "gnl-russe-embargo-decembre-2026",
-    "summary": "Les publications du 30 décembre décrivent l’interdiction européenne d’importer du gaz naturel liquéfié russe à partir du 1er janvier 2027. Les approvisionnements alternatifs doivent limiter les risques de pénurie, tandis que les analyses interrogent les recettes de Moscou et les prix. Cette échéance concerne le GNL ; elle ne démontre pas la fin de toutes les dépendances énergétiques européennes.",
-    "angleNote": "Le cadrage européen valorise la réduction de la dépendance russe ; les analyses économiques examinent les fournisseurs alternatifs, les coûts et les pertes de revenus possibles pour Moscou. Les récits convergent sur le changement annoncé, sans garantir une facture identique pour tous ni transformer une estimation de recettes futures en perte déjà comptabilisée.",
+    "summary": "L’interdiction européenne d’importer du gaz naturel liquéfié russe entre en application au 1er janvier, selon les publications consultées. Les approvisionnements alternatifs doivent réduire la dépendance envers Moscou, tandis que les analyses interrogent les prix et les fournisseurs de remplacement. Cette étape concerne le GNL ; elle ne prouve pas la disparition de toutes les importations d’énergie russe.",
+    "angleNote": "Le discours européen valorise la souveraineté énergétique et la réduction des recettes russes. Les récits économiques et audiovisuels examinent les substitutions d’approvisionnement et leurs coûts. La convergence sur l’entrée en application n’établit pas un accord sur tous ses effets : ni la facture finale des ménages ni les pertes futures de Moscou ne sont déjà mesurées.",
     "id": 668,
     "endAt": null,
     "created_at": "2026-12-30T23:40:51.432Z",
-    "updatedAt": "2026-12-30T23:40:51.432Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
     "review_import_id": "review-2026-12-30-gnl-russe-embargo"
   },
   {
@@ -9337,7 +9337,7 @@
     "id": 669,
     "endAt": null,
     "created_at": "2026-12-30T23:40:51.432Z",
-    "updatedAt": "2026-12-30T23:40:51.432Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
     "review_import_id": "review-2026-12-30-huawei-usine-brumath"
   },
   {
@@ -9395,5 +9395,257 @@
     "created_at": "2026-12-30T23:40:51.432Z",
     "updatedAt": "2026-12-30T23:40:51.432Z",
     "review_import_id": "review-2026-12-30-tatouage-areole-remboursement"
+  },
+  {
+    "startAt": "2027-01-01",
+    "category": "politique",
+    "editorialStatus": "published",
+    "title": "Saint-Sylvestre : moins de véhicules incendiés, davantage d’interpellations et d’agents blessés",
+    "slug": "nouvel-an-bilan-securite-janvier-2027",
+    "summary": "Le ministère de l’Intérieur annonce pour la Saint-Sylvestre 821 véhicules incendiés, 552 interpellations et 50 agents blessés. Il décrit une nuit moins agitée que l’année précédente, tout en signalant des violences graves dans plusieurs villes. La baisse des voitures brûlées coexiste avec la hausse d’autres indicateurs ; ces chiffres administratifs ne constituent pas un bilan judiciaire des personnes interpellées.",
+    "angleNote": "La communication ministérielle met en avant la baisse des incendies et le dispositif policier. Les récits sécuritaires insistent davantage sur les mortiers, les agents blessés et les dégâts locaux ; les présentations comparatives montrent des indicateurs contrastés. L’écart porte sur le cadrage du bilan, sans preuve suffisante pour attribuer toutes les évolutions au seul renforcement des effectifs.",
+    "id": 674,
+    "endAt": null,
+    "created_at": "2027-01-01T22:16:23.661Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
+    "review_import_id": "review-2027-01-01-nouvel-an-bilan-securite"
+  },
+  {
+    "startAt": "2026-12-31",
+    "category": "medias",
+    "editorialStatus": "published",
+    "title": "La veuve de Michel Delpech conteste l’utilisation d’une chanson dans une vidéo de l’Élysée",
+    "slug": "macron-delpech-video-janvier-2027",
+    "summary": "Geneviève Delpech proteste contre l’utilisation d’une chanson de son mari dans une vidéo rétrospective diffusée par Emmanuel Macron. Elle affirme ne pas avoir donné son accord et rejette l’association à ce bilan politique. L’entourage présidentiel défend son choix. Cette contestation publique ne constitue pas, à elle seule, une décision de justice sur les droits d’utilisation.",
+    "angleNote": "Les récits de presse et d’audiovisuel opposent le refus exprimé par la famille à la justification de la communication présidentielle. Le désaccord porte sur l’association d’une œuvre à un message politique, au-delà d’un simple choix musical. Le corpus établit cette divergence précise, sans permettre d’en déduire une position commune des artistes ni une illégalité déjà tranchée.",
+    "id": 675,
+    "endAt": null,
+    "created_at": "2027-01-01T22:16:23.661Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
+    "review_import_id": "review-2027-01-01-macron-delpech-video"
+  },
+  {
+    "startAt": "2027-01-01",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Les démocrates préparent leur opposition à Trump avant l’installation du nouveau Congrès",
+    "slug": "democrates-congres-2027-janvier-2027",
+    "summary": "Le nouveau Congrès américain, à majorité démocrate dans les deux chambres, doit entrer en fonction le 3 janvier. Les publications du Nouvel An détaillent les enquêtes, contrôles budgétaires et mesures sociales envisagés pour contrer Donald Trump. Les priorités annoncées restent des projets : elles ne constituent pas encore des lois adoptées ni une limitation effective de chaque initiative présidentielle.",
+    "angleNote": "Les récits institutionnels décrivent les moyens de contrôle du Congrès ; une partie de la presse de gauche appelle les démocrates à saisir cette occasion pour répondre aux attentes sociales. Le contraste porte sur l’offensive politique et la capacité à gouverner malgré le veto présidentiel. Les projets des différentes composantes ne constituent pas un programme commun déjà appliqué.",
+    "id": 676,
+    "endAt": null,
+    "created_at": "2027-01-01T22:16:23.661Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
+    "review_import_id": "review-2027-01-01-democrates-congres-2027"
+  },
+  {
+    "startAt": "2026-12-31",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Trump invoque une loi anticommuniste de 1954 après les critiques de la frappe sur Cuba",
+    "slug": "trump-loi-anticommuniste-janvier-2027",
+    "summary": "Donald Trump demande de remettre en application une loi anticommuniste de 1954 contre des personnes ou organisations liées au régime cubain, selon les publications du 1er janvier. Cette initiative suit les critiques de la frappe américaine sur La Havane par la gauche démocrate. La portée juridique du texte est contestée ; son invocation ne démontre ni des poursuites déjà engagées ni leur validité.",
+    "angleNote": "L’exécutif américain invoque la sécurité nationale ; des organisations de gauche dénoncent l’intervention à Cuba et les pressions sur leurs libertés. Les analyses historiques et juridiques rappellent le maccarthysme et les obstacles à l’application du texte. Le clivage est marqué sur la légitimité de cette initiative, sans assimiler toute critique de la frappe à un soutien au régime cubain.",
+    "id": 677,
+    "endAt": null,
+    "created_at": "2027-01-01T22:16:23.661Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
+    "review_import_id": "review-2027-01-01-trump-loi-anticommuniste"
+  },
+  {
+    "startAt": "2027-01-01",
+    "category": "politique",
+    "editorialStatus": "published",
+    "title": "Le remaniement du gouvernement Lecornu est envisagé pour la fin février",
+    "slug": "lecornu-remaniement-fevrier-janvier-2027",
+    "summary": "Les publications du 1er janvier indiquent qu’un remaniement du gouvernement de Sébastien Lecornu est désormais envisagé pour la fin février, après une première hypothèse de changement dès la rentrée de janvier. Le calendrier serait lié à la suspension des travaux parlementaires avant la présidentielle. Il s’agit d’informations sur un projet ; aucune nouvelle composition gouvernementale n’est annoncée.",
+    "angleNote": "Les récits politiques et audiovisuels décrivent les arbitrages de calendrier entre l’exécutif, le Parlement et la campagne présidentielle. Ils convergent sur un ajustement attendu plutôt que réalisé. Les informations de coulisses ne suffisent pas à désigner les futurs partants ni à établir un affrontement de groupes sur une équipe dont la composition reste inconnue.",
+    "id": 678,
+    "endAt": null,
+    "created_at": "2027-01-01T22:16:23.661Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
+    "review_import_id": "review-2027-01-01-lecornu-remaniement-fevrier"
+  },
+  {
+    "startAt": "2026-12-27",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Au Cachemire indien, les avalanches meurtrières mettent les secours et les autorités sous pression",
+    "slug": "cachemire-avalanches-janvier-2027",
+    "summary": "Des avalanches frappent des villages isolés du Cachemire indien après d’importantes chutes de neige. Les bilans rapportés le 1er janvier augmentent jusqu’à au moins 72 morts et des disparus, selon les autorités. Les secours sont ralentis par les routes et communications coupées. Des habitants accusent les autorités d’avoir ignoré leurs alertes et demandes d’évacuation ; ces critiques restent attribuées.",
+    "angleNote": "Les récits humanitaires et généralistes privilégient les recherches et l’isolement des villages. Le discours des autorités souligne les moyens déployés et les difficultés météorologiques ; des habitants contestent l’anticipation de la catastrophe. Le désaccord porte sur la prévention et la réponse publique, sans transformer ces témoignages en conclusion d’enquête sur les responsabilités.",
+    "id": 679,
+    "endAt": null,
+    "created_at": "2027-01-01T22:16:23.661Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
+    "review_import_id": "review-2027-01-01-cachemire-avalanches"
+  },
+  {
+    "startAt": "2027-01-01",
+    "category": "societe",
+    "editorialStatus": "published",
+    "title": "À Montataire, une explosion lors d’un feu de Nouvel An entraîne blessés, secours et relogement",
+    "slug": "montataire-feu-explosion-janvier-2027",
+    "summary": "Une explosion pendant l’allumage d’un feu de Nouvel An à Montataire, dans l’Oise, fait plusieurs dizaines de blessés, dont six grièvement selon les bilans rapportés. Des logements voisins sont endommagés. Les secours interviennent et la mairie propose un relogement aux familles touchées. Une enquête doit établir les circonstances ; les premières pistes ne constituent pas une cause définitivement démontrée.",
+    "angleNote": "Les récits locaux et audiovisuels privilégient les témoignages, les dégâts et l’intervention des secours. Les informations préfectorales et municipales décrivent la sécurisation du quartier et l’aide aux habitants. La convergence porte sur la gravité et les besoins immédiats, sans controverse politique collective documentée ni responsabilité des organisateurs ou des autorités déjà établie.",
+    "id": 680,
+    "endAt": null,
+    "created_at": "2027-01-01T22:16:23.661Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
+    "review_import_id": "review-2027-01-01-montataire-feu-explosion"
+  },
+  {
+    "startAt": "2027-01-01",
+    "category": "societe",
+    "editorialStatus": "published",
+    "title": "Des élus proposent de consacrer le 1er janvier à la reconnaissance des travailleurs immigrés",
+    "slug": "journee-travailleurs-immigres-janvier-2027",
+    "summary": "Des élus locaux appellent à faire du 1er janvier une journée nationale de reconnaissance des travailleurs immigrés de l’après-guerre. Leur proposition renvoie notamment à la date de naissance attribuée administrativement à de nombreuses personnes arrivées en France. Le soutien exprimé par plusieurs maires ne constitue pas l’adoption officielle d’une journée nationale.",
+    "angleNote": "La tribune d’élus met en avant la contribution au travail et la reconnaissance mémorielle ; le récit audiovisuel explique l’histoire administrative du choix du 1er janvier. Les éléments consultés documentent une initiative et ses soutiens, sans opposition collective assez établie pour résumer un clivage. La reconnaissance proposée reste distincte d’une modification des droits sociaux ou du calendrier légal.",
+    "id": 681,
+    "endAt": null,
+    "created_at": "2027-01-01T22:16:23.661Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
+    "review_import_id": "review-2027-01-01-journee-travailleurs-immigres"
+  },
+  {
+    "startAt": "2027-01-01",
+    "category": "social",
+    "editorialStatus": "published",
+    "title": "Le Royaume-Uni interdit la vente de tabac aux générations nées à partir de 2009",
+    "slug": "royaume-uni-generation-sans-tabac-janvier-2027",
+    "summary": "Le Royaume-Uni commence le 1er janvier à appliquer une interdiction de vente de tabac aux personnes nées à partir de 2009. Ces générations doivent rester concernées même une fois majeures, afin de réduire durablement le tabagisme. La mesure porte sur la vente aux cohortes visées ; elle n’équivaut pas à une interdiction immédiate de fumer pour l’ensemble de la population britannique.",
+    "angleNote": "La presse généraliste et les récits de santé publique mettent en avant la prévention et expliquent le mécanisme générationnel. Les témoignages de commerçants interrogent le contrôle de l’âge et l’application quotidienne. Le corpus documente surtout cet objectif sanitaire ; il ne suffit pas à résumer un affrontement collectif entre partisans de la liberté individuelle et défenseurs de la santé.",
+    "id": 682,
+    "endAt": null,
+    "created_at": "2027-01-01T22:16:23.661Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
+    "review_import_id": "review-2027-01-01-royaume-uni-generation-sans-tabac"
+  },
+  {
+    "startAt": "2027-01-01",
+    "category": "economie",
+    "editorialStatus": "published",
+    "title": "Les États-Unis instaurent des droits de douane de 15 % sur le cuivre raffiné",
+    "slug": "usa-cuivre-droits-douane-janvier-2027",
+    "summary": "Donald Trump instaure au 1er janvier des droits de douane de 15 % sur les importations américaines de cuivre raffiné, avec un relèvement ultérieur annoncé. Washington présente cette mesure comme un soutien à sa production nationale et à la réduction de sa dépendance. Les publications suivent aussi la réaction des cours ; elles ne permettent pas encore de mesurer les effets industriels à long terme.",
+    "angleNote": "Le discours américain valorise la production intérieure et la sécurité d’approvisionnement ; la presse économique et les récits audiovisuels examinent les prix et les conséquences commerciales. Le contraste concerne le bénéfice industriel recherché et les coûts possibles. Le corpus décrit cette tension sans établir une opposition unanime des entreprises ni un gain déjà réalisé pour les consommateurs.",
+    "id": 683,
+    "endAt": null,
+    "created_at": "2027-01-01T22:16:23.661Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
+    "review_import_id": "review-2027-01-01-usa-cuivre-droits-douane"
+  },
+  {
+    "startAt": "2026-12-31",
+    "category": "politique",
+    "editorialStatus": "published",
+    "title": "Le site de Bourges piraté, Laurent Nuñez réagit à un message le visant",
+    "slug": "bourges-cyberattaque-janvier-2027",
+    "summary": "Le site Internet de Bourges est piraté le 31 décembre et affiche un message visant le ministre de l’Intérieur Laurent Nuñez. L’action est revendiquée par un pirate déjà soupçonné dans la vague d’attaques contre des services publics. Le ministre réagit. La revendication et la modification visible de la page ne suffisent pas à établir l’étendue d’un éventuel vol de données municipales.",
+    "angleNote": "Les récits politiques insistent sur le message adressé au ministre ; le cadrage de sécurité numérique replace l’incident dans les attaques contre les administrations. La convergence porte sur la vulnérabilité exposée, sans attribution judiciaire définitive ni preuve d’un accès à toutes les données de la ville. La réaction officielle ne vaut pas bilan technique complet de l’incident.",
+    "id": 684,
+    "endAt": null,
+    "created_at": "2027-01-01T22:16:23.661Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
+    "review_import_id": "review-2027-01-01-bourges-cyberattaque"
+  },
+  {
+    "startAt": "2027-01-01",
+    "category": "social",
+    "editorialStatus": "published",
+    "title": "La Grèce applique une interdiction des réseaux sociaux aux moins de quinze ans",
+    "slug": "grece-reseaux-sociaux-mineurs-janvier-2027",
+    "summary": "La Grèce met en application le 1er janvier une interdiction d’accès à plusieurs réseaux sociaux pour les moins de quinze ans, accompagnée d’un dispositif numérique de vérification de l’âge. Les messageries sont distinguées des plateformes concernées. Les reportages décrivent les changements pour les familles, sans fournir encore de bilan permettant de mesurer l’efficacité de la mesure.",
+    "angleNote": "Le discours public privilégie la protection des mineurs ; les récits familiaux et techniques examinent la vérification de l’âge et les possibilités de contournement. Les publications comparent aussi plusieurs réponses nationales. Le contraste porte sur la promesse de protection et son application, sans présenter tous les parents ou adolescents comme favorables ou opposés à l’interdiction.",
+    "id": 685,
+    "endAt": null,
+    "created_at": "2027-01-01T22:16:23.661Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
+    "review_import_id": "review-2027-01-01-grece-reseaux-sociaux-mineurs"
+  },
+  {
+    "startAt": "2026-12-31",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Pékin annonce une riposte après l’interdiction américaine des voitures chinoises",
+    "slug": "usa-voitures-chinoises-interdiction-janvier-2027",
+    "summary": "Donald Trump signe un texte interdisant pour quinze ans l’importation, la fabrication et la vente de voitures chinoises aux États-Unis, selon les publications de fin d’année. Pékin annonce préparer des mesures de riposte sans en détailler le contenu. Cette nouvelle restriction s’ajoute aux barrières commerciales existantes ; les représailles annoncées ne sont pas encore des mesures effectivement appliquées.",
+    "angleNote": "Les responsables américains et les soutiens du texte invoquent la sécurité nationale et la protection des constructeurs. Les autorités chinoises et leur industrie dénoncent une discrimination protectionniste. Les récits économiques documentent un clivage commercial marqué, sans confondre ces positions officielles avec celles de tous les salariés ou consommateurs des deux pays.",
+    "id": 686,
+    "endAt": null,
+    "created_at": "2027-01-01T22:16:23.661Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
+    "review_import_id": "review-2027-01-01-usa-voitures-chinoises-interdiction"
+  },
+  {
+    "startAt": "2026-12-31",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Des militaires ivoiriens rejoignent en Haïti la force soutenue par l’ONU contre les gangs",
+    "slug": "haiti-deploiement-ivoirien-janvier-2027",
+    "summary": "Un premier contingent de plus de trois cents militaires ivoiriens arrive en Haïti pour rejoindre la force contre les gangs soutenue par l’ONU, selon l’annonce rapportée le 1er janvier. Un déploiement plus large est prévu. Cette arrivée prolonge la participation de plusieurs pays ; elle ne signifie ni que tous les effectifs annoncés sont déjà sur place ni que la sécurité est rétablie.",
+    "angleNote": "Le cadrage institutionnel met en avant le renfort de la force internationale ; les analyses diplomatiques et sécuritaires interrogent les objectifs d’Abidjan et les limites des interventions antérieures. Les publications convergent sur l’arrivée annoncée, sans retour d’expérience permettant encore d’en évaluer l’efficacité ni parole locale assez représentative pour résumer l’avis de la population haïtienne.",
+    "id": 687,
+    "endAt": null,
+    "created_at": "2027-01-01T22:16:23.661Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
+    "review_import_id": "review-2027-01-01-haiti-deploiement-ivoirien"
+  },
+  {
+    "startAt": "2027-01-01",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Deux morts au Nouvel An relancent le débat allemand sur les feux d’artifice privés",
+    "slug": "allemagne-feux-artifice-debat-janvier-2027",
+    "summary": "Deux personnes meurent en Allemagne lors de la manipulation de feux d’artifice pendant la nuit du Nouvel An, selon les autorités citées le 1er janvier. Ces accidents relancent la discussion sur la réglementation des artifices privés, tradition des célébrations allemandes. Les publications rapportent un débat ; elles ne décrivent pas l’adoption d’une interdiction nationale générale.",
+    "angleNote": "Les récits de télévision et de radio rapprochent les accidents des enjeux de sécurité et du maintien d’une tradition populaire. Ils soulignent la question d’un encadrement plus strict, sans documenter assez largement les positions des différents groupes mobilisés. Le débat sur une interdiction est identifié, mais son intensité et sa répartition politique ne peuvent pas être déduites de ces seules reprises.",
+    "id": 688,
+    "endAt": null,
+    "created_at": "2027-01-01T22:16:23.661Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
+    "review_import_id": "review-2027-01-01-allemagne-feux-artifice-debat"
+  },
+  {
+    "startAt": "2026-12-31",
+    "category": "environnement",
+    "editorialStatus": "published",
+    "title": "En Californie, pluies et glissements de terrain ravivent les questions de vulnérabilité climatique",
+    "slug": "californie-tempete-el-nino-janvier-2027",
+    "summary": "De fortes tempêtes provoquent inondations et glissements de terrain en Californie à la fin de décembre. Certaines zones reçoivent en une journée plus d’un mois de précipitations, selon les publications consultées, qui relient cet épisode à El Niño. Les récits interrogent la vulnérabilité du territoire ; cette association ne constitue pas à elle seule une étude d’attribution de chaque dégât au changement climatique.",
+    "angleNote": "Les récits audiovisuels se concentrent sur les impacts immédiats ; les analyses environnementales replacent l’épisode dans la vulnérabilité d’un territoire aménagé et les effets d’El Niño. La différence relève surtout du cadrage et de l’horizon temporel. Le corpus ne documente pas assez de réponses politiques opposées pour résumer un clivage entre tous les habitants, responsables et scientifiques.",
+    "id": 689,
+    "endAt": null,
+    "created_at": "2027-01-01T22:16:23.661Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
+    "review_import_id": "review-2027-01-01-californie-tempete-el-nino"
+  },
+  {
+    "startAt": "2026-12-31",
+    "category": "international",
+    "editorialStatus": "published",
+    "title": "Washington relève les droits de douane sur les véhicules canadiens, Ottawa proteste",
+    "slug": "usa-canada-droits-voitures-janvier-2027",
+    "summary": "Deux décrets américains relèvent à 35 % la surtaxe visant des véhicules et pièces en provenance du Canada et prévoient un régime réduit pour des constructeurs investissant aux États-Unis. Ottawa dénonce des mesures injustifiées. La hausse doit s’appliquer après publication officielle ; l’annonce ne signifie pas que chaque véhicule canadien acquitte déjà ce taux au moment des articles.",
+    "angleNote": "Le cadrage américain lie les droits de douane à la relocalisation industrielle ; les autorités canadiennes contestent leur justification et leur compatibilité avec les engagements commerciaux. Les publications économiques décrivent cette opposition nette et les incitations à investir. Elles ne permettent pas encore de chiffrer les effets réels sur l’emploi, les prix ou les choix des constructeurs.",
+    "id": 690,
+    "endAt": null,
+    "created_at": "2027-01-01T22:16:23.661Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
+    "review_import_id": "review-2027-01-01-usa-canada-droits-voitures"
+  },
+  {
+    "startAt": "2026-12-30",
+    "category": "politique",
+    "editorialStatus": "published",
+    "title": "Sabrina Roubache quitte le gouvernement avant le remaniement envisagé",
+    "slug": "sabrina-roubache-demission-janvier-2027",
+    "summary": "Sabrina Roubache annonce le 30 décembre son départ du gouvernement, où elle était chargée de l’enseignement professionnel et de l’apprentissage. Emmanuel Macron accepte sa démission. Elle invoque son retour à la vie civile et à son activité professionnelle. Les récits sur un remaniement à venir éclairent le contexte, sans démontrer à eux seuls une cause unique ou une éviction déjà décidée.",
+    "angleNote": "Le récit officiel met en avant un choix personnel et professionnel ; les articles de coulisses interrogent la réduction envisagée de l’équipe gouvernementale et les rapports au sein du camp présidentiel. La différence porte sur l’explication du départ. Le corpus ne documente pas de rupture idéologique proclamée ni une opposition collective permettant d’assimiler cette démission à un changement de majorité.",
+    "id": 691,
+    "endAt": null,
+    "created_at": "2027-01-01T22:16:23.661Z",
+    "updatedAt": "2027-01-01T22:16:23.661Z",
+    "review_import_id": "review-2027-01-01-sabrina-roubache-demission"
   }
 ]
